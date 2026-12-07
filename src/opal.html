@@ -49,48 +49,27 @@
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Open+Sans:ital,wght@0,300..700;1,300..600&family=Lato:wght@400;700;900&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Serif:wght@300;400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
-<body class="no-js v2" data-page="opal">
+<body class="no-js v2 ed" data-page="opal">
 <script>document.body.classList.remove('no-js');</script>
 
 <a class="skip" href="#story">Skip to the story</a>
 <!-- @include icons -->
 
-<header class="g-hello">
-  <div class="h-bar" id="h-bar">
-    <a class="h-bar__name" href="/">Brayden Wisniewski</a>
-    <nav class="h-bar__links" aria-label="Sections">
-      <a href="/#work" aria-current="page">Work</a>
-      <a href="/about">About</a>
-      <a href="/resume">Résumé</a>
-      <a class="h-bar__wide" href="https://linkedin.com/in/braydenwisniewski" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="mailto:brayden@braydenw.com">Say Hello</a>
-    </nav>
-  </div>
-  <div class="g-hello__body">
-    <a class="g-mark g-mark--link" href="/"><span>{{ site/first name }}</span> <span>{{ site/last name }}</span></a>
-    <p class="g-hey">{{ site/tagline }}</p>
-    <div class="g-hello__row">
-      <p>{{ site/status }}</p>
-    </div>
-  </div>
+<header class="ed-top">
+  <a class="ed-top__name" href="/">{{ site/first name }} {{ site/last name }}</a>
+  <nav aria-label="Main">
+    <a href="/#work" aria-current="page">Work</a>
+    <a href="/about">About</a>
+    <a href="/resume">Résumé</a>
+    <a href="https://linkedin.com/in/braydenwisniewski" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="ed-top__hi" href="mailto:brayden@braydenw.com">Say hello</a>
+  </nav>
 </header>
-
-<nav class="h-pill-nav" id="h-pill-nav" aria-label="Sections, pinned" hidden>
-  <a href="/">Home</a>
-  <a href="/#work" aria-current="page">Work</a>
-  <a href="/about">About</a>
-      <a href="/resume">Résumé</a>
-  <a class="h-bar__wide" href="https://linkedin.com/in/braydenwisniewski" target="_blank" rel="noopener">LinkedIn</a>
-  <a class="h-pill-nav__hi" href="mailto:brayden@braydenw.com">Say Hello</a>
-</nav>
 
 <main id="top" class="g-wrap cs">
 
 <!-- ═══ Opening ══════════════════════════════════════════════════════════ -->
 <section class="c-open">
-  <figure class="c-cover c-cover--top c-cover--hero">
-    <img class="hero-vid" src="/images/hero-opal-L.jpg" width="1920" height="1200" alt="Three Opal features: the calendar and to-do list, break suggestions, and Tap Stickers">
-  </figure>
   <h1>{{ intro title }}</h1>
   <p class="c-sum">{{ intro summary }}</p>
 
@@ -101,9 +80,26 @@
     <div><dt>{{ intro fact 4 name }}</dt><dd>{{ intro fact 4 value }}</dd></div>
     <div><dt>{{ intro fact 5 name }}</dt><dd>{{ intro fact 5 value }}</dd></div>
   </dl>
+</section>
+
+<div class="ed-read" role="group" aria-label="How much to read">
+  <button type="button" data-read="quick" aria-pressed="false">Quick read <small>2 min</small></button>
+  <button type="button" data-read="full" aria-pressed="true">Full story</button>
+</div>
+<figure class="ed-hero">
+  <img class="hero-vid" src="/images/hero-opal-L.jpg" width="1920" height="1200" alt="Three Opal features: the calendar and to-do list, break suggestions, and Tap Stickers">
+  </figure>
 
 
 
+<!-- ═══ At a glance ══════════════════════════════════════════════════════ -->
+<section class="ed-glance" aria-labelledby="glance-h">
+  <p class="c-label" id="glance-h">{{ glance label }}</p>
+  <dl>
+    <div><dt>{{ glance 1 number }}</dt><dd>{{ glance 1 meaning }}</dd></div>
+    <div><dt>{{ glance 2 number }}</dt><dd>{{ glance 2 meaning }}</dd></div>
+    <div><dt>{{ glance 3 number }}</dt><dd>{{ glance 3 meaning }}</dd></div>
+  </dl>
 </section>
 
 <!-- ═══ Overview ═════════════════════════════════════════════════════════ -->
@@ -149,6 +145,18 @@
   </details>
 </section>
 
+
+<!-- ═══ Key moments ══════════════════════════════════════════════════════ -->
+<section class="c-sec ed-moments" id="moments">
+  <p class="c-label">{{ moments label }}</p>
+  <h2>{{ moments heading }}</h2>
+  <ol>
+    <li><b>{{ moment 1 number }}</b><span>{{ moment 1 text }}</span></li>
+    <li><b>{{ moment 2 number }}</b><span>{{ moment 2 text }}</span></li>
+    <li><b>{{ moment 3 number }}</b><span>{{ moment 3 text }}</span></li>
+  </ol>
+</section>
+
 <!-- ═══ Design ═══════════════════════════════════════════════════════════ -->
 <section class="c-sec" id="design">
   <p class="c-label">{{ made label }}</p>
@@ -170,6 +178,17 @@
            alt="The Opal pause screen over a photo of Paris, suggesting &ldquo;Have you danced today?&rdquo; with a Wait for 18s button">
       <figcaption>{{ made caption 3 }}</figcaption>
     </figure>
+  </div>
+</section>
+
+
+<!-- ═══ Photos ═══════════════════════════════════════════════════════════ -->
+<section class="c-sec ed-photos" id="photos">
+  <p class="c-label">{{ photos label }}</p>
+  <div class="ed-photos__grid">
+    <figure class="ed-w"><img src="/images/opal-calendar.jpg" width="1600" height="1013" loading="lazy" alt="The Opal calendar with classes, tasks and to-dos in one plan"><figcaption>{{ photo 1 caption }}</figcaption></figure>
+    <figure class="ed-w"><img src="/images/opal-stickers.jpg" width="1600" height="1013" loading="lazy" alt="Opal Tap Stickers: scanning a gem sticker to start a block"><figcaption>{{ photo 2 caption }}</figcaption></figure>
+    <figure class="ed-wide"><img src="/images/opal-breaks.jpg" width="1600" height="1013" loading="lazy" alt="Opal break suggestions on the pause screen"><figcaption>{{ photo 3 caption }}</figcaption></figure>
   </div>
 </section>
 

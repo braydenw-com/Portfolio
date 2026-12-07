@@ -141,3 +141,33 @@ I left more comfortable working inside complexity, sharing unfinished work, and 
 
 ## more label
 View more
+
+## glance label
+At a glance
+
+## glance 1 number
+18 hrs
+
+## glance 1 meaning
+from the ask on Thursday to the playback on Friday
+
+## glance 2 number
+2
+
+## glance 2 meaning
+IBM Support pages redesigned, now live on ibm.com
+
+## glance 3 number
+12 wks
+
+## glance 3 meaning
+on IBM’s Core Software Data Design team in Austin
+
+## photos label
+The pages, live
+
+## photo 1 caption
+**IBM Platinum Experience** The banner
+
+## photo 2 caption
+**IBM Platinum Support** The full page on ibm.com

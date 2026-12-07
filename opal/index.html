@@ -2298,51 +2298,93 @@ button.c-link{font:inherit;cursor:pointer;background:none}
 }
 @media (max-width:620px){[data-page="resume"] .rs-skill{grid-template-columns:1fr;gap:.2rem}}
 
+/* ═══ Editorial case studies (body.ed) ═══════════════════════════════════
+   Warm paper, serif headlines, small caps labels, big numbers, big photos. */
+.ed{--paper:#f6f3ee;--ink:#141414;--soft:#6b665e;--rule:#ddd7cc;--accent:var(--blue);
+  background:var(--paper);color:var(--ink)}
+.ed .g-wrap{max-width:none;margin:0;padding:0;background:var(--paper)}
+.ed .foot{background:var(--paper)}
+.ed-top{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.9rem clamp(1.2rem,4vw,3rem);background:color-mix(in srgb,var(--paper) 88%,transparent);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--rule);font-family:var(--display)}
+.ed-top__name{font-weight:600;letter-spacing:-.02em;color:var(--ink);text-decoration:none}
+.ed-top nav{display:flex;gap:clamp(.8rem,2vw,1.6rem);align-items:center;flex-wrap:wrap}
+.ed-top nav a{color:var(--ink);text-decoration:none;font-size:.95rem}
+.ed-top nav a:hover{color:var(--accent)}
+.ed-top .ed-top__hi{background:var(--ink);color:var(--paper);padding:.45rem .9rem;border-radius:99px}
+.ed-top .ed-top__hi:hover{color:var(--paper);background:var(--accent)}
+@media (max-width:700px){.ed-top nav a:not(.ed-top__hi):not([href="/resume"]){display:none}}
+
+.ed .c-open,.ed .c-sec,.ed .c-more,.ed-glance,.ed-read{max-width:72rem;margin-inline:auto;padding-inline:clamp(1.2rem,4vw,3rem)}
+.ed .c-open{padding-top:clamp(3rem,8vw,6rem)}
+.ed .c-open h1{font-family:'IBM Plex Serif',Georgia,serif;font-weight:300;font-size:clamp(2.6rem,6.4vw,5.6rem);
+  letter-spacing:-.03em;line-height:1.02;max-width:18ch;color:var(--ink)}
+.ed .c-sum{font-size:clamp(1.1rem,1.6vw,1.35rem);line-height:1.5;max-width:46rem;color:var(--ink)}
+.ed .c-facts{border-top:1px solid var(--ink);padding-top:1.2rem;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr))}
+.ed .c-facts dt,.ed .c-label{text-transform:uppercase;letter-spacing:.14em;font-size:.72rem;font-weight:600;color:var(--soft)}
+.ed .c-label{margin-bottom:1rem}
+.ed .c-sec h2{font-family:'IBM Plex Serif',Georgia,serif;font-weight:300;font-size:clamp(1.9rem,3.8vw,3.2rem);letter-spacing:-.025em;color:var(--ink)}
+.ed .c-sec{border-top:1px solid var(--rule);margin-top:clamp(4rem,8vw,6.5rem);padding-top:clamp(2.5rem,5vw,4rem)}
+
+.ed-read{display:flex;gap:.5rem;margin-top:2.5rem;margin-bottom:1.5rem}
+.ed-read button{font:inherit;font-family:var(--display);font-size:.95rem;padding:.6rem 1.1rem;border-radius:99px;cursor:pointer;
+  border:1px solid var(--ink);background:transparent;color:var(--ink);min-height:44px}
+.ed-read button small{opacity:.6;margin-left:.3rem}
+.ed-read button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.no-js .ed-read{display:none}
+
+.ed-hero{margin:0 auto;max-width:90rem;padding-inline:clamp(.6rem,2vw,1.5rem)}
+.ed-hero img,.ed-photos img,.ed .c-feat img,.ed .c-cover img{width:100%;height:auto;display:block;border-radius:6px}
+
+.ed-glance{margin-top:clamp(4rem,8vw,6rem)}
+.ed-glance dl{margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:2rem;border-top:1px solid var(--ink);padding-top:2rem}
+.ed-glance dt{font-family:'IBM Plex Serif',Georgia,serif;font-weight:300;font-size:clamp(3.2rem,7vw,5.6rem);line-height:1;letter-spacing:-.04em;color:var(--accent)}
+.ed-glance dd{margin:.8rem 0 0;font-size:1.05rem;line-height:1.45;max-width:22rem}
+
+.ed-moments ol{list-style:none;margin:2.5rem 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(12rem,1fr));gap:1rem}
+.ed-moments li{background:#fff;border:1px solid var(--rule);border-radius:6px;padding:1.6rem}
+.ed-moments b{display:block;font-family:'IBM Plex Serif',Georgia,serif;font-weight:300;font-size:3.4rem;line-height:1;letter-spacing:-.03em}
+.ed-moments span{display:block;margin-top:.7rem;color:var(--soft);line-height:1.45}
+
+.ed-photos__grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(.8rem,2vw,1.5rem);margin-top:1.5rem}
+.ed-photos figure{margin:0}
+.ed-photos .ed-wide{grid-column:1/-1}
+.ed-photos .ed-t img{aspect-ratio:3/4;object-fit:cover}
+.ed-photos figcaption{margin-top:.7rem;font-size:.95rem;color:var(--soft)}
+.ed-photos figcaption b{color:var(--ink);margin-right:.4rem}
+@media (max-width:620px){.ed-photos__grid{grid-template-columns:1fr}}
+
+/* Quick read: keep the photos, numbers, what was made and the reflection. */
+.ed[data-read="quick"] :is(.ed-moments,.c-how,#decision,#insight,#result,#story .c-probs,.c-quote,.c-try,.c-sec .c-body){display:none}
+.ed[data-read="quick"] :is(#takeaway .c-body,#story .c-body){display:block}
+.ed .c-sec>.c-label{order:-3;margin:0 0 1rem;color:var(--soft);font-size:.72rem}
+.ed-hero .hero-vid,.ed-hero video{position:static;height:auto;aspect-ratio:16/10;object-fit:cover}
+.ed-hero{position:relative}
+
 </style>
 </head>
-<body class="no-js v2" data-page="opal">
+<body class="no-js v2 ed" data-page="opal">
 <script>document.body.classList.remove('no-js');</script>
 
 <a class="skip" href="#story">Skip to the story</a>
 <!-- Icon sprite (lucide), shared by every page that shows Slack UI. -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-smile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" x2="9.01" y1="9" y2="9"/><line x1="15" x2="15.01" y1="9" y2="9"/></symbol><symbol id="i-msg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol><symbol id="i-share" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></symbol><symbol id="i-bookmark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></symbol><symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 17v5"/><path d="M9 10.76a2 2 0 0 1-1.11 1.79l-1.78.9A2 2 0 0 0 5 15.24V16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-.76a2 2 0 0 0-1.11-1.79l-1.78-.9A2 2 0 0 1 15 10.76V7a1 1 0 0 1 1-1 2 2 0 0 0 0-4H8a2 2 0 0 0 0 4 1 1 0 0 1 1 1z"/></symbol><symbol id="i-more" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/></symbol><symbol id="i-hash" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="9" y2="9"/><line x1="4" x2="20" y1="15" y2="15"/><line x1="10" x2="8" y1="3" y2="21"/><line x1="16" x2="14" y1="3" y2="21"/></symbol><symbol id="i-bell" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.268 21a2 2 0 0 0 3.464 0"/><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"/></symbol><symbol id="i-belloff" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.268 21a2 2 0 0 0 3.464 0"/><path d="M17 17H4a1 1 0 0 1-.74-1.673C4.59 13.956 6 12.499 6 8a6 6 0 0 1 .258-1.742"/><path d="m2 2 20 20"/><path d="M8.668 3.01A6 6 0 0 1 18 8c0 2.687.77 4.653 1.707 6.05"/></symbol><symbol id="i-vol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"/><path d="M16 9a5 5 0 0 1 0 6"/><path d="M19.364 18.364a9 9 0 0 0 0-12.728"/></symbol><symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol><symbol id="i-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol><symbol id="i-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></symbol></svg>
 
-<header class="g-hello">
-  <div class="h-bar" id="h-bar">
-    <a class="h-bar__name" href="/">Brayden Wisniewski</a>
-    <nav class="h-bar__links" aria-label="Sections">
-      <a href="/#work" aria-current="page">Work</a>
-      <a href="/about">About</a>
-      <a href="/resume">Résumé</a>
-      <a class="h-bar__wide" href="https://linkedin.com/in/braydenwisniewski" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="mailto:brayden@braydenw.com">Say Hello</a>
-    </nav>
-  </div>
-  <div class="g-hello__body">
-    <a class="g-mark g-mark--link" href="/"><span>Brayden</span> <span>Wisniewski</span></a>
-    <p class="g-hey">Product designer making complex systems feel clear.</p>
-    <div class="g-hello__row">
-      <p>UX at SCAD, graduating March 2027. Open to new-grad product design roles. <a href="/resume">Résumé</a> · <a class="c-link" href="mailto:brayden@braydenw.com">Say hello</a></p>
-    </div>
-  </div>
+<header class="ed-top">
+  <a class="ed-top__name" href="/">Brayden Wisniewski</a>
+  <nav aria-label="Main">
+    <a href="/#work" aria-current="page">Work</a>
+    <a href="/about">About</a>
+    <a href="/resume">Résumé</a>
+    <a href="https://linkedin.com/in/braydenwisniewski" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="ed-top__hi" href="mailto:brayden@braydenw.com">Say hello</a>
+  </nav>
 </header>
-
-<nav class="h-pill-nav" id="h-pill-nav" aria-label="Sections, pinned" hidden>
-  <a href="/">Home</a>
-  <a href="/#work" aria-current="page">Work</a>
-  <a href="/about">About</a>
-      <a href="/resume">Résumé</a>
-  <a class="h-bar__wide" href="https://linkedin.com/in/braydenwisniewski" target="_blank" rel="noopener">LinkedIn</a>
-  <a class="h-pill-nav__hi" href="mailto:brayden@braydenw.com">Say Hello</a>
-</nav>
 
 <main id="top" class="g-wrap cs">
 
 <!-- ═══ Opening ══════════════════════════════════════════════════════════ -->
 <section class="c-open">
-  <figure class="c-cover c-cover--top c-cover--hero">
-    <img class="hero-vid" src="/images/hero-opal-L.jpg" width="1920" height="1200" alt="Three Opal features: the calendar and to-do list, break suggestions, and Tap Stickers">
-  </figure>
   <h1>Making focus feel a little easier</h1>
   <p class="c-sum">Opal already blocks distractions. With two teammates, I designed an expansion of the app around planning, motivation, and breaks worth taking, built from a 30-student survey and tested with 23 more. I led the research and designed the Tap Sticker scanning.</p>
 
@@ -2353,9 +2395,26 @@ button.c-link{font:inherit;cursor:pointer;background:none}
     <div><dt>Project</dt><dd>Expansion of the Opal app</dd></div>
     <div><dt>Recognition</dt><dd><a class="c-link" href="https://indigoaward.com/winners/11033" target="_blank" rel="noopener">Indigo Design Award</a></dd></div>
   </dl>
+</section>
+
+<div class="ed-read" role="group" aria-label="How much to read">
+  <button type="button" data-read="quick" aria-pressed="false">Quick read <small>2 min</small></button>
+  <button type="button" data-read="full" aria-pressed="true">Full story</button>
+</div>
+<figure class="ed-hero">
+  <img class="hero-vid" src="/images/hero-opal-L.jpg" width="1920" height="1200" alt="Three Opal features: the calendar and to-do list, break suggestions, and Tap Stickers">
+  </figure>
 
 
 
+<!-- ═══ At a glance ══════════════════════════════════════════════════════ -->
+<section class="ed-glance" aria-labelledby="glance-h">
+  <p class="c-label" id="glance-h">At a glance</p>
+  <dl>
+    <div><dt>30</dt><dd>college students surveyed before we designed anything</dd></div>
+    <div><dt>23</dt><dd>students tested the designs, and we fixed what tripped them up</dd></div>
+    <div><dt>3</dt><dd>new features for the whole cycle: plan, focus, step away</dd></div>
+  </dl>
 </section>
 
 <!-- ═══ Overview ═════════════════════════════════════════════════════════ -->
@@ -2401,6 +2460,18 @@ button.c-link{font:inherit;cursor:pointer;background:none}
   </details>
 </section>
 
+
+<!-- ═══ Key moments ══════════════════════════════════════════════════════ -->
+<section class="c-sec ed-moments" id="moments">
+  <p class="c-label">Key moments</p>
+  <h2>Survey, compare, test.</h2>
+  <ol>
+    <li><b>30</b><span>students surveyed about how they study and what distracts them</span></li>
+    <li><b>3</b><span>apps compared: Forest, Finch, and Focus Friend</span></li>
+    <li><b>23</b><span>students in usability testing</span></li>
+  </ol>
+</section>
+
 <!-- ═══ Design ═══════════════════════════════════════════════════════════ -->
 <section class="c-sec" id="design">
   <p class="c-label">What we made</p>
@@ -2422,6 +2493,17 @@ button.c-link{font:inherit;cursor:pointer;background:none}
            alt="The Opal pause screen over a photo of Paris, suggesting &ldquo;Have you danced today?&rdquo; with a Wait for 18s button">
       <figcaption><b>Break Suggestions</b>When you reach for a blocked app, Opal’s pause screen suggests something better to do: step outside, read, dance.</figcaption>
     </figure>
+  </div>
+</section>
+
+
+<!-- ═══ Photos ═══════════════════════════════════════════════════════════ -->
+<section class="c-sec ed-photos" id="photos">
+  <p class="c-label">A closer look</p>
+  <div class="ed-photos__grid">
+    <figure class="ed-w"><img src="/images/opal-calendar.jpg" width="1600" height="1013" loading="lazy" alt="The Opal calendar with classes, tasks and to-dos in one plan"><figcaption><b>Calendar</b> One plan inside Opal</figcaption></figure>
+    <figure class="ed-w"><img src="/images/opal-stickers.jpg" width="1600" height="1013" loading="lazy" alt="Opal Tap Stickers: scanning a gem sticker to start a block"><figcaption><b>Tap Stickers</b> Tap a sticker to start that spot’s block</figcaption></figure>
+    <figure class="ed-wide"><img src="/images/opal-breaks.jpg" width="1600" height="1013" loading="lazy" alt="Opal break suggestions on the pause screen"><figcaption><b>Break Suggestions</b> Something better to do than scroll</figcaption></figure>
   </div>
 </section>
 
@@ -3210,6 +3292,21 @@ button.c-link{font:inherit;cursor:pointer;background:none}
   if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){size()});
   cv.addEventListener('contextmenu',function(e){e.preventDefault()});
   cv.addEventListener('touchstart',function(e){e.preventDefault()},{passive:false});
+})();
+
+/* Case studies: Quick read hides the process; Full story shows everything. */
+(function(){
+  var b=document.querySelectorAll('.ed-read button');
+  if(!b.length)return;
+  function set(m,save){
+    document.body.setAttribute('data-read',m);
+    b.forEach(function(x){x.setAttribute('aria-pressed',String(x.dataset.read===m))});
+    if(m==='full')document.querySelectorAll('.ed .c-how').forEach(function(d){d.open=true});
+    if(save)try{localStorage.setItem('read',m)}catch(e){}
+  }
+  var s;try{s=localStorage.getItem('read')}catch(e){}
+  set(s==='quick'?'quick':'full');
+  b.forEach(function(x){x.addEventListener('click',function(){set(x.dataset.read,true)})});
 })();
 
 </script>

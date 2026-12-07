@@ -186,3 +186,63 @@ Our heuristic review told us where to look. Only watching people get stuck showe
 
 ## more label
 View more
+
+## glance label
+At a glance
+
+## glance 1 number
+8/8
+
+## glance 1 meaning
+found a saved message after the redesign, up from 3/8
+
+## glance 2 number
+8/8
+
+## glance 2 meaning
+managed their notifications after the redesign, up from 2/8
+
+## glance 3 number
+20
+
+## glance 3 meaning
+everyday Slack workflows reviewed against Nielsen’s heuristics
+
+## moments label
+Key moments
+
+## moments heading
+Research first, then two small changes.
+
+## moment 1 number
+20
+
+## moment 1 text
+heuristic reviews of everyday Slack workflows
+
+## moment 2 number
+8
+
+## moment 2 text
+moderated tests of the current product
+
+## moment 3 number
+8
+
+## moment 3 text
+unmoderated tests of the redesign, with new people
+
+## photos label
+Before and after
+
+## photo 1 caption
+**Before** Saved, Pinned, and Later
+
+## photo 2 caption
+**After** Save for Me, Pin for Everyone
+
+## photo 3 caption
+**Before** Notification controls across menus
+
+## photo 4 caption
+**After** Every control in one place, with a status

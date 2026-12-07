@@ -159,3 +159,60 @@ The goal was to make putting the phone down feel better than picking it back up.
 
 ## more label
 View more
+
+## glance label
+At a glance
+
+## glance 1 number
+30
+
+## glance 1 meaning
+college students surveyed before we designed anything
+
+## glance 2 number
+23
+
+## glance 2 meaning
+students tested the designs, and we fixed what tripped them up
+
+## glance 3 number
+3
+
+## glance 3 meaning
+new features for the whole cycle: plan, focus, step away
+
+## moments label
+Key moments
+
+## moments heading
+Survey, compare, test.
+
+## moment 1 number
+30
+
+## moment 1 text
+students surveyed about how they study and what distracts them
+
+## moment 2 number
+3
+
+## moment 2 text
+apps compared: Forest, Finch, and Focus Friend
+
+## moment 3 number
+23
+
+## moment 3 text
+students in usability testing
+
+## photos label
+A closer look
+
+## photo 1 caption
+**Calendar** One plan inside Opal
+
+## photo 2 caption
+**Tap Stickers** Tap a sticker to start that spot’s block
+
+## photo 3 caption
+**Break Suggestions** Something better to do than scroll

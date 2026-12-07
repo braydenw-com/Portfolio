@@ -744,3 +744,18 @@
   cv.addEventListener('contextmenu',function(e){e.preventDefault()});
   cv.addEventListener('touchstart',function(e){e.preventDefault()},{passive:false});
 })();
+
+/* Case studies: Quick read hides the process; Full story shows everything. */
+(function(){
+  var b=document.querySelectorAll('.ed-read button');
+  if(!b.length)return;
+  function set(m,save){
+    document.body.setAttribute('data-read',m);
+    b.forEach(function(x){x.setAttribute('aria-pressed',String(x.dataset.read===m))});
+    if(m==='full')document.querySelectorAll('.ed .c-how').forEach(function(d){d.open=true});
+    if(save)try{localStorage.setItem('read',m)}catch(e){}
+  }
+  var s;try{s=localStorage.getItem('read')}catch(e){}
+  set(s==='quick'?'quick':'full');
+  b.forEach(function(x){x.addEventListener('click',function(){set(x.dataset.read,true)})});
+})();
