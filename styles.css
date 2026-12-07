@@ -2248,65 +2248,15 @@ button.c-link{font:inherit;cursor:pointer;background:none}
 }
 @media (max-width:620px){[data-page="resume"] .rs-skill{grid-template-columns:1fr;gap:.2rem}}
 
-/* ═══ Editorial case studies (body.ed) ═══════════════════════════════════
-   Warm paper, serif headlines, small caps labels, big numbers, big photos. */
-.ed{--paper:#f6f3ee;--ink:#141414;--soft:#6b665e;--rule:#ddd7cc;--accent:var(--blue);
-  background:var(--paper);color:var(--ink)}
-.ed .g-wrap{max-width:none;margin:0;padding:0;background:var(--paper)}
-.ed .foot{background:var(--paper)}
-.ed-top{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:1rem;
-  padding:.9rem clamp(1.2rem,4vw,3rem);background:color-mix(in srgb,var(--paper) 88%,transparent);
-  backdrop-filter:blur(10px);border-bottom:1px solid var(--rule);font-family:var(--display)}
-.ed-top__name{font-weight:600;letter-spacing:-.02em;color:var(--ink);text-decoration:none}
-.ed-top nav{display:flex;gap:clamp(.8rem,2vw,1.6rem);align-items:center;flex-wrap:wrap}
-.ed-top nav a{color:var(--ink);text-decoration:none;font-size:.95rem}
-.ed-top nav a:hover{color:var(--accent)}
-.ed-top .ed-top__hi{background:var(--ink);color:var(--paper);padding:.45rem .9rem;border-radius:99px}
-.ed-top .ed-top__hi:hover{color:var(--paper);background:var(--accent)}
-@media (max-width:700px){.ed-top nav a:not(.ed-top__hi):not([href="/resume"]){display:none}}
-
-.ed .c-open,.ed .c-sec,.ed .c-more,.ed-glance,.ed-read{max-width:72rem;margin-inline:auto;padding-inline:clamp(1.2rem,4vw,3rem)}
-.ed .c-open{padding-top:clamp(3rem,8vw,6rem)}
-.ed .c-open h1{font-family:'IBM Plex Serif',Georgia,serif;font-weight:300;font-size:clamp(2.6rem,6.4vw,5.6rem);
-  letter-spacing:-.03em;line-height:1.02;max-width:18ch;color:var(--ink)}
-.ed .c-sum{font-size:clamp(1.1rem,1.6vw,1.35rem);line-height:1.5;max-width:46rem;color:var(--ink)}
-.ed .c-facts{border-top:1px solid var(--ink);padding-top:1.2rem;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr))}
-.ed .c-facts dt,.ed .c-label{text-transform:uppercase;letter-spacing:.14em;font-size:.72rem;font-weight:600;color:var(--soft)}
-.ed .c-label{margin-bottom:1rem}
-.ed .c-sec h2{font-family:'IBM Plex Serif',Georgia,serif;font-weight:300;font-size:clamp(1.9rem,3.8vw,3.2rem);letter-spacing:-.025em;color:var(--ink)}
-.ed .c-sec{border-top:1px solid var(--rule);margin-top:clamp(4rem,8vw,6.5rem);padding-top:clamp(2.5rem,5vw,4rem)}
-
-.ed-read{display:flex;gap:.5rem;margin-top:2.5rem;margin-bottom:1.5rem}
-.ed-read button{font:inherit;font-family:var(--display);font-size:.95rem;padding:.6rem 1.1rem;border-radius:99px;cursor:pointer;
-  border:1px solid var(--ink);background:transparent;color:var(--ink);min-height:44px}
-.ed-read button small{opacity:.6;margin-left:.3rem}
-.ed-read button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
-.no-js .ed-read{display:none}
-
-.ed-hero{margin:0 auto;max-width:90rem;padding-inline:clamp(.6rem,2vw,1.5rem)}
-.ed-hero img,.ed-photos img,.ed .c-feat img,.ed .c-cover img{width:100%;height:auto;display:block;border-radius:6px}
-
-.ed-glance{margin-top:clamp(4rem,8vw,6rem)}
-.ed-glance dl{margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:2rem;border-top:1px solid var(--ink);padding-top:2rem}
-.ed-glance dt{font-family:'IBM Plex Serif',Georgia,serif;font-weight:300;font-size:clamp(3.2rem,7vw,5.6rem);line-height:1;letter-spacing:-.04em;color:var(--accent)}
-.ed-glance dd{margin:.8rem 0 0;font-size:1.05rem;line-height:1.45;max-width:22rem}
-
-.ed-moments ol{list-style:none;margin:2.5rem 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(12rem,1fr));gap:1rem}
-.ed-moments li{background:#fff;border:1px solid var(--rule);border-radius:6px;padding:1.6rem}
-.ed-moments b{display:block;font-family:'IBM Plex Serif',Georgia,serif;font-weight:300;font-size:3.4rem;line-height:1;letter-spacing:-.03em}
-.ed-moments span{display:block;margin-top:.7rem;color:var(--soft);line-height:1.45}
-
-.ed-photos__grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(.8rem,2vw,1.5rem);margin-top:1.5rem}
-.ed-photos figure{margin:0}
-.ed-photos .ed-wide{grid-column:1/-1}
-.ed-photos .ed-t img{aspect-ratio:3/4;object-fit:cover}
-.ed-photos figcaption{margin-top:.7rem;font-size:.95rem;color:var(--soft)}
-.ed-photos figcaption b{color:var(--ink);margin-right:.4rem}
-@media (max-width:620px){.ed-photos__grid{grid-template-columns:1fr}}
-
-/* Quick read: keep the photos, numbers, what was made and the reflection. */
-.ed[data-read="quick"] :is(.ed-moments,.c-how,#decision,#insight,#result,#story .c-probs,.c-quote,.c-try,.c-sec .c-body){display:none}
-.ed[data-read="quick"] :is(#takeaway .c-body,#story .c-body){display:block}
-.ed .c-sec>.c-label{order:-3;margin:0 0 1rem;color:var(--soft);font-size:.72rem}
-.ed-hero .hero-vid,.ed-hero video{position:static;height:auto;aspect-ratio:16/10;object-fit:cover}
-.ed-hero{position:relative}
+/* Case studies: Quick read / Full story switch, and photo galleries. */
+.c-read{display:flex;gap:.5rem;margin-top:2rem;font-family:var(--display)}
+.c-read button{font:inherit;font-size:.95rem;min-height:44px;padding:.55rem 1.1rem;border-radius:99px;cursor:pointer;
+  border:1px solid var(--h-line);background:#fff;color:var(--h-text)}
+.c-read button:hover{border-color:var(--blue);color:var(--blue)}
+.c-read button[aria-pressed="true"]{background:var(--blue);border-color:var(--blue);color:#fff}
+.no-js .c-read{display:none}
+.c-gal{margin-top:2rem;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2.5rem 2rem}
+.c-gal .c-feat img{aspect-ratio:auto;height:auto;object-fit:contain;background:var(--h-fill)}
+.c-gal__wide{grid-column:1/-1}
+@media (max-width:620px){.c-gal{grid-template-columns:1fr}}
+body[data-read="quick"] :is(.c-long,.c-how,#decision,#insight,#result,#story .c-probs,.c-try){display:none}

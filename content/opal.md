@@ -209,10 +209,10 @@ students in usability testing
 A closer look
 
 ## photo 1 caption
-**Calendar** One plan inside Opal
+**Calendar**One plan inside Opal
 
 ## photo 2 caption
-**Tap Stickers** Tap a sticker to start that spot’s block
+**Tap Stickers**Tap a sticker to start that spot’s block
 
 ## photo 3 caption
-**Break Suggestions** Something better to do than scroll
+**Break Suggestions**Something better to do than scroll

@@ -49,27 +49,48 @@
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Open+Sans:ital,wght@0,300..700;1,300..600&family=Lato:wght@400;700;900&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Serif:wght@300;400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
-<body class="no-js v2 ed" data-page="ibm">
+<body class="no-js v2" data-page="ibm">
 <script>document.body.classList.remove('no-js');</script>
 
 <a class="skip" href="#story">Skip to the story</a>
 <!-- @include icons -->
 
-<header class="ed-top">
-  <a class="ed-top__name" href="/">{{ site/first name }} {{ site/last name }}</a>
-  <nav aria-label="Main">
-    <a href="/#work" aria-current="page">Work</a>
-    <a href="/about">About</a>
-    <a href="/resume">Résumé</a>
-    <a href="https://linkedin.com/in/braydenwisniewski" target="_blank" rel="noopener">LinkedIn</a>
-    <a class="ed-top__hi" href="mailto:brayden@braydenw.com">Say hello</a>
-  </nav>
+<header class="g-hello">
+  <div class="h-bar" id="h-bar">
+    <a class="h-bar__name" href="/">Brayden Wisniewski</a>
+    <nav class="h-bar__links" aria-label="Sections">
+      <a href="/#work" aria-current="page">Work</a>
+      <a href="/about">About</a>
+      <a href="/resume">Résumé</a>
+      <a class="h-bar__wide" href="https://linkedin.com/in/braydenwisniewski" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="mailto:brayden@braydenw.com">Say Hello</a>
+    </nav>
+  </div>
+  <div class="g-hello__body">
+    <a class="g-mark g-mark--link" href="/"><span>{{ site/first name }}</span> <span>{{ site/last name }}</span></a>
+    <p class="g-hey">{{ site/tagline }}</p>
+    <div class="g-hello__row">
+      <p>{{ site/status }}</p>
+    </div>
+  </div>
 </header>
+
+<nav class="h-pill-nav" id="h-pill-nav" aria-label="Sections, pinned" hidden>
+  <a href="/">Home</a>
+  <a href="/#work" aria-current="page">Work</a>
+  <a href="/about">About</a>
+      <a href="/resume">Résumé</a>
+  <a class="h-bar__wide" href="https://linkedin.com/in/braydenwisniewski" target="_blank" rel="noopener">LinkedIn</a>
+  <a class="h-pill-nav__hi" href="mailto:brayden@braydenw.com">Say Hello</a>
+</nav>
 
 <main id="top" class="g-wrap cs">
 
 <!-- ═══ Opening ══════════════════════════════════════════════════════════ -->
 <section class="c-open">
+  <figure class="c-cover c-cover--top c-cover--hero">
+    <img class="hero-vid" src="/images/hero-ibm-L.jpg" width="1920" height="1200" alt="IBM Platinum Experience and IBM Sovereign Support pages, the Sovereign page in front with its glass-block banner">
+  </figure>
   <h1>{{ intro title }}</h1>
   <p class="c-sum">{{ intro summary }}</p>
 
@@ -79,22 +100,16 @@
     <div><dt>{{ intro fact 3 name }}</dt><dd>{{ intro fact 3 value }}</dd></div>
     <div><dt>{{ intro fact 4 name }}</dt><dd>{{ intro fact 4 value }}</dd></div>
   </dl>
+  <div class="c-read" role="group" aria-label="How much to read">
+    <button type="button" data-read="quick" aria-pressed="false">Quick read</button>
+    <button type="button" data-read="full" aria-pressed="true">Full story</button>
+  </div>
 </section>
 
-<div class="ed-read" role="group" aria-label="How much to read">
-  <button type="button" data-read="quick" aria-pressed="false">Quick read <small>2 min</small></button>
-  <button type="button" data-read="full" aria-pressed="true">Full story</button>
-</div>
-<figure class="ed-hero">
-  <img class="hero-vid" src="/images/hero-ibm-L.jpg" width="1920" height="1200" alt="IBM Platinum Experience and IBM Sovereign Support pages, the Sovereign page in front with its glass-block banner">
-  </figure>
-
-
-
 <!-- ═══ At a glance ══════════════════════════════════════════════════════ -->
-<section class="ed-glance" aria-labelledby="glance-h">
-  <p class="c-label" id="glance-h">{{ glance label }}</p>
-  <dl>
+<section class="c-sec" id="glance">
+  <p class="c-label">{{ glance label }}</p>
+  <dl class="c-stats c-stats--3">
     <div><dt>{{ glance 1 number }}</dt><dd>{{ glance 1 meaning }}</dd></div>
     <div><dt>{{ glance 2 number }}</dt><dd>{{ glance 2 meaning }}</dd></div>
     <div><dt>{{ glance 3 number }}</dt><dd>{{ glance 3 meaning }}</dd></div>
@@ -155,13 +170,12 @@
   <p class="c-links">{{ did ibm support pages links }}</p>
 </section>
 
-
 <!-- ═══ Photos ═══════════════════════════════════════════════════════════ -->
-<section class="c-sec ed-photos" id="photos">
+<section class="c-sec" id="photos">
   <p class="c-label">{{ photos label }}</p>
-  <div class="ed-photos__grid">
-    <figure class="ed-wide"><img src="/images/ibm-platinum-hero.jpg" width="1501" height="668" loading="lazy" alt="The IBM Platinum Experience banner: serif headline, Get started button, and an isometric illustration of two people beside a glowing ring"><figcaption>{{ photo 1 caption }}</figcaption></figure>
-    <figure class="ed-wide"><img src="/images/ibm-platinum.jpg" width="1800" height="1013" loading="lazy" alt="The redesigned IBM Platinum Support page, live on ibm.com"><figcaption>{{ photo 2 caption }}</figcaption></figure>
+  <div class="c-gal">
+    <figure class="c-feat c-gal__wide"><img src="/images/ibm-platinum-hero.jpg" width="1501" height="668" loading="lazy" alt="The IBM Platinum Experience banner: serif headline, Get started button, and an isometric illustration of two people beside a glowing ring"><figcaption>{{ photo 1 caption }}</figcaption></figure>
+    <figure class="c-feat c-gal__wide"><img src="/images/ibm-platinum.jpg" width="1800" height="1013" loading="lazy" alt="The redesigned IBM Platinum Support page, live on ibm.com"><figcaption>{{ photo 2 caption }}</figcaption></figure>
   </div>
 </section>
 

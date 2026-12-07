@@ -167,7 +167,7 @@ on IBM’s Core Software Data Design team in Austin
 The pages, live
 
 ## photo 1 caption
-**IBM Platinum Experience** The banner
+**IBM Platinum Experience**The banner
 
 ## photo 2 caption
-**IBM Platinum Support** The full page on ibm.com
+**IBM Platinum Support**The full page on ibm.com

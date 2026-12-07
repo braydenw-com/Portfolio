@@ -236,13 +236,13 @@ unmoderated tests of the redesign, with new people
 Before and after
 
 ## photo 1 caption
-**Before** Saved, Pinned, and Later
+**Before**Saved, Pinned, and Later
 
 ## photo 2 caption
-**After** Save for Me, Pin for Everyone
+**After**Save for Me, Pin for Everyone
 
 ## photo 3 caption
-**Before** Notification controls across menus
+**Before**Notification controls across menus
 
 ## photo 4 caption
-**After** Every control in one place, with a status
+**After**Every control in one place, with a status

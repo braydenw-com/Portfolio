@@ -747,12 +747,11 @@
 
 /* Case studies: Quick read hides the process; Full story shows everything. */
 (function(){
-  var b=document.querySelectorAll('.ed-read button');
+  var b=document.querySelectorAll('.c-read button');
   if(!b.length)return;
   function set(m,save){
     document.body.setAttribute('data-read',m);
     b.forEach(function(x){x.setAttribute('aria-pressed',String(x.dataset.read===m))});
-    if(m==='full')document.querySelectorAll('.ed .c-how').forEach(function(d){d.open=true});
     if(save)try{localStorage.setItem('read',m)}catch(e){}
   }
   var s;try{s=localStorage.getItem('read')}catch(e){}
