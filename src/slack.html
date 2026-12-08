@@ -120,6 +120,17 @@
   </div>
 </section>
 
+<!-- ═══ Quick read only: the short version, in its own words ═════════════ -->
+<section class="c-sec c-side c-qv" id="quick">
+  <p class="c-label">The short version</p>
+  <h2>The whole story, in 3 points.</h2>
+  <ul class="c-probs c-qv__list">
+    <li><figure class="c-qv__img"><img src="/images/slack-save-before.jpg" loading="lazy" alt="Slack before: Saved, Pinned and Later side by side"></figure><b>What broke</b><span>8 people tried everyday Slack tasks. Only 3 found a saved message, and 2 managed their notifications.</span></li>
+    <li><figure class="c-qv__img"><img src="/images/slack-save-after.jpg" loading="lazy" alt="Slack after: Save for Me and Pin for Everyone"></figure><b>What we changed</b><span>Clearer words and visible state: Save for Me, Pin for Everyone, and one place for alerts.</span></li>
+    <li><figure class="c-qv__img"><img src="/images/slack-notif-after.jpg" loading="lazy" alt="Slack after: every notification control in one place, with a status"></figure><b>What happened</b><span>8 new people tried the redesign. All 8 finished both tasks.</span></li>
+  </ul>
+</section>
+
 <!-- ═══ The problem ══════════════════════════════════════════════════════ -->
 <section class="c-sec" id="story">
   <p class="c-label">{{ opportunity label }}</p>
@@ -141,16 +152,30 @@
   </dl>
 </section>
 
-
-<!-- ═══ Quick read only: the short version, in its own words ═════════════ -->
-<section class="c-sec c-qv" id="quick">
-  <p class="c-label">The short version</p>
-  <ul class="c-probs c-qv__list">
-    <li><b>What broke</b><span>8 people tried everyday Slack tasks. Only 3 found a saved message, and 2 managed their notifications.</span></li>
-    <li><b>What we changed</b><span>Clearer words and visible state: Save for Me, Pin for Everyone, and one place for alerts.</span></li>
-    <li><b>What happened</b><span>8 new people tried the redesign. All 8 finished both tasks.</span></li>
-  </ul>
+<!-- ═══ Decision ═════════════════════════════════════════════════════════ -->
+<section class="c-sec" id="decision">
+  <p class="c-label">{{ decision label }}</p>
+  <h2>{{ decision heading }}</h2>
+  <div class="c-body">
+    <p>{{ decision paragraph }}</p>
+  </div>
+  <div class="c-how c-how--open">
+    <div class="c-how__body">
+      <h3>{{ how review heading }}</h3>
+      <p>{{ how review text }}</p>
+      <h3>{{ how rounds heading }}</h3>
+      <p>{{ how rounds text }}</p>
+      <ul class="c-probs">
+        <li><b>{{ how rounds 1 title }}</b><span>{{ how rounds 1 text }}</span></li>
+        <li><b>{{ how rounds 2 title }}</b><span>{{ how rounds 2 text }}</span></li>
+      </ul>
+      <h3>{{ how limits heading }}</h3>
+      <p>{{ how limits text }}</p>
+    </div>
+  </div>
 </section>
+
+
 
 
 <!-- ═══ Fix 1 ════════════════════════════════════════════════════════════ -->
@@ -291,28 +316,17 @@
   <p class="c-jump"><span>{{ did notifications before }}</span><i aria-hidden="true">&rarr;</i><b>{{ did notifications after }}</b><small>{{ did notifications result note }}</small></p>
 </section>
 
-<!-- ═══ Decision ═════════════════════════════════════════════════════════ -->
-<section class="c-sec" id="decision">
-  <p class="c-label">{{ decision label }}</p>
-  <h2>{{ decision heading }}</h2>
-  <div class="c-body">
-    <p>{{ decision paragraph }}</p>
-  </div>
-  <div class="c-how c-how--open">
-    <div class="c-how__body">
-      <h3>{{ how review heading }}</h3>
-      <p>{{ how review text }}</p>
-      <h3>{{ how rounds heading }}</h3>
-      <p>{{ how rounds text }}</p>
-      <ul class="c-probs">
-        <li><b>{{ how rounds 1 title }}</b><span>{{ how rounds 1 text }}</span></li>
-        <li><b>{{ how rounds 2 title }}</b><span>{{ how rounds 2 text }}</span></li>
-      </ul>
-      <h3>{{ how limits heading }}</h3>
-      <p>{{ how limits text }}</p>
-    </div>
+<!-- ═══ Photos ═══════════════════════════════════════════════════════════ -->
+<section class="c-sec c-vis" id="photos">
+  <p class="c-label">{{ photos label }}</p>
+  <div class="c-gal">
+    <figure class="c-feat"><img src="/images/slack-save-before.jpg" width="1600" height="912" loading="lazy" alt="Slack before: the Saved, Pinned and Later actions side by side with no sign of who can see what"><figcaption>{{ photo 1 caption }}</figcaption></figure>
+    <figure class="c-feat"><img src="/images/slack-save-after.jpg" width="1600" height="875" loading="lazy" alt="Slack after: actions renamed Save for Me and Pin for Everyone"><figcaption>{{ photo 2 caption }}</figcaption></figure>
+    <figure class="c-feat"><img src="/images/slack-notif-before.jpg" width="1600" height="912" loading="lazy" alt="Slack before: notification settings spread across menus"><figcaption>{{ photo 3 caption }}</figcaption></figure>
+    <figure class="c-feat"><img src="/images/slack-notif-after.jpg" width="1600" height="873" loading="lazy" alt="Slack after: one place for notification controls with a persistent status"><figcaption>{{ photo 4 caption }}</figcaption></figure>
   </div>
 </section>
+
 
 
 <!-- ═══ Result ═══════════════════════════════════════════════════════════ -->
@@ -324,16 +338,6 @@
   </div>
 </section>
 
-<!-- ═══ Photos ═══════════════════════════════════════════════════════════ -->
-<section class="c-sec c-vis" id="photos">
-  <p class="c-label">{{ photos label }}</p>
-  <div class="c-gal">
-    <figure class="c-feat"><img src="/images/slack-save-before.jpg" width="1600" height="912" loading="lazy" alt="Slack before: the Saved, Pinned and Later actions side by side with no sign of who can see what"><figcaption>{{ photo 1 caption }}</figcaption></figure>
-    <figure class="c-feat"><img src="/images/slack-save-after.jpg" width="1600" height="875" loading="lazy" alt="Slack after: actions renamed Save for Me and Pin for Everyone"><figcaption>{{ photo 2 caption }}</figcaption></figure>
-    <figure class="c-feat"><img src="/images/slack-notif-before.jpg" width="1600" height="912" loading="lazy" alt="Slack before: notification settings spread across menus"><figcaption>{{ photo 3 caption }}</figcaption></figure>
-    <figure class="c-feat"><img src="/images/slack-notif-after.jpg" width="1600" height="873" loading="lazy" alt="Slack after: one place for notification controls with a persistent status"><figcaption>{{ photo 4 caption }}</figcaption></figure>
-  </div>
-</section>
 
 <!-- ═══ Takeaway ═════════════════════════════════════════════════════════ -->
 <section class="c-sec c-sec--end" id="takeaway">

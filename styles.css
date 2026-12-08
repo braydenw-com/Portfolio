@@ -2426,3 +2426,29 @@ body[data-read="quick"] .c-vis :is(.c-body,.c-quote){display:none}
 /* Case study progress: a thin bar that fills as you read the story. */
 .c-prog{position:fixed;top:0;left:0;right:0;height:4px;z-index:60;pointer-events:none;background:transparent}
 .c-prog i{display:block;height:100%;width:100%;background:var(--blue,#1f4dff);transform-origin:0 50%;transform:scaleX(var(--p,0))}
+/* Quick read: the short version as numbered cards, in the homepage card style. */
+.c-qv__list{counter-reset:qv;display:grid!important;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:2rem 2.4rem!important;margin-top:1.4rem}
+.c-qv__list li{counter-increment:qv;background:none;padding:0;display:flex;flex-direction:column;gap:.55rem;margin:0!important;border:0!important}
+.c-qv__list li::before{content:counter(qv,decimal-leading-zero);font-family:var(--display,inherit);font-weight:700;font-size:2.2rem;line-height:1;color:var(--blue,#1f4dff);letter-spacing:-.03em;margin-bottom:.4rem}
+.c-qv__list b{font-size:1.15rem}
+.c-qv__list span{font-size:1rem;line-height:1.5}
+
+
+/* Quick read: each point beside its picture, alternating sides. */
+.c-qv .c-qv__list{grid-template-columns:1fr!important;gap:2.4rem!important}
+.c-qv__list li{display:grid!important;grid-template-columns:1.15fr 1fr;grid-template-areas:"img num" "img t" "img x";column-gap:2.4rem;align-content:center;align-items:start}
+.c-qv__list li:nth-child(even){grid-template-columns:1fr 1.15fr;grid-template-areas:"num img" "t img" "x img"}
+.c-qv__list li::before{grid-area:num;align-self:end}
+.c-qv__list li>b{grid-area:t}.c-qv__list li>span{grid-area:x}
+.c-qv__list li.c-qv__noimg{grid-template-columns:1fr;grid-template-areas:"num" "t" "x";max-width:38rem}
+.c-qv__img{grid-area:img;margin:0;border-radius:14px;overflow:hidden;background:#fff;align-self:center}
+.c-qv__img img{display:block;width:100%;height:auto}
+.c-qv__img--two{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;background:none;border-radius:0}
+.c-qv__img--two a{border-radius:12px;overflow:hidden;display:block}
+@media (max-width:620px){.c-qv__list li,.c-qv__list li:nth-child(even){grid-template-columns:1fr;grid-template-areas:"img" "num" "t" "x"}.c-qv__img{margin-bottom:1rem}}
+@media (min-width:621px){
+.c-qv__list li{grid-template-rows:1fr auto auto auto 1fr;grid-template-areas:"img ." "img num" "img t" "img x" "img ."}
+.c-qv__list li:nth-child(even){grid-template-areas:". img" "num img" "t img" "x img" ". img"}
+.c-qv__list li.c-qv__noimg{grid-template-rows:auto;grid-template-areas:"num" "t" "x"}
+.c-qv__list li>span{margin-top:.2rem}
+.c-qv__img:not(.c-qv__img--two) img{max-height:320px;object-fit:cover}}
