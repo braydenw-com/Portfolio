@@ -102,7 +102,7 @@ Components
 One set of components for the app and the wall.
 
 ## system paragraph
-The app and wall-mounted device work as a seamless duo: personalized control through the app, while the device keeps it accessible to everyone in the room. Both are built from the same dials, sliders, toggles, pickers, and cards, rebuilt here in code.
+The app and wall-mounted device work as a pair: personalized control through the app, while the device keeps it accessible to everyone in the room. Both are built from the same dials, sliders, toggles, pickers, and cards, rebuilt here in code.
 
 
 
