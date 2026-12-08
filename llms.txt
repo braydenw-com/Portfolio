@@ -1,20 +1,21 @@
 # Brayden Wisniewski
 
-> Designer. People person. Kinda tall. UX at SCAD, graduating March 2027. Open to design roles.
+> Product designer studying UX at the Savannah College of Art and Design (SCAD), graduating March 2027. Open to new-grad product design roles. Email: brayden@braydenw.com
 
-I'm Brayden, a designer who documents the process out loud.
+Brayden designs for complex products: a new IBM Db2 offering whose users include AI agents, a design system for Google Nest in the office, and usability research on Slack. Winner of two Indigo Design Awards and a European Product Design Award as a student.
 
-## Work
+## Case studies
 
-- [Designing for people and AI agents](https://www.braydenw.com/ibm): A summer in Austin on how people and AI agents learn complex products. Product Design Intern at IBM, shipped on ibm.com.
-- [Making focus feel a little easier](https://www.braydenw.com/opal): New features for the Opal focus app: plan, focus, and take breaks worth taking. Product Designer, Indigo Design Award.
-- [Updating Nest’s design system for the office](https://www.braydenw.com/nest): Friendly and cheerful, from principles to live components. Design System, Indigo Design Award.
-- [Making Slack’s hidden state visible](https://www.braydenw.com/slack): Two everyday tasks most people couldn’t finish. Two small changes fixed both. Research Lead, 3/8 → 8/8 task success.
+- [IBM: Designing for people and AI agents](https://www.braydenw.com/ibm): Product Design Intern, IBM Core Software Data Design, Austin, 12 weeks in summer 2026. Explored a new Db2 offering used by people and AI agents; ran a hills workshop with 6 stakeholders, built a small design system and 3 prototypes (one live), and handed the work to the roadmap at a playback to 24 people. Also redesigned two IBM Support pages, now live on ibm.com. Db2 work is under NDA.
+- [Opal: Making focus feel a little easier](https://www.braydenw.com/opal): Product Designer on a team of 3, 3 weeks in 2025. Added a calendar, Tap Stickers, and break suggestions to the Opal focus app for college students, from a 30-student survey; tested with 23 students. Indigo Design Award and European Product Design Award, 2026.
+- [Slack: Making hidden state visible](https://www.braydenw.com/slack): Research Lead on a team of 3, 2026. Heuristic review of 20 workflows and two rounds of testing with 8 people each. Renaming actions (Save for Me, Pin for Everyone) and showing notification state took task success from 3/8 and 2/8 to 8/8.
+- [Google Nest: A design system for the office](https://www.braydenw.com/nest): Team of 5, Spring 2024, SCAD. Turned two words, Friendly and Cheerful, into 9 principles, color and type tokens, and shared components for the app and the wall thermostat. Indigo Design Award, 2025.
 
 ## More
 
+- [Résumé](https://www.braydenw.com/resume): Experience at IBM, Adobe, Framer, SCADpro (Deloitte, Hartford HealthCare), SCAD Career and Alumni Success, and SCAD FLUX.
 - [About](https://www.braydenw.com/about)
-- [Design System](https://www.braydenw.com/design-system)
+- [Design system](https://www.braydenw.com/design-system)
 
 ## Contact
 

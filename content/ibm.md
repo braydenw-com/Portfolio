@@ -61,8 +61,6 @@ I can walk through the work, my process, and what I contributed in an interview.
 ## nda button
 Copy email
 
-## did ibm support pages label
-Side mission · IBM Support pages
 
 ## did ibm support pages heading
 Redesigning IBM Support pages, now live on ibm.com.
@@ -78,9 +76,6 @@ Near the end of the internship, my manager asked if anyone had time to redesign 
 
 ## did ibm support pages timing note
 ask, design, build, present
-
-## how summary
-See the full process
 
 ## how steps heading
 Thursday to Friday
@@ -137,7 +132,7 @@ Patti McAuliffe, WW Support Planning, IBM Core Software
 [Sovereign Support ↗](https://www.ibm.com/support/pages/sovereign-support) [IBM Platinum Support ↗](https://www.ibm.com/support/pages/ibm-platinum-support-offering)
 
 ## learned label
-What I learned
+Reflections
 
 ## learned heading
 If products are learning to work with us, how should we design the way they learn?
@@ -175,8 +170,6 @@ prototypes, including a live one with working tools
 ## photo 2 caption
 **IBM Sovereign Support ↗**Live on ibm.com
 
-## db2 label
-What I did · Db2
 
 ## db2 heading
 From understanding the system to working prototypes.
@@ -215,7 +208,7 @@ Test it with people
 8 stakeholders
 
 ## db2 step 5 text
-I played the prototype back to 8 stakeholders and got design feedback.
+I played the prototypes back to 8 stakeholders and got design feedback.
 
 ## db2 step 6 title
 Share it widely
@@ -234,3 +227,33 @@ Hand it off
 
 ## db2 step 7 text
 In my final playback, to 24 people, I handed the work over for the new offering’s roadmap.
+
+## moments label
+Key moments
+
+## impact label
+Impact
+
+## impact heading
+Handed off, and live on ibm.com.
+
+## impact paragraph
+The Db2 work, including 3 prototypes, was handed over for the new offering’s roadmap at a final playback to 24 people. The two Support pages are live on ibm.com.
+
+## reflection 1 title
+If products are learning to work with us, how should we design the way they learn?
+
+## reflection 1 text
+Asking it changed who the user was, and the whole project with it.
+
+## reflection 2 title
+Share unfinished work.
+
+## reflection 2 text
+I left more comfortable working inside complexity and showing work before it felt done.
+
+## reflection 3 title
+Know when to make something real.
+
+## reflection 3 text
+I got better at knowing when to keep exploring and when to build. And I’m more likely to raise my hand when something interesting comes up.

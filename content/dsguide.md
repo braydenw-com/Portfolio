@@ -12,7 +12,7 @@ Make your own design system
 **You don’t need a 200-component library.** You need a short list of colors, type styles, and parts you use, with names you’ll remember. Here’s how I built the one behind this site.
 
 ## start label
-01 · Start
+01 Start
 
 ## start heading
 Start with what you already use.
@@ -33,7 +33,7 @@ Skip
 A palette from a mood board that doesn’t match anything you’ve made.
 
 ## colors label
-02 · Colors
+02 Colors
 
 ## colors heading
 Keep the palette small.
@@ -54,7 +54,7 @@ Skip
 Twelve shades of every color “just in case.” Unused colors turn into inconsistent ones.
 
 ## type label
-03 · Type
+03 Type
 
 ## type heading
 Two typefaces, each with a job.
@@ -75,7 +75,7 @@ Skip
 A new font size every time a page feels off. Fix the style instead.
 
 ## names label
-04 · Names
+04 Names
 
 ## names heading
 Name tokens so you remember them.
@@ -96,7 +96,7 @@ Skip
 Names like blue-500 or heading-2. They say nothing about how the color or style is used.
 
 ## components label
-05 · Components
+05 Components
 
 ## components heading
 Show the real thing.

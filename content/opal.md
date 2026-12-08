@@ -29,7 +29,7 @@ Team
 Timeline
 
 ## intro fact 3 value
-10 weeks, 2025
+3 weeks, 2025
 
 ## intro fact 4 name
 Project
@@ -78,9 +78,6 @@ Build on Opal instead of starting a new app.
 
 ## decision paragraph
 Students liked pieces of Forest, Finch, and Focus Friend, but no single app did it all. Rather than design one more focus app, we added planning, rewards, and better breaks to Opal, which already handled the blocking. It meant working inside an existing product instead of starting fresh, and it meant students wouldn’t need another app.
-
-## how summary
-See the full process
 
 ## how research heading
 The survey
@@ -134,22 +131,22 @@ New users got lost
 We added help the first time someone meets a feature.
 
 ## made label
-What we made
+Redesign outcomes
 
 ## made heading
-Three new features for the whole cycle: plan, focus, step away.
+Students don’t need another app telling them to focus.
 
 ## made caption 1
-**Calendar**Classes, tasks, and to-dos live in one plan inside Opal, so deciding what to do and starting it happen in the same place.
+**Know what’s next: Calendar**Classes, tasks, and to-dos live in one plan inside Opal. Students decide what to do and start it in the same place, instead of bouncing between a planner and a focus app.
 
 ## made caption 2
-**Tap Stickers**Collectible gem stickers you place around your space. Tap your phone on one and Opal starts that spot’s block, like Home.
+**Make progress feel good: Tap Stickers**Collectible gem stickers you place around your space. Tap your phone on one and Opal starts that spot’s block, so locking in is something you physically do.
 
 ## made caption 3
-**Break Suggestions**When you reach for a blocked app, Opal’s pause screen suggests something better to do: step outside, read, dance.
+**Put the phone down: Break Suggestions**When you reach for a blocked app, Opal suggests something better to do: step outside, read, dance. Being told what to do instead makes stepping away easier.
 
 ## learned label
-What I learned
+Reflections
 
 ## learned heading
 Make the better choice the easier one.
@@ -181,11 +178,6 @@ students tested the designs, and we fixed what tripped them up
 ## glance 3 meaning
 new features for the whole cycle: plan, focus, step away
 
-## moments label
-Key moments
-
-## moments heading
-Survey, compare, test.
 
 ## moment 1 number
 30
@@ -216,3 +208,51 @@ A closer look
 
 ## photo 3 caption
 **Break Suggestions**Something better to do than scroll
+
+## moments label
+Key moments
+
+## moments heading
+Bringing it to the users.
+
+## moments paragraph
+We tested with 23 students. Being surrounded by our target users made that easy. Testing didn’t just confirm what we’d made. It showed us where it still wasn’t clear.
+
+## impact label
+Impact
+
+## impact heading
+We posted it. Opal answered.
+
+## impact paragraph
+We shared the project on LinkedIn, and Opal commented. That turned into two chats where we walked Opal’s PM through our findings and proposals.
+
+## impact metrics heading
+If it shipped, we’d track
+
+## metric 1
+How many people start blocks with Tap Stickers
+
+## metric 2
+How often someone reaching for a blocked app takes a suggested break instead
+
+## metric 3
+How many people use the calendar, and how satisfied they are with the new features
+
+## reflection 1 title
+Make the better choice the easier one.
+
+## reflection 1 text
+The goal was to make putting the phone down feel better than picking it back up.
+
+## reflection 2 title
+Building on something can be the stronger move.
+
+## reflection 2 text
+Opal already handled blocking well. Adding to it, instead of designing one more focus app, let us spend our time on what students actually asked for.
+
+## reflection 3 title
+Share the work.
+
+## reflection 3 text
+Posting the project is what got it in front of the company it was for.
