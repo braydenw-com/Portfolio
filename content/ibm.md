@@ -208,7 +208,7 @@ Test it with people
 8 stakeholders
 
 ## db2 step 5 text
-I played the prototype back to 8 stakeholders and got design feedback.
+I played the prototypes back to 8 stakeholders and got design feedback.
 
 ## db2 step 6 title
 Share it widely

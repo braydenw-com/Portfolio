@@ -24,13 +24,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#ffffff">
-<title>Slack — Brayden Wisniewski</title>
-<meta name="description" content="Making Slack's hidden state visible. Two small changes to language and system state took two everyday tasks from 3/8 and 2/8 success to 8/8.">
+<title>Slack: Making Hidden State Visible | Brayden Wisniewski</title>
+<meta name="description" content="Slack UX research case study: usability testing found two everyday tasks most people failed. Two small changes to wording and system state took success from 3/8 and 2/8 to 8/8.">
 
 <link rel="canonical" href="https://www.braydenw.com/slack">
 <meta property="og:url" content="https://www.braydenw.com/slack">
-<meta property="og:title" content="Slack — UX Research">
-<meta property="og:description" content="Making Slack's hidden state visible.">
+<meta property="og:title" content="Slack: Making hidden state visible">
+<meta property="og:description" content="Two everyday Slack tasks most people failed. Two small changes took both to 8/8.">
 <meta property="og:image" content="https://www.braydenw.com/images/og-slack.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -2468,13 +2468,27 @@ body[data-mode="recruiter"] .g-grid>.g-a{aspect-ratio:16/7!important}}
 /* Quick read: its own short version plus every image and demo. Full story hides the short version. */
 .c-qv{display:none}
 body[data-read="quick"] .c-qv{display:block}
-body[data-read="quick"] main .c-sec:not(#glance,.c-qv,.c-vis,.c-sec--end){display:none}
+body[data-read="quick"] main .c-sec:not(.c-qv,.c-vis,.c-sec--end){display:none}
 body[data-read="quick"] .c-vis :is(.c-body,.c-quote){display:none}
 .c-qv__shots{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1.6rem}
 @media (max-width:620px){.c-qv__shots{grid-template-columns:1fr}}
 .c-how--open{margin-top:1.6rem}
 
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "name": "Slack: Making hidden state visible",
+  "description": "Slack UX research case study: usability testing found two everyday tasks most people failed. Two small changes to wording and system state took success from 3/8 and 2/8 to 8/8.",
+  "url": "https://www.braydenw.com/slack",
+  "author": {
+    "@type": "Person",
+    "name": "Brayden Wisniewski",
+    "url": "https://www.braydenw.com/"
+  }
+}
+</script>
 </head>
 <body class="no-js v2" data-page="slack">
 <script>document.body.classList.remove('no-js');</script>
@@ -2530,7 +2544,7 @@ body[data-read="quick"] .c-vis :is(.c-body,.c-quote){display:none}
   </dl>
   <div class="c-read" role="group" aria-label="How much to read">
     <button type="button" data-read="quick" aria-pressed="false">Quick read <small>2 min</small></button>
-    <button type="button" data-read="full" aria-pressed="true">Full story <small>5 min</small></button>
+    <button type="button" data-read="full" aria-pressed="true">Full story <small>4 min</small></button>
   </div>
 </section>
 
@@ -2555,15 +2569,6 @@ body[data-read="quick"] .c-vis :is(.c-body,.c-quote){display:none}
   </dl>
 </section>
 
-<!-- ═══ At a glance ══════════════════════════════════════════════════════ -->
-<section class="c-sec" id="glance">
-  <p class="c-label">At a glance</p>
-  <dl class="c-stats c-stats--3">
-    <div><dt>8/8</dt><dd>found a saved message after the redesign, up from 3/8</dd></div>
-    <div><dt>8/8</dt><dd>managed their notifications after the redesign, up from 2/8</dd></div>
-    <div><dt>20</dt><dd>everyday Slack workflows reviewed against Nielsen’s heuristics</dd></div>
-  </dl>
-</section>
 
 <!-- ═══ Quick read only: the short version, in its own words ═════════════ -->
 <section class="c-sec c-qv" id="quick">
@@ -2736,16 +2741,6 @@ body[data-read="quick"] .c-vis :is(.c-body,.c-quote){display:none}
   </div>
 </section>
 
-<!-- ═══ Key moments ══════════════════════════════════════════════════════ -->
-<section class="c-sec c-long" id="moments">
-  <p class="c-label">Key moments</p>
-  <h2>Research first, then two small changes.</h2>
-  <dl class="c-stats c-stats--3">
-    <div><dt>20</dt><dd>heuristic reviews of everyday Slack workflows</dd></div>
-    <div><dt>8</dt><dd>moderated tests of the current product</dd></div>
-    <div><dt>8</dt><dd>unmoderated tests of the redesign, with new people</dd></div>
-  </dl>
-</section>
 
 <!-- ═══ Result ═══════════════════════════════════════════════════════════ -->
 <section class="c-sec" id="result">

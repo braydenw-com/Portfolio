@@ -24,13 +24,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#ffffff">
-<title>Opal — Brayden Wisniewski</title>
-<meta name="description" content="Making focus feel a little easier: a focus app for students built from a 30-student survey and tested with 23 more. Indigo Design Award winner.">
+<title>Opal: Making Focus Feel Easier | Brayden Wisniewski</title>
+<meta name="description" content="Opal focus app case study: a calendar, Tap Stickers, and break suggestions for college students, built from a 30-student survey and tested with 23 more. Indigo Design Award winner.">
 
 <link rel="canonical" href="https://www.braydenw.com/opal">
 <meta property="og:url" content="https://www.braydenw.com/opal">
-<meta property="og:title" content="Opal — Product Design">
-<meta property="og:description" content="Making focus feel a little easier.">
+<meta property="og:title" content="Opal: Making focus feel a little easier">
+<meta property="og:description" content="New Opal features for students: plan, focus, and take breaks worth taking. Indigo Design Award.">
 <meta property="og:image" content="https://www.braydenw.com/images/og-opal.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -48,6 +48,20 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Open+Sans:ital,wght@0,300..700;1,300..600&family=Lato:wght@400;700;900&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Serif:wght@300;400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "name": "Opal: Making focus feel a little easier",
+  "description": "Opal focus app case study: a calendar, Tap Stickers, and break suggestions for college students, built from a 30-student survey and tested with 23 more. Indigo Design Award winner.",
+  "url": "https://www.braydenw.com/opal",
+  "author": {
+    "@type": "Person",
+    "name": "Brayden Wisniewski",
+    "url": "https://www.braydenw.com/"
+  }
+}
+</script>
 </head>
 <body class="no-js v2" data-page="opal">
 <script>document.body.classList.remove('no-js');</script>
@@ -103,19 +117,10 @@
   </dl>
   <div class="c-read" role="group" aria-label="How much to read">
     <button type="button" data-read="quick" aria-pressed="false">Quick read <small>2 min</small></button>
-    <button type="button" data-read="full" aria-pressed="true">Full story <small>5 min</small></button>
+    <button type="button" data-read="full" aria-pressed="true">Full story <small>3 min</small></button>
   </div>
 </section>
 
-<!-- ═══ At a glance ══════════════════════════════════════════════════════ -->
-<section class="c-sec" id="glance">
-  <p class="c-label">{{ glance label }}</p>
-  <dl class="c-stats c-stats--3">
-    <div><dt>{{ glance 1 number }}</dt><dd>{{ glance 1 meaning }}</dd></div>
-    <div><dt>{{ glance 2 number }}</dt><dd>{{ glance 2 meaning }}</dd></div>
-    <div><dt>{{ glance 3 number }}</dt><dd>{{ glance 3 meaning }}</dd></div>
-  </dl>
-</section>
 
 <!-- ═══ Quick read only: the short version, in its own words ═════════════ -->
 <section class="c-sec c-qv" id="quick">
@@ -123,7 +128,7 @@
   <ul class="c-probs c-qv__list">
     <li><b>What students said</b><span>27 of 30 struggled with procrastination. They wanted motivation and better breaks, not stricter blocking.</span></li>
     <li><b>What we chose</b><span>Add to Opal, which already blocks apps, instead of making one more focus app.</span></li>
-    <li><b>What we made</b><span>A calendar, Tap Stickers that start a block, and break suggestions. Tested with 23 students.</span></li>
+    <li><b>How we checked it</b><span>23 students tested the designs. We fixed the words, scanning, and first-time help that tripped them up.</span></li>
   </ul>
 </section>
 
@@ -170,16 +175,6 @@
   </div>
 </section>
 
-<!-- ═══ Key moments ══════════════════════════════════════════════════════ -->
-<section class="c-sec c-long" id="moments">
-  <p class="c-label">{{ moments label }}</p>
-  <h2>{{ moments heading }}</h2>
-  <dl class="c-stats c-stats--3">
-    <div><dt>{{ moment 1 number }}</dt><dd>{{ moment 1 text }}</dd></div>
-    <div><dt>{{ moment 2 number }}</dt><dd>{{ moment 2 text }}</dd></div>
-    <div><dt>{{ moment 3 number }}</dt><dd>{{ moment 3 text }}</dd></div>
-  </dl>
-</section>
 
 <!-- ═══ Design ═══════════════════════════════════════════════════════════ -->
 <section class="c-sec c-vis" id="design">
