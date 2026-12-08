@@ -101,9 +101,20 @@
     <div><dt>{{ intro fact 4 name }}</dt><dd>{{ intro fact 4 value }}</dd></div>
     <div><dt>{{ intro fact 5 name }}</dt><dd>{{ intro fact 5 value }}</dd></div>
   </dl>
+  <div class="c-read" role="group" aria-label="How much to read">
+    <button type="button" data-read="quick" aria-pressed="false">Quick read</button>
+    <button type="button" data-read="full" aria-pressed="true">Full story</button>
+  </div>
+</section>
 
-
-
+<!-- ═══ At a glance ══════════════════════════════════════════════════════ -->
+<section class="c-sec" id="glance">
+  <p class="c-label">{{ glance label }}</p>
+  <dl class="c-stats c-stats--3">
+    <div><dt>{{ glance 1 number }}</dt><dd>{{ glance 1 meaning }}</dd></div>
+    <div><dt>{{ glance 2 number }}</dt><dd>{{ glance 2 meaning }}</dd></div>
+    <div><dt>{{ glance 3 number }}</dt><dd>{{ glance 3 meaning }}</dd></div>
+  </dl>
 </section>
 
 <!-- ═══ Overview ═════════════════════════════════════════════════════════ -->
@@ -149,6 +160,17 @@
   </details>
 </section>
 
+<!-- ═══ Key moments ══════════════════════════════════════════════════════ -->
+<section class="c-sec c-long" id="moments">
+  <p class="c-label">{{ moments label }}</p>
+  <h2>{{ moments heading }}</h2>
+  <dl class="c-stats c-stats--3">
+    <div><dt>{{ moment 1 number }}</dt><dd>{{ moment 1 text }}</dd></div>
+    <div><dt>{{ moment 2 number }}</dt><dd>{{ moment 2 text }}</dd></div>
+    <div><dt>{{ moment 3 number }}</dt><dd>{{ moment 3 text }}</dd></div>
+  </dl>
+</section>
+
 <!-- ═══ Design ═══════════════════════════════════════════════════════════ -->
 <section class="c-sec" id="design">
   <p class="c-label">{{ made label }}</p>
@@ -170,6 +192,16 @@
            alt="The Opal pause screen over a photo of Paris, suggesting &ldquo;Have you danced today?&rdquo; with a Wait for 18s button">
       <figcaption>{{ made caption 3 }}</figcaption>
     </figure>
+  </div>
+</section>
+
+<!-- ═══ Photos ═══════════════════════════════════════════════════════════ -->
+<section class="c-sec" id="photos">
+  <p class="c-label">{{ photos label }}</p>
+  <div class="c-gal">
+    <figure class="c-feat"><img src="/images/opal-calendar.jpg" width="1600" height="1013" loading="lazy" alt="The Opal calendar with classes, tasks and to-dos in one plan"><figcaption>{{ photo 1 caption }}</figcaption></figure>
+    <figure class="c-feat"><img src="/images/opal-stickers.jpg" width="1600" height="1013" loading="lazy" alt="Opal Tap Stickers: scanning a gem sticker to start a block"><figcaption>{{ photo 2 caption }}</figcaption></figure>
+    <figure class="c-feat c-gal__wide"><img src="/images/opal-breaks.jpg" width="1600" height="1013" loading="lazy" alt="Opal break suggestions on the pause screen"><figcaption>{{ photo 3 caption }}</figcaption></figure>
   </div>
 </section>
 

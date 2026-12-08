@@ -744,3 +744,26 @@
   cv.addEventListener('contextmenu',function(e){e.preventDefault()});
   cv.addEventListener('touchstart',function(e){e.preventDefault()},{passive:false});
 })();
+
+/* Case studies: Quick read hides the process; Full story shows everything. */
+(function(){
+  var b=document.querySelectorAll('.c-read button');
+  if(!b.length)return;
+  function set(m,save){
+    document.body.setAttribute('data-read',m);
+    b.forEach(function(x){x.setAttribute('aria-pressed',String(x.dataset.read===m))});
+    if(save)try{localStorage.setItem('read',m)}catch(e){}
+  }
+  var s;try{s=localStorage.getItem('read')}catch(e){}
+  set(s==='quick'?'quick':'full');
+  b.forEach(function(x){x.addEventListener('click',function(){set(x.dataset.read,true)})});
+})();
+
+/* IBM Db2 timeline: steps fade in as they scroll into view. */
+(function(){
+  var s=document.querySelectorAll('.c-tl__step');
+  if(!s.length||!('IntersectionObserver' in window))return;
+  document.body.classList.add('js-tl');
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('is-in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -10% 0px'});
+  s.forEach(function(x){io.observe(x)});
+})();

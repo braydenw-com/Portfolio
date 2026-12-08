@@ -2298,6 +2298,68 @@ button.c-link{font:inherit;cursor:pointer;background:none}
 }
 @media (max-width:620px){[data-page="resume"] .rs-skill{grid-template-columns:1fr;gap:.2rem}}
 
+/* Case studies: Quick read / Full story switch, and photo galleries. */
+.c-read{display:flex;gap:.5rem;margin-top:2rem;font-family:var(--display)}
+.c-read button{font:inherit;font-size:.95rem;min-height:44px;padding:.55rem 1.1rem;border-radius:99px;cursor:pointer;
+  border:1px solid var(--h-line);background:#fff;color:var(--h-text)}
+.c-read button:hover{border-color:var(--blue);color:var(--blue)}
+.c-read button[aria-pressed="true"]{background:var(--blue);border-color:var(--blue);color:#fff}
+.no-js .c-read{display:none}
+.c-gal{margin-top:2rem;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2.5rem 2rem}
+.c-gal .c-feat img{aspect-ratio:auto;height:auto;object-fit:contain;background:var(--h-fill)}
+.c-gal__wide{grid-column:1/-1}
+@media (max-width:620px){.c-gal{grid-template-columns:1fr}}
+body[data-read="quick"] :is(.c-long,.c-how,#decision,#insight,#result,#story .c-probs,.c-try){display:none}
+.c-steps{counter-reset:step}
+.c-steps li{counter-increment:step}
+.c-steps b::before{content:counter(step,decimal-leading-zero) "  ";color:var(--blue);font-variant-numeric:tabular-nums}
+body[data-read="quick"] .c-steps span{display:none}
+body[data-read="quick"] .c-steps{gap:1rem 2rem}
+
+/* IBM Db2: "What I did" as a timeline. */
+.c-tl{display:grid;gap:2.5rem}
+.c-tl .c-tl__intro{display:flex;flex-direction:column}
+.c-tl .c-tl__intro h2{order:-2;margin:0}
+.c-tl .c-tl__intro .c-label{order:-1;margin:.7rem 0 0;color:var(--h-soft)}
+.c-tl__list{list-style:none;margin:0;padding:0;counter-reset:tl;position:relative}
+.c-tl__list::before{content:"";position:absolute;left:1.1rem;top:1.2rem;bottom:1.2rem;width:2px;
+  background:linear-gradient(var(--blue),color-mix(in srgb,var(--blue) 15%,transparent))}
+.c-tl__step{counter-increment:tl;position:relative;padding:0 0 2.2rem 3.6rem;font-family:var(--display)}
+.c-tl__step:last-child{padding-bottom:0}
+.c-tl__step::before{content:counter(tl);position:absolute;left:0;top:0;width:2.25rem;height:2.25rem;border-radius:50%;
+  display:grid;place-items:center;background:#fff;border:2px solid var(--blue);color:var(--blue);font-weight:600;font-size:.95rem}
+.c-tl__step:last-child::before{background:var(--blue);color:#fff}
+.c-tl__head{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem .8rem;min-height:2.25rem}
+.c-tl__head b{font-weight:500;font-size:1.25rem;letter-spacing:-.02em;color:var(--h-text)}
+.c-tl__badge{font-style:normal;font-size:.8rem;padding:.25rem .65rem;border-radius:99px;background:var(--blue-wash);color:var(--blue);font-weight:500}
+.c-tl__step>span{display:block;margin-top:.4rem;color:var(--h-soft);line-height:1.55;max-width:40rem}
+body[data-read="quick"] .c-tl__step>span{display:none}
+body[data-read="quick"] .c-tl__step{padding-bottom:1.2rem}
+@media (min-width:1001px){
+  .c-tl{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:3rem;align-items:start}
+  .c-tl .c-tl__intro{position:sticky;top:6rem}
+}
+.js-tl .c-tl__step{opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s ease}
+.js-tl .c-tl__step.is-in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js-tl .c-tl__step{opacity:1;transform:none;transition:none}}
+.cs .c-sec.c-tl{display:grid}
+@media (min-width:1001px){.cs .c-sec.c-tl{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}}
+.c-reach{padding-top:clamp(2.5rem,4vw,3.5rem)!important}
+.c-reach ul{list-style:none;margin:.6rem 0 0;padding:1rem 0;display:flex;flex-wrap:wrap;gap:.6rem 2.2rem;
+  border-block:1px solid var(--h-line);font-family:var(--display);color:var(--h-soft);font-size:.95rem}
+.c-reach b{color:var(--blue);font-weight:600;font-size:1.15rem;margin-right:.15rem}
+@media (min-width:1001px){.c-reach ul{flex-wrap:nowrap;justify-content:space-between;gap:1rem;font-size:.9rem;white-space:nowrap}}
+.c-tl__step::before{content:"";width:.9rem;height:.9rem;left:.68rem;top:.68rem;border-width:2px}
+.c-tl__list::before{left:1.06rem}
+/* IBM: the Support pages read as a smaller side chapter after the Db2 story. */
+.c-side{margin-top:clamp(3rem,6vw,5rem);padding:clamp(1.8rem,3.5vw,3rem)!important;background:var(--h-fill);border-radius:18px}
+.c-side h2{font-size:clamp(1.5rem,2.6vw,2.1rem)!important}
+.c-side .c-jump{margin-top:1.5rem}
+.c-gal--tight{gap:1.2rem;margin-top:1.5rem}
+.c-gal--tight .c-feat img{background:#fff}
+@media (max-width:620px){.c-gal--tight{grid-template-columns:1fr}}
+.cs .c-sec.c-side{margin-top:clamp(4rem,8vw,6.5rem)}
+
 </style>
 </head>
 <body class="no-js v2" data-page="dsguide">
@@ -2320,9 +2382,9 @@ button.c-link{font:inherit;cursor:pointer;background:none}
   </div>
   <div class="g-hello__body">
     <a class="g-mark g-mark--link" href="/"><span>Brayden</span> <span>Wisniewski</span></a>
-    <p class="g-hey">Designer. People person. Kinda tall.</p>
+    <p class="g-hey">Product designer making complex systems feel clear.</p>
     <div class="g-hello__row">
-      <p>UX at SCAD, graduating March 2027<br>Open to design roles</p>
+      <p>UX at SCAD, graduating March 2027. Open to new-grad product design roles. <a href="/resume">Résumé</a> · <a class="c-link" href="mailto:brayden@braydenw.com">Say hello</a></p>
     </div>
   </div>
 </header>
@@ -3180,6 +3242,29 @@ button.c-link{font:inherit;cursor:pointer;background:none}
   if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){size()});
   cv.addEventListener('contextmenu',function(e){e.preventDefault()});
   cv.addEventListener('touchstart',function(e){e.preventDefault()},{passive:false});
+})();
+
+/* Case studies: Quick read hides the process; Full story shows everything. */
+(function(){
+  var b=document.querySelectorAll('.c-read button');
+  if(!b.length)return;
+  function set(m,save){
+    document.body.setAttribute('data-read',m);
+    b.forEach(function(x){x.setAttribute('aria-pressed',String(x.dataset.read===m))});
+    if(save)try{localStorage.setItem('read',m)}catch(e){}
+  }
+  var s;try{s=localStorage.getItem('read')}catch(e){}
+  set(s==='quick'?'quick':'full');
+  b.forEach(function(x){x.addEventListener('click',function(){set(x.dataset.read,true)})});
+})();
+
+/* IBM Db2 timeline: steps fade in as they scroll into view. */
+(function(){
+  var s=document.querySelectorAll('.c-tl__step');
+  if(!s.length||!('IntersectionObserver' in window))return;
+  document.body.classList.add('js-tl');
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('is-in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -10% 0px'});
+  s.forEach(function(x){io.observe(x)});
 })();
 
 </script>
