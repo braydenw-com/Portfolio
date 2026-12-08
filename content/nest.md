@@ -70,7 +70,7 @@ Google Nest was designed for the home. We set out to redesign its system for off
 Foundations
 
 ## decision heading
-Two words became nine principles.
+Two words became visual rules.
 
 ## decision paragraph
 Before touching a component, we defined what Nest should feel like in an office: friendly and cheerful. Every token and component that followed had to pass those two words.
@@ -88,10 +88,10 @@ Cheerful
 Radiating joy and optimism, spreading positivity and brightening surroundings.
 
 ## principle 3 title
-Nine key principles
+Visual rules
 
 ## principle 3 text
-100% saturated colors, flat design, semi-bold sans-serif type, a polychromatic color scheme, organic rounded shapes, center alignment, facial imagery, and high contrast with a light theme.
+Saturated colors, flat design, semi-bold sans-serif type, a polychromatic color scheme, organic rounded shapes, center alignment, facial imagery, and high contrast with a light theme.
 
 
 
@@ -102,7 +102,7 @@ Components
 One set of components for the app and the wall.
 
 ## system paragraph
-The app and wall-mounted device work as a pair: personalized control through the app, while the device keeps it accessible to everyone in the room. Both are built from the same dials, sliders, toggles, pickers, and cards, rebuilt here in code.
+The app and wall-mounted device work as a pair: personalized control through the app, while the device keeps it accessible to everyone in the room. Both are built from the same dials, sliders, toggles, and cards, rebuilt here in code. Each person sets a preferred range in the app, and the office sets the limits, so one shared thermostat can work for a whole room.
 
 
 
@@ -138,7 +138,7 @@ Impact
 A friendlier Nest, from one system.
 
 ## result paragraph
-The redesign won a Student Winner title at the [2025 Indigo Design Award](https://www.indigoaward.com/winners/9540), for meaningful improvements in usability, accessibility, and overall satisfaction in everyday office use.
+The redesign won a Student Winner title at the [2025 Indigo Design Award](https://www.indigoaward.com/winners/9540).
 
 ## more label
 View more
@@ -159,7 +159,7 @@ Principles became colors and type.
 Three saturated primaries with tints, five grays, and one rounded sans-serif, Quicksand, in six styles. Temperature has its own two type styles, Temp 1 and Temp 2. Built here in code from the style guide.
 
 ## components try
-Try them: change the temperature, drag a slider, pick a day, or switch to Away.
+Try them: change the temperature, drag a slider, or switch to Away.
 
 ## reflection 1 title
 Start with a feeling, then make it rules.

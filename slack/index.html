@@ -2558,6 +2558,9 @@ body[data-read="quick"] .c-vis :is(.c-body,.c-quote){display:none}
 @media (max-width:560px){.ab-steps{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){.ab-steps li{transition:none}.ab-steps li:hover{transform:none}}
 
+/* One body color for reading text */
+.c-how__body p{color:var(--h-soft);font-size:clamp(1.05rem,1.3vw,1.2rem);line-height:1.6;max-width:44rem}
+
 </style>
 <script type="application/ld+json">
 {
@@ -2676,8 +2679,6 @@ body[data-read="quick"] .c-vis :is(.c-body,.c-quote){display:none}
   </div>
   <div class="c-how c-how--open">
     <div class="c-how__body">
-      <h3>The heuristic review</h3>
-      <p>We reviewed 20 everyday Slack workflows against Nielsen’s usability heuristics. That told us where to look: hidden state, look-alike labels, and controls spread across menus.</p>
       <h3>Two rounds of testing</h3>
       <p>We tested twice, with different people each time.</p>
       <ul class="c-probs">
@@ -2685,7 +2686,7 @@ body[data-read="quick"] .c-vis :is(.c-body,.c-quote){display:none}
         <li><b>Round 2: 8 new people, unmoderated</b><span>We ran the redesign on UserTesting with no researcher in the room. All 8 finished both tasks.</span></li>
       </ul>
       <h3>Keep in mind</h3>
-      <p>Eight people per round is a small study. The numbers show a clear direction, not a statistical result, and the quotes explain why the changes worked.</p>
+      <p>Eight people per round is a small study. Round 1 was moderated on Slack itself, and round 2 was unmoderated on our prototype, so it isn’t a perfect comparison. The numbers show a clear direction, not a statistical result, and the quotes explain why the changes worked.</p>
     </div>
   </div>
 </section>
