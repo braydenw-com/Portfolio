@@ -94,8 +94,6 @@ Nine key principles
 100% saturated colors, flat design, semi-bold sans-serif type, a polychromatic color scheme, organic rounded shapes, center alignment, facial imagery, and high contrast with a light theme.
 
 
-## styleguide caption
-**Style guide**The tokens, as documented
 
 ## system label
 Components
@@ -132,8 +130,6 @@ Flow
 ## fix 3 text
 We revamped the flow around the office, simplifying interactions to reduce confusion.
 
-## testing caption
-**Testing iterations**From the process book
 
 ## result label
 The result
