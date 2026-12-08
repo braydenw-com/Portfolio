@@ -31,9 +31,9 @@
 <meta property="og:url" content="https://www.braydenw.com/nest">
 <meta property="og:title" content="Nest — Design System">
 <meta property="og:description" content="Making the office friendly and cheerful, one degree at a time.">
-<meta property="og:image" content="https://www.braydenw.com/images/nest-hero.jpg">
-<meta property="og:image:width" content="1024">
-<meta property="og:image:height" content="735">
+<meta property="og:image" content="https://www.braydenw.com/images/nest-cover.jpg">
+<meta property="og:image:width" content="1920">
+<meta property="og:image:height" content="1200">
 <meta property="og:image:alt" content="The redesigned Nest app on phones beside two wall-mounted thermostats">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image">
@@ -2451,6 +2451,10 @@ body[data-read="quick"] .c-tl__step{padding-bottom:1.2rem}
 .is-away .nds-faces i:nth-child(2){display:none}
 .nds-end{margin-top:2rem;border-radius:18px;overflow:hidden}
 @media (prefers-reduced-motion:reduce){.nds-card,.nds-dial__fill,.nds-dial__btns button{transition:none}}
+.c-read button small{opacity:.7;margin-left:.25rem;font-size:.85em}
+/* Quick read stays near 2 minutes: drop the supporting detail. */
+body[data-read="quick"] :is(.nds-hint,#foundations .c-probs span,#testing .c-probs span,#tokens .c-body){display:none}
+body[data-read="quick"][data-page="slack"] :is(.c-quote,#saved .c-body,#notifications .c-body){display:none}
 
 </style>
 </head>
@@ -2495,7 +2499,7 @@ body[data-read="quick"] .c-tl__step{padding-bottom:1.2rem}
 <!-- ═══ Opening ══════════════════════════════════════════════════════════ -->
 <section class="c-open">
   <figure class="c-cover c-cover--top c-cover--hero">
-    <img class="hero-vid" src="/images/nest-hero.jpg" width="1024" height="735" alt="The redesigned Nest app on three phones (home, schedule, settings) between two wall-mounted thermostats, with the Nest logo and the words Friendly and Cheerful">
+    <img class="hero-vid" src="/images/nest-cover.jpg" width="1920" height="1200" alt="The redesigned Nest app on three phones (home, schedule, settings) between two wall-mounted thermostats, with the Nest logo and the words Friendly and Cheerful">
   </figure>
   <h1>Updating Nest’s design system for the office</h1>
   <p class="c-sum">Google Nest’s system was built for the home, not the office. On a team of five, we updated it from the foundations up: two words, Friendly and Cheerful, became principles, then tokens, then a shared set of components for the phone app and the wall-mounted device.</p>
@@ -2507,8 +2511,8 @@ body[data-read="quick"] .c-tl__step{padding-bottom:1.2rem}
     <div><dt>Recognition</dt><dd><a class="c-link" href="https://www.indigoaward.com/winners/9540" target="_blank" rel="noopener">Indigo Design Award</a></dd></div>
   </dl>
   <div class="c-read" role="group" aria-label="How much to read">
-    <button type="button" data-read="quick" aria-pressed="false">Quick read</button>
-    <button type="button" data-read="full" aria-pressed="true">Full story</button>
+    <button type="button" data-read="quick" aria-pressed="false">Quick read <small>2 min</small></button>
+    <button type="button" data-read="full" aria-pressed="true">Full story <small>5 min</small></button>
   </div>
 </section>
 
@@ -2635,10 +2639,6 @@ body[data-read="quick"] .c-tl__step{padding-bottom:1.2rem}
     </div>
 
   </div>
-  <div class="c-gal c-long">
-    <figure class="c-feat"><img src="/images/nest-system.jpg" width="1024" height="735" loading="lazy" alt="The Nest design system board: heat and cool sliders, an office picker, an icon set in four states, day and week pickers, temperature dials, color swatches, meeting and person cards, and an In the office or Away toggle"><figcaption><b>The original system board</b>From the Indigo submission</figcaption></figure>
-    <figure class="c-feat"><img src="/images/nest-device.jpg" width="792" height="1024" loading="lazy" alt="Device components page: temperature dials, heat and cool badges, a meeting card, gesture buttons, a day picker and the H/AC menu"><figcaption><b>Device components</b>From the style guide</figcaption></figure>
-  </div>
 </section>
 
 <!-- ═══ Testing updated the system ═══════════════════════════════════════ -->
@@ -2650,10 +2650,6 @@ body[data-read="quick"] .c-tl__step{padding-bottom:1.2rem}
     <li><b>Temperature slider</b><span>People can now adjust the temperature at any time, within an ideal range set for the office.</span></li>
     <li><b>Flow</b><span>We revamped the flow around the office, simplifying interactions to reduce confusion.</span></li>
   </ul>
-  <div class="c-gal c-long">
-    <figure class="c-feat"><img src="/images/nest-testing.jpg" width="1082" height="1400" loading="lazy" alt="Process book page: Testing Iterations. New gesture buttons, heat and cool range sliders, and the revised app and device flow"><figcaption><b>Testing iterations</b>From the process book</figcaption></figure>
-    <figure class="c-feat"><img src="/images/nest-styleguide.jpg" width="792" height="1024" loading="lazy" alt="Style guide page: primary colors with tints, five grays, and the Quicksand type scale"><figcaption><b>Style guide</b>The tokens, as documented</figcaption></figure>
-  </div>
 </section>
 
 <!-- ═══ Result ═══════════════════════════════════════════════════════════ -->
@@ -2663,7 +2659,7 @@ body[data-read="quick"] .c-tl__step{padding-bottom:1.2rem}
   <div class="c-body">
     <p>The redesign won a Student Winner title at the <a class="c-link" href="https://www.indigoaward.com/winners/9540" target="_blank" rel="noopener">2025 Indigo Design Award</a>, for meaningful improvements in usability, accessibility, and overall satisfaction in everyday office use.</p>
   </div>
-  <figure class="c-cover c-cover--flat nds-end"><img src="/images/nest-hero.jpg" width="1024" height="735" loading="lazy" alt="The finished Nest: the app on three phones between two wall-mounted thermostats"></figure>
+  <figure class="c-cover c-cover--flat nds-end"><img src="/images/nest-cover.jpg" width="1920" height="1200" loading="lazy" alt="The finished Nest: the app on three phones between two wall-mounted thermostats"></figure>
 </section>
 
 <!-- ═══ More work ════════════════════════════════════════════════════════ -->
