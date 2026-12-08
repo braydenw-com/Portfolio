@@ -20,7 +20,7 @@ Holding up Config
 Now
 
 ## now text
-Mapping student engagement at SCAD’s career office, and working in ag tech for my capstone
+Mapping student engagement at SCAD’s career office
 
 ## asking label
 Asking
