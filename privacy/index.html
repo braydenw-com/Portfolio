@@ -2542,6 +2542,22 @@ body[data-read="quick"] .c-vis :is(.c-body,.c-quote){display:none}
 .c-qv__hi span{grid-column:1/-1;color:var(--h-soft,#555);font-size:.98rem}
 @media (max-width:620px){.c-qv__hi{grid-template-columns:1fr}}
 
+/* About: How I work cards */
+.ab-steps{list-style:none;margin:.8rem 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;counter-reset:s}
+.ab-steps li{background:#fff;border-radius:18px;padding:1.3rem 1.3rem 1.2rem;display:flex;flex-direction:column;gap:.6rem;transition:transform .25s ease,box-shadow .25s ease}
+.ab-steps li:hover{transform:translateY(-4px);box-shadow:0 14px 30px -18px rgba(20,40,120,.35)}
+.ab-step__top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:.6rem}
+.ab-steps svg{width:44px;height:44px;padding:9px;border-radius:12px;background:color-mix(in srgb,var(--blue) 10%,#fff);fill:none;stroke:var(--blue);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;box-sizing:border-box}
+.ab-step__n{font-family:var(--g-serif);font-size:2.6rem;line-height:.9;font-weight:600;color:var(--blue);letter-spacing:-.04em;opacity:.18;transition:opacity .25s}
+.ab-steps li:hover .ab-step__n{opacity:1}
+.ab-steps b{font-family:var(--g-serif);font-weight:600;font-size:1.25rem;letter-spacing:-.015em;line-height:1.2}
+.ab-steps p{margin:0;color:var(--h-soft);line-height:1.5;font-size:.97rem;flex:1}
+.ab-step__chip{align-self:flex-start;white-space:nowrap;margin-top:.4rem;font-size:.82rem;padding:.35rem .7rem;border-radius:999px;border:1px solid var(--h-line);color:var(--blue);text-decoration:none}
+.ab-step__chip:hover{border-color:var(--blue)}
+@media (max-width:1000px){.ab-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.ab-steps{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.ab-steps li{transition:none}.ab-steps li:hover{transform:none}}
+
 </style>
 </head>
 <body class="no-js v2" data-page="privacy">

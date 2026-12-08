@@ -2544,6 +2544,22 @@ body[data-read="quick"] .c-vis :is(.c-body,.c-quote){display:none}
 .c-qv__hi span{grid-column:1/-1;color:var(--h-soft,#555);font-size:.98rem}
 @media (max-width:620px){.c-qv__hi{grid-template-columns:1fr}}
 
+/* About: How I work cards */
+.ab-steps{list-style:none;margin:.8rem 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;counter-reset:s}
+.ab-steps li{background:#fff;border-radius:18px;padding:1.3rem 1.3rem 1.2rem;display:flex;flex-direction:column;gap:.6rem;transition:transform .25s ease,box-shadow .25s ease}
+.ab-steps li:hover{transform:translateY(-4px);box-shadow:0 14px 30px -18px rgba(20,40,120,.35)}
+.ab-step__top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:.6rem}
+.ab-steps svg{width:44px;height:44px;padding:9px;border-radius:12px;background:color-mix(in srgb,var(--blue) 10%,#fff);fill:none;stroke:var(--blue);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;box-sizing:border-box}
+.ab-step__n{font-family:var(--g-serif);font-size:2.6rem;line-height:.9;font-weight:600;color:var(--blue);letter-spacing:-.04em;opacity:.18;transition:opacity .25s}
+.ab-steps li:hover .ab-step__n{opacity:1}
+.ab-steps b{font-family:var(--g-serif);font-weight:600;font-size:1.25rem;letter-spacing:-.015em;line-height:1.2}
+.ab-steps p{margin:0;color:var(--h-soft);line-height:1.5;font-size:.97rem;flex:1}
+.ab-step__chip{align-self:flex-start;white-space:nowrap;margin-top:.4rem;font-size:.82rem;padding:.35rem .7rem;border-radius:999px;border:1px solid var(--h-line);color:var(--blue);text-decoration:none}
+.ab-step__chip:hover{border-color:var(--blue)}
+@media (max-width:1000px){.ab-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.ab-steps{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.ab-steps li{transition:none}.ab-steps li:hover{transform:none}}
+
 </style>
 </head>
 <body class="no-js v2" data-page="about">
@@ -2617,12 +2633,12 @@ body[data-read="quick"] .c-vis :is(.c-body,.c-quote){display:none}
 
   <div class="g-p ab-d">
     <h2>How I work.</h2>
-    <ul class="ab-give">
-      <li><span class="ab-when">01</span><b>Widen the brief</b><span>I learn the whole system before I design one piece of it. At IBM, learning Db2 first is how I found the user included AI agents.</span></li>
-      <li><span class="ab-when">02</span><b>Watch people get stuck</b><span>What people do beats what they say. In Slack testing, most people thought they’d finished tasks they had failed.</span></li>
-      <li><span class="ab-when">03</span><b>Fix the simplest thing first</b><span>Words and visible state before new features. Renaming two Slack actions took success from 3/8 to 8/8.</span></li>
-      <li><span class="ab-when">04</span><b>Show it before it’s finished</b><span>Playbacks and critiques shape the work. At IBM, every round, from 6 stakeholders to 24 people, changed it.</span></li>
-    </ul>
+    <ol class="ab-steps">
+      <li><div class="ab-step__top"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-5-5M8 11h6M11 8v6"/></svg><span class="ab-step__n">01</span></div><b>Widen the brief</b><p>I learn the whole system before I design one piece of it. At IBM, learning Db2 first is how I found the user included AI agents.</p><a class="ab-step__chip" href="/ibm">IBM · Db2 &rarr;</a></li>
+      <li><div class="ab-step__top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><span class="ab-step__n">02</span></div><b>Watch people get stuck</b><p>What people do beats what they say. In Slack testing, most people thought they’d finished tasks they had failed.</p><a class="ab-step__chip" href="/slack">Slack · Testing &rarr;</a></li>
+      <li><div class="ab-step__top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4zM14 6l4 4"/></svg><span class="ab-step__n">03</span></div><b>Fix the simplest thing first</b><p>Words and visible state before new features. Renaming two Slack actions took success from 3/8 to 8/8.</p><a class="ab-step__chip" href="/slack">Slack · 3/8 → 8/8 &rarr;</a></li>
+      <li><div class="ab-step__top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v11H3zM8 21h8M12 16v5"/><path d="M7 12l3-3 2 2 4-4"/></svg><span class="ab-step__n">04</span></div><b>Show it before it’s finished</b><p>Playbacks and critiques shape the work. At IBM, every round, from 6 stakeholders to 24 people, changed it.</p><a class="ab-step__chip" href="/ibm">IBM · Playbacks &rarr;</a></li>
+    </ol>
   </div>
 
   <div class="g-p g-p--life ab-o">
