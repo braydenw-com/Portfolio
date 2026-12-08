@@ -241,19 +241,19 @@ Handed off, and live on ibm.com.
 The Db2 work, including 3 prototypes, was handed over for the new offering’s roadmap at a final playback to 24 people. The two Support pages are live on ibm.com.
 
 ## reflection 1 title
-If products are learning to work with us, how should we design the way they learn?
+Widen the brief before you design.
 
 ## reflection 1 text
-Asking it changed who the user was, and the whole project with it.
+I was asked to work on one offering and started by learning Db2 itself. That’s how I found the user included AI agents.
 
 ## reflection 2 title
-Share unfinished work.
+Playbacks are part of the design.
 
 ## reflection 2 text
-I left more comfortable working inside complexity and showing work before it felt done.
+From 6 stakeholders to 24 people, every round changed the work. I got comfortable showing it before it felt finished.
 
 ## reflection 3 title
-Know when to make something real.
+Say yes to the side quest.
 
 ## reflection 3 text
-I got better at knowing when to keep exploring and when to build. And I’m more likely to raise my hand when something interesting comes up.
+The Support pages weren’t my project. I raised my hand, and they’re live on ibm.com.

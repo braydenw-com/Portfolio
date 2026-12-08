@@ -162,13 +162,19 @@ Three saturated primaries with tints, five grays, and one rounded sans-serif, Qu
 Try them: change the temperature, drag a slider, pick a day, or switch to Away.
 
 ## reflection 1 title
-Start with how it should feel.
+Start with a feeling, then make it rules.
 
 ## reflection 1 text
-Two words, Friendly and Cheerful, gave every later decision something to answer to, from a color to a button.
+Friendly and Cheerful gave every color and component something to answer to.
 
 ## reflection 2 title
-One system, two surfaces.
+A system is a team agreement.
 
 ## reflection 2 text
-Building the app and the wall device from the same components kept them working as a pair.
+With five designers, shared tokens and components are what kept it one product.
+
+## reflection 3 title
+Testing changes the system, not just the screens.
+
+## reflection 3 text
+The button and slider fixes went into the components, so every screen improved at once.
