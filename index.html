@@ -2374,6 +2374,11 @@ body[data-read="quick"] .c-tl__step{padding-bottom:1.2rem}
 .c-gal--tight .c-feat img{background:#fff}
 @media (max-width:620px){.c-gal--tight{grid-template-columns:1fr}}
 .cs .c-sec.c-side{margin-top:clamp(4rem,8vw,6.5rem)}
+.c-feat--link a{display:block;color:inherit;text-decoration:none}
+.c-feat--link img{transition:transform .25s ease,box-shadow .25s ease}
+.c-feat--link a:hover img,.c-feat--link a:focus-visible img{transform:translateY(-3px);box-shadow:0 10px 28px rgba(20,20,40,.12)}
+.c-feat--link a:hover b{color:var(--blue)}
+@media (prefers-reduced-motion:reduce){.c-feat--link img{transition:none}.c-feat--link a:hover img{transform:none}}
 
 </style>
 </head>
