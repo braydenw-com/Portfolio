@@ -2384,3 +2384,4 @@ body[data-read="quick"] .c-tl__step{padding-bottom:1.2rem}
 .nds-spec--cards .nds-spec__t{grid-column:1/-1}
 .nds-spec--cards .nds-card--room{align-self:center}
 @media (max-width:760px){.nds-spec--cards{grid-template-columns:1fr}}
+@media (min-width:1001px){.g-hello .h-bar__links{flex-wrap:nowrap;gap:0 clamp(.55rem,.9vw,1.1rem)}.g-hello .h-bar__links a{font-size:clamp(.82rem,.95vw,1rem)}}
