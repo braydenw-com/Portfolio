@@ -79,9 +79,6 @@ Build on Opal instead of starting a new app.
 ## decision paragraph
 Students liked pieces of Forest, Finch, and Focus Friend, but no single app did it all. Rather than design one more focus app, we added planning, rewards, and better breaks to Opal, which already handled the blocking. It meant working inside an existing product instead of starting fresh, and it meant students wouldn’t need another app.
 
-## how summary
-See the full process
-
 ## how research heading
 The survey
 

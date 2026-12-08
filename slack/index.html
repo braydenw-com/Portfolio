@@ -2268,7 +2268,7 @@ button.c-link{font:inherit;cursor:pointer;background:none}
 .rs-list--flat .rs-role{color:var(--h-soft)}
 .rs-icon{display:grid;place-items:center;width:32px;height:32px;border-radius:8px;background:var(--color-studio-wall);box-shadow:inset 0 0 0 1px var(--color-porcelain)}
 .rs-icon__mark{width:16px;height:16px;background:var(--color-savannah-night);-webkit-mask:var(--logo) center/contain no-repeat;mask:var(--logo) center/contain no-repeat}
-.rs-icon__mark--ibm{width:22px}.rs-icon__mark--scad{width:30px;height:30px}
+.rs-icon__mark--ibm{width:22px}.rs-icon__mark--scad{width:25px;height:25px}
 .rs-icon__txt{font-family:var(--font-head),sans-serif;font-weight:800;font-size:12px;letter-spacing:-.02em;color:var(--color-savannah-night)}
 @media (max-width:620px){.rs-sub{display:block;margin:.1rem 0 0}.rs-roles li{flex-direction:column;gap:0}.rs-roles li+li{margin-top:.35rem}}
 .rs-skills{margin:1.75rem 0 0}
@@ -2309,7 +2309,6 @@ button.c-link{font:inherit;cursor:pointer;background:none}
 .c-gal .c-feat img{aspect-ratio:auto;height:auto;object-fit:contain;background:var(--h-fill)}
 .c-gal__wide{grid-column:1/-1}
 @media (max-width:620px){.c-gal{grid-template-columns:1fr}}
-body[data-read="quick"] :is(.c-long,.c-how,#decision,#insight,#result,#story .c-probs,.c-try){display:none}
 .c-steps{counter-reset:step}
 .c-steps li{counter-increment:step}
 .c-steps b::before{content:counter(step,decimal-leading-zero) "  ";color:var(--blue);font-variant-numeric:tabular-nums}
@@ -2450,8 +2449,6 @@ body[data-read="quick"] .c-tl__step{padding-bottom:1.2rem}
 @media (prefers-reduced-motion:reduce){.nds-card,.nds-dial__fill,.nds-dial__btns button{transition:none}}
 .c-read button small{opacity:.7;margin-left:.25rem;font-size:.85em}
 /* Quick read stays near 2 minutes: drop the supporting detail. */
-body[data-read="quick"] :is(.nds-hint,#tokens,#photos,#support){display:none}
-body[data-read="quick"][data-page="slack"] :is(.c-quote){display:none}
 .nds-spec{min-width:0;max-width:100%}
 a[href="/nest"] .g-p__media>img{object-position:center}
 /* Recruiter view: same grid, personal tiles step aside, contact card on top. */
@@ -2467,6 +2464,15 @@ body[data-mode="recruiter"] .g-grid>.g-a{grid-column:span 3!important}
 body[data-mode="recruiter"] .g-grid>.g-a{aspect-ratio:16/7!important}}
 .rs-icon__mark--flux{width:22px;height:22px}
 .rs-icon{background:#fff}.rs-icon__mark{background:#000}.rs-icon__txt{color:#000}
+
+/* Quick read: its own short version plus every image and demo. Full story hides the short version. */
+.c-qv{display:none}
+body[data-read="quick"] .c-qv{display:block}
+body[data-read="quick"] main .c-sec:not(#glance,.c-qv,.c-vis,.c-sec--end){display:none}
+body[data-read="quick"] .c-vis :is(.c-body,.c-quote){display:none}
+.c-qv__shots{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1.6rem}
+@media (max-width:620px){.c-qv__shots{grid-template-columns:1fr}}
+.c-how--open{margin-top:1.6rem}
 
 </style>
 </head>
@@ -2559,8 +2565,19 @@ body[data-mode="recruiter"] .g-grid>.g-a{aspect-ratio:16/7!important}}
   </dl>
 </section>
 
+<!-- ═══ Quick read only: the short version, in its own words ═════════════ -->
+<section class="c-sec c-qv" id="quick">
+  <p class="c-label">The short version</p>
+  <ul class="c-probs c-qv__list">
+    <li><b>What broke</b><span>8 people tried everyday Slack tasks. Only 3 found a saved message, and 2 managed their notifications.</span></li>
+    <li><b>What we changed</b><span>Clearer words and visible state: Save for Me, Pin for Everyone, and one place for alerts.</span></li>
+    <li><b>What happened</b><span>8 new people tried the redesign. All 8 finished both tasks.</span></li>
+  </ul>
+</section>
+
+
 <!-- ═══ Fix 1 ════════════════════════════════════════════════════════════ -->
-<section class="c-sec" id="saved">
+<section class="c-sec c-vis" id="saved">
   <h2>The concept wasn’t the problem. The language was.</h2>
   <div class="c-body">
     <p>Saved, Pinned, and Later all sounded alike, and none said who could see what. We renamed the actions around ownership: Save for Me, Pin for Everyone.</p>
@@ -2621,7 +2638,7 @@ body[data-mode="recruiter"] .g-grid>.g-a{aspect-ratio:16/7!important}}
 </section>
 
 <!-- ═══ Fix 2 ════════════════════════════════════════════════════════════ -->
-<section class="c-sec" id="notifications">
+<section class="c-sec c-vis" id="notifications">
   <h2>Showing people what Slack will notify them about.</h2>
   <div class="c-body">
     <p>Notification controls were spread across menus, with no sign of what was already on. We added a persistent status and put every control in one place.</p>
@@ -2703,8 +2720,7 @@ body[data-mode="recruiter"] .g-grid>.g-a{aspect-ratio:16/7!important}}
   <div class="c-body">
     <p>Both problems could have been answered with something new: another panel, another menu. We kept Slack’s features and changed what they say and show instead, renaming actions around who can see them and showing what’s already on. It’s a smaller change to point to, but it went straight at what tripped people up.</p>
   </div>
-  <details class="c-how">
-    <summary>See the full process</summary>
+  <div class="c-how c-how--open">
     <div class="c-how__body">
       <h3>The heuristic review</h3>
       <p>We reviewed 20 everyday Slack workflows against Nielsen’s usability heuristics. That told us where to look: hidden state, look-alike labels, and controls spread across menus.</p>
@@ -2717,7 +2733,7 @@ body[data-mode="recruiter"] .g-grid>.g-a{aspect-ratio:16/7!important}}
       <h3>Keep in mind</h3>
       <p>Eight people per round is a small study. The numbers show a clear direction, not a statistical result, and the quotes explain why the changes worked.</p>
     </div>
-  </details>
+  </div>
 </section>
 
 <!-- ═══ Key moments ══════════════════════════════════════════════════════ -->
@@ -2741,7 +2757,7 @@ body[data-mode="recruiter"] .g-grid>.g-a{aspect-ratio:16/7!important}}
 </section>
 
 <!-- ═══ Photos ═══════════════════════════════════════════════════════════ -->
-<section class="c-sec" id="photos">
+<section class="c-sec c-vis" id="photos">
   <p class="c-label">Before and after</p>
   <div class="c-gal">
     <figure class="c-feat"><img src="/images/slack-save-before.jpg" width="1600" height="912" loading="lazy" alt="Slack before: the Saved, Pinned and Later actions side by side with no sign of who can see what"><figcaption><b>Before</b>Saved, Pinned, and Later</figcaption></figure>

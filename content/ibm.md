@@ -77,9 +77,6 @@ Near the end of the internship, my manager asked if anyone had time to redesign 
 ## did ibm support pages timing note
 ask, design, build, present
 
-## how summary
-See the full process
-
 ## how steps heading
 Thursday to Friday
 

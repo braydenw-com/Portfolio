@@ -2270,7 +2270,7 @@ button.c-link{font:inherit;cursor:pointer;background:none}
 .rs-list--flat .rs-role{color:var(--h-soft)}
 .rs-icon{display:grid;place-items:center;width:32px;height:32px;border-radius:8px;background:var(--color-studio-wall);box-shadow:inset 0 0 0 1px var(--color-porcelain)}
 .rs-icon__mark{width:16px;height:16px;background:var(--color-savannah-night);-webkit-mask:var(--logo) center/contain no-repeat;mask:var(--logo) center/contain no-repeat}
-.rs-icon__mark--ibm{width:22px}.rs-icon__mark--scad{width:30px;height:30px}
+.rs-icon__mark--ibm{width:22px}.rs-icon__mark--scad{width:25px;height:25px}
 .rs-icon__txt{font-family:var(--font-head),sans-serif;font-weight:800;font-size:12px;letter-spacing:-.02em;color:var(--color-savannah-night)}
 @media (max-width:620px){.rs-sub{display:block;margin:.1rem 0 0}.rs-roles li{flex-direction:column;gap:0}.rs-roles li+li{margin-top:.35rem}}
 .rs-skills{margin:1.75rem 0 0}
@@ -2311,7 +2311,6 @@ button.c-link{font:inherit;cursor:pointer;background:none}
 .c-gal .c-feat img{aspect-ratio:auto;height:auto;object-fit:contain;background:var(--h-fill)}
 .c-gal__wide{grid-column:1/-1}
 @media (max-width:620px){.c-gal{grid-template-columns:1fr}}
-body[data-read="quick"] :is(.c-long,.c-how,#decision,#insight,#result,#story .c-probs,.c-try){display:none}
 .c-steps{counter-reset:step}
 .c-steps li{counter-increment:step}
 .c-steps b::before{content:counter(step,decimal-leading-zero) "  ";color:var(--blue);font-variant-numeric:tabular-nums}
@@ -2452,8 +2451,6 @@ body[data-read="quick"] .c-tl__step{padding-bottom:1.2rem}
 @media (prefers-reduced-motion:reduce){.nds-card,.nds-dial__fill,.nds-dial__btns button{transition:none}}
 .c-read button small{opacity:.7;margin-left:.25rem;font-size:.85em}
 /* Quick read stays near 2 minutes: drop the supporting detail. */
-body[data-read="quick"] :is(.nds-hint,#tokens,#photos,#support){display:none}
-body[data-read="quick"][data-page="slack"] :is(.c-quote){display:none}
 .nds-spec{min-width:0;max-width:100%}
 a[href="/nest"] .g-p__media>img{object-position:center}
 /* Recruiter view: same grid, personal tiles step aside, contact card on top. */
@@ -2469,6 +2466,15 @@ body[data-mode="recruiter"] .g-grid>.g-a{grid-column:span 3!important}
 body[data-mode="recruiter"] .g-grid>.g-a{aspect-ratio:16/7!important}}
 .rs-icon__mark--flux{width:22px;height:22px}
 .rs-icon{background:#fff}.rs-icon__mark{background:#000}.rs-icon__txt{color:#000}
+
+/* Quick read: its own short version plus every image and demo. Full story hides the short version. */
+.c-qv{display:none}
+body[data-read="quick"] .c-qv{display:block}
+body[data-read="quick"] main .c-sec:not(#glance,.c-qv,.c-vis,.c-sec--end){display:none}
+body[data-read="quick"] .c-vis :is(.c-body,.c-quote){display:none}
+.c-qv__shots{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1.6rem}
+@media (max-width:620px){.c-qv__shots{grid-template-columns:1fr}}
+.c-how--open{margin-top:1.6rem}
 
 </style>
 </head>

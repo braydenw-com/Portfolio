@@ -129,9 +129,6 @@ Fix the words before adding features.
 ## decision paragraph
 Both problems could have been answered with something new: another panel, another menu. We kept Slack’s features and changed what they say and show instead, renaming actions around who can see them and showing what’s already on. It’s a smaller change to point to, but it went straight at what tripped people up.
 
-## how summary
-See the full process
-
 ## how review heading
 The heuristic review
 

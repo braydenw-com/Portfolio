@@ -117,6 +117,17 @@
   </dl>
 </section>
 
+<!-- ═══ Quick read only: the short version, in its own words ═════════════ -->
+<section class="c-sec c-qv" id="quick">
+  <p class="c-label">The short version</p>
+  <ul class="c-probs c-qv__list">
+    <li><b>What students said</b><span>27 of 30 struggled with procrastination. They wanted motivation and better breaks, not stricter blocking.</span></li>
+    <li><b>What we chose</b><span>Add to Opal, which already blocks apps, instead of making one more focus app.</span></li>
+    <li><b>What we made</b><span>A calendar, Tap Stickers that start a block, and break suggestions. Tested with 23 students.</span></li>
+  </ul>
+</section>
+
+
 <!-- ═══ Overview ═════════════════════════════════════════════════════════ -->
 <section class="c-sec" id="story">
   <p class="c-label">{{ opportunity label }}</p>
@@ -138,8 +149,7 @@
   <div class="c-body">
     <p>{{ decision paragraph }}</p>
   </div>
-  <details class="c-how">
-    <summary>{{ how summary }}</summary>
+  <div class="c-how c-how--open">
     <div class="c-how__body">
       <h3>{{ how research heading }}</h3>
       <p>{{ how research text }}</p>
@@ -157,7 +167,7 @@
         <li><b>{{ how fix 3 title }}</b><span>{{ how fix 3 text }}</span></li>
       </ul>
     </div>
-  </details>
+  </div>
 </section>
 
 <!-- ═══ Key moments ══════════════════════════════════════════════════════ -->
@@ -172,7 +182,7 @@
 </section>
 
 <!-- ═══ Design ═══════════════════════════════════════════════════════════ -->
-<section class="c-sec" id="design">
+<section class="c-sec c-vis" id="design">
   <p class="c-label">{{ made label }}</p>
   <h2>{{ made heading }}</h2>
 
@@ -196,7 +206,7 @@
 </section>
 
 <!-- ═══ Photos ═══════════════════════════════════════════════════════════ -->
-<section class="c-sec" id="photos">
+<section class="c-sec c-vis" id="photos">
   <p class="c-label">{{ photos label }}</p>
   <div class="c-gal">
     <figure class="c-feat"><img src="/images/opal-calendar.jpg" width="1600" height="1013" loading="lazy" alt="The Opal calendar with classes, tasks and to-dos in one plan"><figcaption>{{ photo 1 caption }}</figcaption></figure>

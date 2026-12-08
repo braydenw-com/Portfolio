@@ -137,8 +137,19 @@
   </dl>
 </section>
 
+<!-- ═══ Quick read only: the short version, in its own words ═════════════ -->
+<section class="c-sec c-qv" id="quick">
+  <p class="c-label">The short version</p>
+  <ul class="c-probs c-qv__list">
+    <li><b>What broke</b><span>8 people tried everyday Slack tasks. Only 3 found a saved message, and 2 managed their notifications.</span></li>
+    <li><b>What we changed</b><span>Clearer words and visible state: Save for Me, Pin for Everyone, and one place for alerts.</span></li>
+    <li><b>What happened</b><span>8 new people tried the redesign. All 8 finished both tasks.</span></li>
+  </ul>
+</section>
+
+
 <!-- ═══ Fix 1 ════════════════════════════════════════════════════════════ -->
-<section class="c-sec" id="saved">
+<section class="c-sec c-vis" id="saved">
   <h2>{{ did saved messages heading }}</h2>
   <div class="c-body">
     <p>{{ did saved messages paragraph }}</p>
@@ -199,7 +210,7 @@
 </section>
 
 <!-- ═══ Fix 2 ════════════════════════════════════════════════════════════ -->
-<section class="c-sec" id="notifications">
+<section class="c-sec c-vis" id="notifications">
   <h2>{{ did notifications heading }}</h2>
   <div class="c-body">
     <p>{{ did notifications paragraph }}</p>
@@ -281,8 +292,7 @@
   <div class="c-body">
     <p>{{ decision paragraph }}</p>
   </div>
-  <details class="c-how">
-    <summary>{{ how summary }}</summary>
+  <div class="c-how c-how--open">
     <div class="c-how__body">
       <h3>{{ how review heading }}</h3>
       <p>{{ how review text }}</p>
@@ -295,7 +305,7 @@
       <h3>{{ how limits heading }}</h3>
       <p>{{ how limits text }}</p>
     </div>
-  </details>
+  </div>
 </section>
 
 <!-- ═══ Key moments ══════════════════════════════════════════════════════ -->
@@ -319,7 +329,7 @@
 </section>
 
 <!-- ═══ Photos ═══════════════════════════════════════════════════════════ -->
-<section class="c-sec" id="photos">
+<section class="c-sec c-vis" id="photos">
   <p class="c-label">{{ photos label }}</p>
   <div class="c-gal">
     <figure class="c-feat"><img src="/images/slack-save-before.jpg" width="1600" height="912" loading="lazy" alt="Slack before: the Saved, Pinned and Later actions side by side with no sign of who can see what"><figcaption>{{ photo 1 caption }}</figcaption></figure>
