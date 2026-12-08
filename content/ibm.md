@@ -181,7 +181,7 @@ Understand
 I mapped the existing architecture and possible new actions, and asked how you design for an AI agent as a user. I shared it in my first playback.
 
 ## db2 step 2 title
-Learn from agent teams
+Learn from IBM teams
 
 ## db2 step 2 text
 I talked with people across IBM already working on agent projects.
