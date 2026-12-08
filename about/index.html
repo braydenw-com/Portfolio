@@ -2529,6 +2529,9 @@ body[data-read="quick"] .c-vis :is(.c-body,.c-quote){display:none}
 @media (max-width:900px){.c-qv .c-qv__list{--n:2!important}}
 @media (max-width:520px){.c-qv .c-qv__list{--n:1!important}}
 .c-qv .c-qv__list li.c-qv__noimg::after{content:"Under NDA";grid-area:img;display:grid;place-items:center;aspect-ratio:16/10;margin-bottom:.6rem;border-radius:10px;background:var(--color-studio-wall);color:var(--h-soft,#666);font-size:.85rem}
+/* Short version: text only. */
+.c-qv .c-qv__img,.c-qv .c-qv__list li.c-qv__noimg::after{display:none!important}
+.c-qv .c-qv__list li{padding:1.1rem 1.1rem 1.3rem!important}
 
 </style>
 </head>
