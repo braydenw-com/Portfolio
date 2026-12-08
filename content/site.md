@@ -16,7 +16,7 @@ Wisniewski
 Product designer making complex systems feel clear.
 
 ## status
-UX at SCAD, graduating March 2027. Open to new-grad product design roles. [Résumé](/resume) · [Say hello](mailto:brayden@braydenw.com)
+UX at SCAD, graduating March 2027. Open to new-grad product design roles.
 
 ## footer credit
 Website designed in Figma, built with Claude, and hosted on GitHub. [Check out my Design System!](/design-system)
