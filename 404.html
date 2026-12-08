@@ -2454,6 +2454,17 @@ body[data-read="quick"] :is(.nds-hint,#tokens,#photos,#support){display:none}
 body[data-read="quick"][data-page="slack"] :is(.c-quote){display:none}
 .nds-spec{min-width:0;max-width:100%}
 a[href="/nest"] .g-p__media>img{object-position:center}
+/* Recruiter view: same grid, personal tiles step aside, contact card on top. */
+.rv-toggle{width:auto!important;align-self:flex-start;justify-self:start;margin-top:1rem;font:inherit;font-size:.85rem;padding:.45rem .9rem;border-radius:99px;border:1.5px solid var(--color-blue,#1f4dff);background:transparent;color:var(--color-blue,#1f4dff);cursor:pointer}
+.rv-toggle[aria-pressed="true"]{background:var(--color-blue,#1f4dff);color:#fff}
+.rv{display:none}
+body[data-mode="recruiter"] .rv{display:flex;flex-direction:column;justify-content:center;margin-bottom:var(--g-gap,16px)}
+body[data-mode="recruiter"] .g-grid>:is(.g-p--photo,.g-f){display:none}
+@media (min-width:621px){body[data-mode="recruiter"] .g-grid{grid-template-areas:none!important;grid-template-columns:repeat(3,1fr)!important;grid-auto-rows:auto!important}
+body[data-mode="recruiter"] .g-grid>*{grid-area:auto!important;aspect-ratio:auto!important;min-height:0}
+body[data-mode="recruiter"] .g-grid>.g-p--work{aspect-ratio:4/5!important}
+body[data-mode="recruiter"] .g-grid>:is(.g-a,.rv,.g-l){grid-column:span 3!important}
+body[data-mode="recruiter"] .g-grid>.g-a{aspect-ratio:16/7!important}}
 
 </style>
 </head>
@@ -3333,6 +3344,21 @@ a[href="/nest"] .g-p__media>img{object-position:center}
         var f=c.querySelector('.nds-faces');if(f)f.setAttribute('aria-label',away?'2 people and 2 more':'3 people and 2 more')}
     });
   });
+})();
+
+/* Recruiter view: one-screen summary on the homepage; case studies open in Quick read. */
+(function(){
+  var on;try{on=localStorage.getItem('mode')==='recruiter'}catch(e){}
+  var t=document.querySelectorAll('[data-rv]'),p=document.getElementById('rv');
+  function set(v,save){
+    on=v;if(v)document.body.setAttribute('data-mode','recruiter');else document.body.removeAttribute('data-mode');
+    if(p)p.hidden=!v;
+    t.forEach(function(x){x.setAttribute('aria-pressed',String(v))});
+    if(save)try{localStorage.setItem('mode',v?'recruiter':'');if(v)localStorage.setItem('read','quick')}catch(e){}
+  }
+  set(!!on);
+  if(on&&document.querySelector('.c-read')){var q=document.querySelector('.c-read [data-read="quick"]');if(q&&document.body.getAttribute('data-read')!=='quick')q.click()}
+  t.forEach(function(x){x.addEventListener('click',function(){set(!on,true);if(on)scrollTo(0,0)})});
 })();
 
 </script>
