@@ -2423,3 +2423,6 @@ body[data-read="quick"] .c-vis :is(.c-body,.c-quote){display:none}
 .c-qv__shots{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1.6rem}
 @media (max-width:620px){.c-qv__shots{grid-template-columns:1fr}}
 .c-how--open{margin-top:1.6rem}
+/* Case study progress: a thin bar that fills as you read the story. */
+.c-prog{position:fixed;top:0;left:0;right:0;height:4px;z-index:60;pointer-events:none;background:transparent}
+.c-prog i{display:block;height:100%;width:100%;background:var(--blue,#1f4dff);transform-origin:0 50%;transform:scaleX(var(--p,0))}

@@ -834,3 +834,15 @@
   if(on&&document.querySelector('.c-read')){var q=document.querySelector('.c-read [data-read="quick"]');if(q&&document.body.getAttribute('data-read')!=='quick')q.click()}
   t.forEach(function(x){x.addEventListener('click',function(){set(!on,true);if(on)scrollTo(0,0)})});
 })();
+
+/* Case studies: progress bar from the top of the story to the end of the reflections. */
+(function(){
+  if(!document.querySelector('.c-read'))return;
+  var end=document.getElementById('takeaway'),bar=document.createElement('div');
+  bar.className='c-prog';bar.setAttribute('aria-hidden','true');bar.innerHTML='<i></i>';document.body.appendChild(bar);
+  var i=bar.firstChild,t=false;
+  function up(){t=false;var stop=end?end.getBoundingClientRect().bottom+scrollY-innerHeight:document.body.scrollHeight-innerHeight;
+    var p=stop>0?Math.min(1,Math.max(0,scrollY/stop)):1;i.style.setProperty('--p',p)}
+  addEventListener('scroll',function(){if(!t){t=true;requestAnimationFrame(up)}},{passive:true});
+  addEventListener('resize',up);document.addEventListener('click',function(){setTimeout(up,50)});up();
+})();
