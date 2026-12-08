@@ -812,3 +812,18 @@
     });
   });
 })();
+
+/* Recruiter view: one-screen summary on the homepage; case studies open in Quick read. */
+(function(){
+  var on;try{on=localStorage.getItem('mode')==='recruiter'}catch(e){}
+  var t=document.querySelectorAll('[data-rv]'),p=document.getElementById('rv');
+  function set(v,save){
+    on=v;if(v)document.body.setAttribute('data-mode','recruiter');else document.body.removeAttribute('data-mode');
+    if(p)p.hidden=!v;
+    t.forEach(function(x){x.setAttribute('aria-pressed',String(v))});
+    if(save)try{localStorage.setItem('mode',v?'recruiter':'');if(v)localStorage.setItem('read','quick')}catch(e){}
+  }
+  set(!!on);
+  if(on&&document.querySelector('.c-read')){var q=document.querySelector('.c-read [data-read="quick"]');if(q&&document.body.getAttribute('data-read')!=='quick')q.click()}
+  t.forEach(function(x){x.addEventListener('click',function(){set(!on,true);if(on)scrollTo(0,0)})});
+})();

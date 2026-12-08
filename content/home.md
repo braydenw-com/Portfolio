@@ -38,7 +38,7 @@ Product Designer
 Indigo Design Award
 
 ## nest card heading
-Updating Nest’s design system for the office
+Updating Nest’s design system
 
 ## nest card text
 Friendly and cheerful, from principles to live components.
