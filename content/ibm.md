@@ -170,10 +170,10 @@ people at the final playback, where the work was handed over for the roadmap
 prototypes, including a live one with working tools
 
 ## photo 1 caption
-**IBM Platinum Support**Live on ibm.com
+**IBM Platinum Support ↗**Live on ibm.com
 
 ## photo 2 caption
-**IBM Sovereign Support**Live on ibm.com
+**IBM Sovereign Support ↗**Live on ibm.com
 
 ## db2 label
 What I did · Db2
