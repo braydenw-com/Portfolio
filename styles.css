@@ -2385,3 +2385,19 @@ body[data-read="quick"] .c-tl__step{padding-bottom:1.2rem}
 .nds-spec--cards .nds-card--room{align-self:center}
 @media (max-width:760px){.nds-spec--cards{grid-template-columns:1fr}}
 @media (min-width:1001px){.g-hello .h-bar__links{flex-wrap:nowrap;gap:0 clamp(.55rem,.9vw,1.1rem)}.g-hello .h-bar__links a{font-size:clamp(.82rem,.95vw,1rem)}}
+/* Nest: connected components */
+.nds-hint{margin:-.4rem 0 0;font-size:.85rem;color:#6b6b6b;font-family:var(--display)}
+.nds-spec--dial .nds-hint{margin:0;text-align:center}
+.nds-dial{touch-action:none;cursor:grab;border-radius:50%}
+.nds-dial:focus-visible{outline:3px solid var(--n-ink);outline-offset:6px}
+.nds-dial__mode{font-size:1.2rem;margin-top:.2rem}
+.nds-dial__fill,.nds-dial__min circle,.nds-dial__knob circle,.nds-dial__btns button{transition:stroke .3s,fill .3s,background .3s,color .3s,border-color .3s}
+.nds-spec--dial.is-cool{--n-red:#6993EE}
+.nds-hac{width:auto!important;padding:0 1rem;border-radius:99px!important;font-size:.85rem!important;background:var(--n-yel)!important;border-color:var(--n-yel)!important;color:var(--n-ink)!important}
+.nds-away{display:none;font-style:normal;font-size:.75rem;font-weight:700;background:#fff;border-radius:99px;padding:.2rem .6rem}
+.nds-card{transition:opacity .3s,filter .3s}
+.is-away .nds-card--person{opacity:.55;filter:grayscale(.6)}
+.is-away .nds-card--person .nds-away{display:inline-block}
+.is-away .nds-faces i:nth-child(2){display:none}
+.nds-end{margin-top:2rem;border-radius:18px;overflow:hidden}
+@media (prefers-reduced-motion:reduce){.nds-card,.nds-dial__fill,.nds-dial__btns button{transition:none}}

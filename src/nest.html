@@ -187,28 +187,31 @@
 
     <div class="nds-spec nds-spec--dial">
       <p class="nds-spec__t">Temperature dial · device</p>
-      <div class="nds-dial" data-min="70" data-max="77" data-val="76">
+      <div class="nds-dial" data-min="70" data-max="77" data-val="76" role="slider" tabindex="0" aria-label="Office 1 temperature" aria-valuemin="70" aria-valuemax="77" aria-valuenow="76" aria-valuetext="76 degrees, heating">
         <svg viewBox="0 0 200 200" aria-hidden="true">
           <path class="nds-dial__track" d="M45.4 154.6 A77 77 0 1 1 154.6 154.6"/>
           <path class="nds-dial__fill" d=""/>
           <g class="nds-dial__min"><circle r="12"/><text dy="4">70</text></g>
           <g class="nds-dial__knob"><circle r="13"/><text dy="4">76</text></g>
         </svg>
-        <div class="nds-dial__read" aria-live="polite"><small>OFFICE 1</small><b class="nds-dial__num">76</b><small>IN 1+ HR</small></div>
+        <div class="nds-dial__read" aria-live="polite"><small>OFFICE 1</small><b class="nds-dial__num">76</b><small class="nds-dial__note">IN 1+ HR</small><span class="nds-dial__mode" aria-hidden="true">🔥</span></div>
       </div>
-      <div class="nds-dial__btns"><button type="button" data-step="-1" aria-label="Cooler">−</button><button type="button" data-step="1" aria-label="Warmer">+</button></div>
+      <div class="nds-dial__btns"><button type="button" data-step="-1" aria-label="Cooler">−</button><button type="button" class="nds-hac" aria-pressed="false" aria-label="Switch to cooling">H/AC</button><button type="button" data-step="1" aria-label="Warmer">+</button></div>
+      <p class="nds-hint">Drag the dial, use the arrow keys, or tap −, + and H/AC.</p>
     </div>
 
     <div class="nds-spec">
       <p class="nds-spec__t">Preferred temperature · app</p>
+      <p class="nds-hint">Drag to set Lily’s range. Her card below updates.</p>
       <div class="nds-sliders">
-        <label class="nds-vs nds-vs--heat"><span class="nds-vs__v">72°</span><input type="range" min="66" max="78" value="72" orient="vertical" aria-label="Preferred heat temperature"><span aria-hidden="true">🔥</span></label>
-        <label class="nds-vs nds-vs--cool"><span class="nds-vs__v">67°</span><input type="range" min="60" max="72" value="67" orient="vertical" aria-label="Preferred cool temperature"><span aria-hidden="true">❄︎</span></label>
+        <label class="nds-vs nds-vs--heat"><span class="nds-vs__v">76°</span><input type="range" min="66" max="80" value="76" data-pref="heat" orient="vertical" aria-label="Preferred heat temperature"><span aria-hidden="true">🔥</span></label>
+        <label class="nds-vs nds-vs--cool"><span class="nds-vs__v">70°</span><input type="range" min="60" max="76" value="70" data-pref="cool" orient="vertical" aria-label="Preferred cool temperature"><span aria-hidden="true">❄︎</span></label>
       </div>
     </div>
 
     <div class="nds-spec">
       <p class="nds-spec__t">Office toggle · app</p>
+      <p class="nds-hint">Switch to Away and Lily drops out of the meeting.</p>
       <div class="nds-toggle" role="group" aria-label="Where are you today">
         <button type="button" aria-pressed="true">In the office</button><button type="button" aria-pressed="false">Away</button>
       </div>
@@ -221,7 +224,7 @@
     <div class="nds-spec nds-spec--cards">
       <p class="nds-spec__t">Cards · app and device</p>
       <div class="nds-card nds-card--meet"><div><small>Design Team Meeting</small><b>75°F</b></div><span class="nds-faces" aria-label="3 people and 2 more"><i>JS</i><i>LC</i><i>MR</i><em>+2</em></span></div>
-      <div class="nds-card nds-card--person"><i class="nds-face">LC</i><div><b>Lily Chen</b><small>Social Media Manager</small></div><span class="nds-pref"><span>🔥 76°F</span><span>❄︎ 70°F</span></span></div>
+      <div class="nds-card nds-card--person"><i class="nds-face">LC</i><div><b>Lily Chen</b><small>Social Media Manager</small></div><span class="nds-pref"><span>🔥 <b data-out="heat">76</b>°F</span><span>❄︎ <b data-out="cool">70</b>°F</span></span><em class="nds-away">Away</em></div>
       <div class="nds-card nds-card--room"><b>78°</b><small>12:00 – 2:00 PM</small><small>12 people</small></div>
     </div>
 
@@ -254,6 +257,7 @@
   <div class="c-body">
     <p>{{ result paragraph }}</p>
   </div>
+  <figure class="c-cover c-cover--flat nds-end"><img src="/images/nest-hero.jpg" width="1024" height="735" loading="lazy" alt="The finished Nest: the app on three phones between two wall-mounted thermostats"></figure>
 </section>
 
 <!-- ═══ More work ════════════════════════════════════════════════════════ -->
