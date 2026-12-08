@@ -11,7 +11,7 @@
 Making focus feel a little easier
 
 ## intro summary
-Opal already blocks distractions. With two teammates, I designed an expansion of the app around planning, motivation, and breaks worth taking, built from a 30-student survey and tested with 23 more. I led the research and designed the Tap Sticker scanning.
+Opal already blocks distractions. With two teammates, I designed an expansion of the app around planning, motivation, and breaks worth taking, built from a 30-student survey and tested with 7 more. I led the research and designed the Tap Sticker scanning.
 
 ## intro fact 1 name
 Role
@@ -41,7 +41,7 @@ Expansion of the Opal app
 Recognition
 
 ## intro fact 5 value
-[Indigo Design Award](https://indigoaward.com/winners/11033)
+[Indigo Design Award](https://indigoaward.com/winners/11038)
 
 ## opportunity label
 The opportunity
@@ -110,7 +110,7 @@ Adds accountability.
 What testing changed
 
 ## how testing text
-We tested the designs with 23 students and fixed what tripped them up.
+We tested the designs with 7 students and fixed what tripped them up.
 
 ## how fix 1 title
 “Event” didn’t make sense
@@ -167,7 +167,7 @@ At a glance
 college students surveyed before we designed anything
 
 ## glance 2 number
-23
+7
 
 ## glance 2 meaning
 students tested the designs, and we fixed what tripped them up
@@ -192,7 +192,7 @@ students surveyed about how they study and what distracts them
 apps compared: Forest, Finch, and Focus Friend
 
 ## moment 3 number
-23
+7
 
 ## moment 3 text
 students in usability testing
@@ -216,7 +216,7 @@ Key moments
 Bringing it to the users.
 
 ## moments paragraph
-We tested with 23 students. Being surrounded by our target users made that easy. Testing didn’t just confirm what we’d made. It showed us where it still wasn’t clear.
+We tested with 7 students. Being surrounded by our target users made that easy. Testing didn’t just confirm what we’d made. It showed us where it still wasn’t clear.
 
 ## impact label
 Impact
@@ -249,7 +249,7 @@ Students didn’t want stricter blocking. The survey pointed us to motivation an
 Testing is for finding what’s unclear.
 
 ## reflection 2 text
-23 students showed us “Event” made no sense and scanning needed guides. That’s where the design got better.
+7 students showed us “Event” made no sense and scanning needed guides. That’s where the design got better.
 
 ## reflection 3 title
 Post the work.

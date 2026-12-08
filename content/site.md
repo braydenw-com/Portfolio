@@ -13,7 +13,7 @@ Brayden
 Wisniewski
 
 ## tagline
-Product designer making complex systems feel clear.
+I watch people get stuck, then design the way out.
 
 ## status
 UX at SCAD, graduating March 2027. Open to new-grad product design roles.
