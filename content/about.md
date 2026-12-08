@@ -59,7 +59,7 @@ Building design community for companies @ SCAD
 How I work.
 
 ## process 1 title
-Widen the brief
+Zoom out first
 
 ## process 1 text
 I learn the whole system before I design one piece of it. At IBM, learning Db2 first is how I found the user included AI agents.
