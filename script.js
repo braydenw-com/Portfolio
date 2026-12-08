@@ -767,3 +767,30 @@
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('is-in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -10% 0px'});
   s.forEach(function(x){io.observe(x)});
 })();
+
+/* Nest design system: live components. */
+(function(){
+  var d=document.querySelector('.nds-dial');
+  if(d){
+    var min=+d.dataset.min,max=+d.dataset.max,val=+d.dataset.val,cx=100,cy=100,r=77,a0=135,sweep=270;
+    function pt(t){var a=(a0+sweep*t)*Math.PI/180;return [cx+r*Math.cos(a),cy+r*Math.sin(a)]}
+    var lo=60,hi=85,fill=d.querySelector('.nds-dial__fill'),knob=d.querySelector('.nds-dial__knob'),mn=d.querySelector('.nds-dial__min'),num=d.querySelector('.nds-dial__num');
+    function draw(){
+      var tmin=(min-lo)/(hi-lo),tv=(val-lo)/(hi-lo),p0=pt(tmin),p1=pt(tv),large=(tv-tmin)*sweep>180?1:0;
+      fill.setAttribute('d','M'+p0[0]+' '+p0[1]+' A'+r+' '+r+' 0 '+large+' 1 '+p1[0]+' '+p1[1]);
+      mn.setAttribute('transform','translate('+p0[0]+' '+p0[1]+')');
+      knob.setAttribute('transform','translate('+p1[0]+' '+p1[1]+')');
+      knob.querySelector('text').textContent=val;num.textContent=val;
+    }
+    document.querySelectorAll('.nds-dial__btns button').forEach(function(b){b.addEventListener('click',function(){val=Math.max(min,Math.min(max,val+(+b.dataset.step)));draw()})});
+    draw();
+  }
+  document.querySelectorAll('.nds-vs input').forEach(function(i){
+    var out=i.parentNode.querySelector('.nds-vs__v');
+    function up(){i.style.setProperty('--p',((i.value-i.min)/(i.max-i.min)*100)+'%');out.textContent=i.value+'°'}
+    i.addEventListener('input',up);up();
+  });
+  document.querySelectorAll('.nds-toggle,.nds-days').forEach(function(g){
+    g.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;g.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',String(x===b))})});
+  });
+})();

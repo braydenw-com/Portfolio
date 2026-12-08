@@ -2365,6 +2365,76 @@ body[data-read="quick"] .c-tl__step{padding-bottom:1.2rem}
 .c-feat--link a:hover b{color:var(--blue)}
 @media (prefers-reduced-motion:reduce){.c-feat--link img{transition:none}.c-feat--link a:hover img{transform:none}}
 
+/* ═══ Nest design system, built live (.nds) ═══════════════════════════════ */
+.nds{--n-blue:#6993EE;--n-red:#FF6670;--n-yel:#FFD166;--n-ink:#1C1C1C;--n-gray:#8D8D8D;--n-line:#E6E6E6}
+.nds-board,.nds-comps{margin-top:2rem;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.2rem}
+.nds-spec{background:#fff;border:1.5px dashed #c9c9c9;border-radius:18px;padding:1.4rem;font-family:'Quicksand',var(--display);color:var(--n-ink);display:flex;flex-direction:column;gap:.9rem}
+.nds-spec__t{margin:.2rem 0 0;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:var(--n-gray);font-weight:600}
+.nds-ramp{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:.35rem}
+.nds-ramp span{height:3.6rem;border-radius:10px;background:color-mix(in srgb,var(--c) var(--m),#fff);display:flex;flex-direction:column;justify-content:flex-end;padding:.5rem .6rem;font-size:.78rem;font-weight:600}
+.nds-ramp b{font-weight:700;font-size:.95rem}
+.nds-grays{display:grid;grid-template-columns:repeat(5,1fr);gap:.35rem}
+.nds-grays span{height:3.2rem;border-radius:10px;border:1px solid var(--n-line);display:flex;align-items:flex-end;padding:.4rem;font-size:.66rem;font-weight:600}
+.nds-type{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+.nds-type li{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;border-bottom:1px solid var(--n-line);padding-bottom:.45rem;line-height:1.05}
+.nds-type small{font-size:.8rem;color:var(--n-gray);white-space:nowrap}
+/* dial */
+.nds-spec--dial{grid-row:span 2;align-items:center;justify-content:center}
+.nds-dial{position:relative;width:min(100%,17rem);aspect-ratio:1}
+.nds-dial svg{width:100%;height:100%;overflow:visible}
+.nds-dial__track,.nds-dial__fill{fill:none;stroke-width:16;stroke-linecap:round}
+.nds-dial__track{stroke:#e5e5e5}
+.nds-dial__fill{stroke:var(--n-red)}
+.nds-dial__min circle{fill:#fff;stroke:var(--n-red);stroke-width:2}
+.nds-dial__knob circle{fill:var(--n-red);stroke:#fff;stroke-width:3}
+.nds-dial text{font:600 10px 'Quicksand',sans-serif;text-anchor:middle;fill:var(--n-ink)}
+.nds-dial__knob text{fill:#fff}
+.nds-dial__read{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.1rem}
+.nds-dial__read small{font-size:.8rem;letter-spacing:.04em;color:#555}
+.nds-dial__num{font-size:clamp(3rem,6vw,4.2rem);font-weight:600;line-height:1}
+.nds-dial__btns{display:flex;gap:.8rem}
+.nds-dial__btns button,.nds-days button,.nds-toggle button{font:inherit;font-family:'Quicksand',sans-serif;cursor:pointer}
+.nds-dial__btns button{width:44px;height:44px;border-radius:50%;border:2px solid var(--n-red);background:#fff;color:var(--n-red);font-size:1.4rem;font-weight:700}
+.nds-dial__btns button:hover{background:var(--n-red);color:#fff}
+/* sliders */
+.nds-sliders{display:flex;gap:2rem;justify-content:center;padding:.5rem 0}
+.nds-vs{display:flex;flex-direction:column;align-items:center;gap:.6rem;font-weight:700}
+.nds-vs__v{font-size:1.3rem}
+.nds-vs input{writing-mode:vertical-lr;direction:rtl;appearance:none;-webkit-appearance:none;width:3.4rem;height:11rem;border-radius:99px;cursor:pointer;
+  background:linear-gradient(to top,var(--fillc) var(--p,50%),#d9d9d9 var(--p,50%))}
+.nds-vs--heat{--fillc:var(--n-red)}.nds-vs--cool{--fillc:var(--n-blue)}
+.nds-vs input::-webkit-slider-thumb{-webkit-appearance:none;width:3.4rem;height:3.4rem;border-radius:50%;background:var(--fillc);box-shadow:inset 0 0 0 6px var(--fillc),inset 0 0 0 9px #fff0;border:0}
+.nds-vs input::-moz-range-thumb{width:3.4rem;height:3.4rem;border-radius:50%;background:var(--fillc);border:0}
+.nds-vs input:focus-visible{outline:3px solid var(--n-ink);outline-offset:3px}
+/* toggle + days */
+.nds-toggle{display:grid;grid-template-columns:1fr 1fr;padding:.3rem;border-radius:99px;border:2px solid var(--n-blue);background:var(--n-blue)}
+.nds-toggle button{min-height:44px;border:0;border-radius:99px;background:transparent;color:#fff;font-weight:700}
+.nds-toggle button[aria-pressed="true"]{background:#fff;color:var(--n-ink)}
+.nds-days{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center}
+.nds-days button{min-height:44px;padding:0 .9rem;border-radius:10px;border:2px solid var(--n-blue);background:#fff;color:var(--n-ink);font-weight:600}
+.nds-days button[aria-pressed="true"]{background:var(--n-blue);color:#fff;font-size:1.15rem;box-shadow:0 0 0 4px color-mix(in srgb,var(--n-blue) 25%,transparent)}
+/* cards */
+.nds-card{border-radius:16px;padding:.8rem 1rem;display:flex;align-items:center;gap:.8rem;justify-content:space-between}
+.nds-card small{display:block;font-size:.8rem;color:#555}
+.nds-card b{font-weight:700}
+.nds-card--meet{background:#fff;box-shadow:0 2px 14px color-mix(in srgb,var(--n-yel) 70%,transparent);border:1px solid color-mix(in srgb,var(--n-yel) 60%,#fff)}
+.nds-card--meet b{font-size:1.2rem}
+.nds-faces{display:flex;align-items:center}
+.nds-faces i,.nds-face{width:1.9rem;height:1.9rem;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:.7rem;font-weight:700;color:#fff;border:2px solid #fff;margin-left:-.5rem}
+.nds-faces i:nth-child(1){background:var(--n-blue)}.nds-faces i:nth-child(2){background:var(--n-red)}.nds-faces i:nth-child(3){background:var(--n-ink)}
+.nds-faces em{font-style:normal;font-size:.75rem;font-weight:700;margin-left:.3rem}
+.nds-card--person{background:var(--n-yel)}
+.nds-face{margin:0;background:var(--n-red);width:2.4rem;height:2.4rem}
+.nds-card--person>div{flex:1}
+.nds-pref{display:grid;font-weight:700;font-size:.85rem}
+.nds-card--room{background:color-mix(in srgb,var(--n-yel) 30%,#fff);flex-direction:column;align-items:center;gap:.1rem;align-self:flex-start}
+.nds-card--room b{font-size:1.8rem}
+@media (max-width:760px){.nds-board,.nds-comps{grid-template-columns:1fr}.nds-spec--dial{grid-row:auto}}
+.nds-spec--cards{grid-column:1/-1;display:grid;grid-template-columns:1.2fr 1.2fr .6fr;align-items:center}
+.nds-spec--cards .nds-spec__t{grid-column:1/-1}
+.nds-spec--cards .nds-card--room{align-self:center}
+@media (max-width:760px){.nds-spec--cards{grid-template-columns:1fr}}
+
 </style>
 </head>
 <body class="no-js v2" data-page="presents">
@@ -3278,6 +3348,33 @@ body[data-read="quick"] .c-tl__step{padding-bottom:1.2rem}
   document.body.classList.add('js-tl');
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('is-in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -10% 0px'});
   s.forEach(function(x){io.observe(x)});
+})();
+
+/* Nest design system: live components. */
+(function(){
+  var d=document.querySelector('.nds-dial');
+  if(d){
+    var min=+d.dataset.min,max=+d.dataset.max,val=+d.dataset.val,cx=100,cy=100,r=77,a0=135,sweep=270;
+    function pt(t){var a=(a0+sweep*t)*Math.PI/180;return [cx+r*Math.cos(a),cy+r*Math.sin(a)]}
+    var lo=60,hi=85,fill=d.querySelector('.nds-dial__fill'),knob=d.querySelector('.nds-dial__knob'),mn=d.querySelector('.nds-dial__min'),num=d.querySelector('.nds-dial__num');
+    function draw(){
+      var tmin=(min-lo)/(hi-lo),tv=(val-lo)/(hi-lo),p0=pt(tmin),p1=pt(tv),large=(tv-tmin)*sweep>180?1:0;
+      fill.setAttribute('d','M'+p0[0]+' '+p0[1]+' A'+r+' '+r+' 0 '+large+' 1 '+p1[0]+' '+p1[1]);
+      mn.setAttribute('transform','translate('+p0[0]+' '+p0[1]+')');
+      knob.setAttribute('transform','translate('+p1[0]+' '+p1[1]+')');
+      knob.querySelector('text').textContent=val;num.textContent=val;
+    }
+    document.querySelectorAll('.nds-dial__btns button').forEach(function(b){b.addEventListener('click',function(){val=Math.max(min,Math.min(max,val+(+b.dataset.step)));draw()})});
+    draw();
+  }
+  document.querySelectorAll('.nds-vs input').forEach(function(i){
+    var out=i.parentNode.querySelector('.nds-vs__v');
+    function up(){i.style.setProperty('--p',((i.value-i.min)/(i.max-i.min)*100)+'%');out.textContent=i.value+'°'}
+    i.addEventListener('input',up);up();
+  });
+  document.querySelectorAll('.nds-toggle,.nds-days').forEach(function(g){
+    g.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;g.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',String(x===b))})});
+  });
 })();
 
 </script>

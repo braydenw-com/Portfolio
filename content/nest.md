@@ -7,34 +7,34 @@
 -->
 
 ## intro title
-Making the office friendly and cheerful, one degree at a time
+Updating Nest’s design system for the office
 
 ## intro summary
-Google Nest wasn’t built for offices. On a team of five, we redesigned it for the workplace by starting with the design system: two words, Friendly and Cheerful, turned into principles, colors, type and components shared by the phone app and the wall-mounted device.
+Google Nest’s system was built for the home, not the office. On a team of five, we updated it from the foundations up: two words, Friendly and Cheerful, became principles, then tokens, then a shared set of components for the phone app and the wall-mounted device.
 
 ## intro fact 1 name
-Team
+Focus
 
 ## intro fact 1 value
-5 designers
+Design system
 
 ## intro fact 2 name
-Timeline
+Team
 
 ## intro fact 2 value
-Spring 2024
+5 designers
 
 ## intro fact 3 name
-Course
+Timeline
 
 ## intro fact 3 value
-UXDG 315 & 705, SCAD
+Spring 2024
 
 ## intro fact 4 name
-Recognition
+Course
 
 ## intro fact 4 value
-[Indigo Design Award](https://www.indigoaward.com/winners/9540)
+UXDG 315 & 705, SCAD
 
 ## glance label
 At a glance
@@ -43,7 +43,7 @@ At a glance
 9
 
 ## glance 1 meaning
-design principles behind every screen
+principles at the foundation of the system
 
 ## glance 2 number
 3 + 5
@@ -55,25 +55,25 @@ primary colors and grays, with a 6-step type scale
 2
 
 ## glance 3 meaning
-surfaces, the app and the wall device, built from one system
+surfaces, the app and the wall device, built from one set of components
 
 ## opportunity label
 The problem
 
 ## opportunity heading
-Nest wasn’t built for the office.
+Nest’s system wasn’t built for the office.
 
 ## opportunity paragraph
 The current Google Nest system doesn’t effectively support office environments, causing employee discomfort and a sense of lost control.
 
 ## decision label
-The decision
+Foundations
 
 ## decision heading
-Start with the system, not the screens.
+Two words became nine principles.
 
 ## decision paragraph
-Before redesigning a single screen, we defined what Nest should feel like in an office: friendly and cheerful. Those two words became nine principles, and the principles became a style guide.
+Before touching a component, we defined what Nest should feel like in an office: friendly and cheerful. Every token and component that followed had to pass those two words.
 
 ## principle 1 title
 Friendly
@@ -93,47 +93,45 @@ Nine key principles
 ## principle 3 text
 100% saturated colors, flat design, semi-bold sans-serif type, a polychromatic color scheme, organic rounded shapes, center alignment, facial imagery, and high contrast with a light theme.
 
-## principles caption
-**Design guidelines**Friendly and Cheerful, and the nine principles
 
 ## styleguide caption
-**Style guide**Blue, red, and yellow with tints, five grays, and Quicksand from 64 to 14
+**Style guide**The tokens, as documented
 
 ## system label
-The system
+Components
 
 ## system heading
-One system for the app and the wall.
+One set of components for the app and the wall.
 
 ## system paragraph
-The app and wall-mounted device work as a seamless duo: personalized control through the app, while the device keeps it accessible to everyone in the room. Both are built from the same dials, sliders, cards, and pickers.
+The app and wall-mounted device work as a seamless duo: personalized control through the app, while the device keeps it accessible to everyone in the room. Both are built from the same dials, sliders, toggles, pickers, and cards, rebuilt here in code.
 
 ## system caption
-**The design system**Sliders, pickers, icons, dials, cards, and the In the office / Away toggle
+**The original system board**From the Indigo submission
 
 ## device caption
-**Device components**Dials, heat and cool, buttons, and navigation for the wall
+**Device components**From the style guide
 
 ## testing label
-What testing changed
+Testing updated the system
 
 ## testing heading
-The system kept changing after we tested it.
+Testing changed the components, not just the screens.
 
 ## fix 1 title
-Device buttons
+Button component
 
 ## fix 1 text
 People often mistook the previous button for a back button. The new buttons visually show the physical motion of the button.
 
 ## fix 2 title
-Temperature preference
+Temperature slider
 
 ## fix 2 text
 People can now adjust the temperature at any time, within an ideal range set for the office.
 
 ## fix 3 title
-The flow
+Flow
 
 ## fix 3 text
 We revamped the flow around the office, simplifying interactions to reduce confusion.
@@ -145,10 +143,28 @@ We revamped the flow around the office, simplifying interactions to reduce confu
 The result
 
 ## result heading
-A friendlier Nest, recognized by Indigo.
+A friendlier Nest, from one system.
 
 ## result paragraph
 The redesign won a Student Winner title at the [2025 Indigo Design Award](https://www.indigoaward.com/winners/9540), for meaningful improvements in usability, accessibility, and overall satisfaction in everyday office use.
 
 ## more label
 View more
+
+## intro fact 5 name
+Recognition
+
+## intro fact 5 value
+[Indigo Design Award](https://www.indigoaward.com/winners/9540)
+
+## tokens label
+Tokens
+
+## tokens heading
+Principles became colors and type.
+
+## tokens paragraph
+Three saturated primaries with tints, five grays, and one rounded sans-serif, Quicksand, in six styles. Temperature has its own two type styles, Temp 1 and Temp 2. Built here in code from the style guide.
+
+## components try
+Try them: change the temperature, drag a slider, pick a day, or switch to Away.

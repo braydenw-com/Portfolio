@@ -46,7 +46,7 @@
 <link rel="preload" href="/fonts/SchibstedGrotesk-Variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Open+Sans:ital,wght@0,300..700;1,300..600&family=Lato:wght@400;700;900&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Serif:wght@300;400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Open+Sans:ital,wght@0,300..700;1,300..600&family=Lato:wght@400;700;900&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Serif:wght@300;400&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body class="no-js v2" data-page="nest">
@@ -98,6 +98,7 @@
     <div><dt>{{ intro fact 2 name }}</dt><dd>{{ intro fact 2 value }}</dd></div>
     <div><dt>{{ intro fact 3 name }}</dt><dd>{{ intro fact 3 value }}</dd></div>
     <div><dt>{{ intro fact 4 name }}</dt><dd>{{ intro fact 4 value }}</dd></div>
+    <div><dt>{{ intro fact 5 name }}</dt><dd>{{ intro fact 5 value }}</dd></div>
   </dl>
   <div class="c-read" role="group" aria-label="How much to read">
     <button type="button" data-read="quick" aria-pressed="false">Quick read</button>
@@ -124,8 +125,8 @@
   </div>
 </section>
 
-<!-- ═══ Decision: the system first ═══════════════════════════════════════ -->
-<section class="c-sec" id="insight">
+<!-- ═══ Foundations ══════════════════════════════════════════════════════ -->
+<section class="c-sec" id="foundations">
   <p class="c-label">{{ decision label }}</p>
   <h2>{{ decision heading }}</h2>
   <div class="c-body">
@@ -136,26 +137,102 @@
     <li><b>{{ principle 2 title }}</b><span>{{ principle 2 text }}</span></li>
     <li><b>{{ principle 3 title }}</b><span>{{ principle 3 text }}</span></li>
   </ul>
-  <div class="c-gal">
-    <figure class="c-feat"><img src="/images/nest-principles.jpg" width="792" height="1024" loading="lazy" alt="Process book page: Design Guidelines. Friendly and Cheerful, and nine key principles in rounded cards"><figcaption>{{ principles caption }}</figcaption></figure>
-    <figure class="c-feat"><img src="/images/nest-styleguide.jpg" width="792" height="1024" loading="lazy" alt="Style guide page: primary colors #6993EE, #FF6670 and #FFD166 with tints, five grays, and a Quicksand type scale from Temp 1 at 64 to Body at 14"><figcaption>{{ styleguide caption }}</figcaption></figure>
+</section>
+
+<!-- ═══ Tokens, built live ═══════════════════════════════════════════════ -->
+<section class="c-sec nds" id="tokens">
+  <p class="c-label">{{ tokens label }}</p>
+  <h2>{{ tokens heading }}</h2>
+  <div class="c-body">
+    <p>{{ tokens paragraph }}</p>
+  </div>
+  <div class="nds-board">
+    <div class="nds-spec">
+      <p class="nds-spec__t">Primary colors</p>
+      <div class="nds-ramp" style="--c:#6993EE">
+        <span style="--m:100%"><b>Blue</b>#6993EE</span><span style="--m:75%"></span><span style="--m:50%"></span><span style="--m:25%"></span>
+      </div>
+      <div class="nds-ramp" style="--c:#FF6670">
+        <span style="--m:100%"><b>Red</b>#FF6670</span><span style="--m:75%"></span><span style="--m:50%"></span><span style="--m:25%"></span>
+      </div>
+      <div class="nds-ramp" style="--c:#FFD166">
+        <span style="--m:100%"><b>Yellow</b>#FFD166</span><span style="--m:75%"></span><span style="--m:50%"></span><span style="--m:25%"></span>
+      </div>
+      <p class="nds-spec__t">Gray scale</p>
+      <div class="nds-grays"><span style="background:#1C1C1C;color:#fff">#1C1C1C</span><span style="background:#555555;color:#fff">#555555</span><span style="background:#8D8D8D">#8D8D8D</span><span style="background:#C6C6C6">#C6C6C6</span><span style="background:#FFFFFF">#FFFFFF</span></div>
+    </div>
+    <div class="nds-spec">
+      <p class="nds-spec__t">Text styles</p>
+      <ul class="nds-type">
+        <li><span style="font-weight:600;font-size:min(64px,10.00vw + 12px)">Temp 1</span><small>Quicksand SemiBold 64</small></li>
+        <li><span style="font-weight:700;font-size:min(36px,5.62vw + 12px)">Heading</span><small>Quicksand Bold 36</small></li>
+        <li><span style="font-weight:700;font-size:min(20px,3.12vw + 12px)">TEMP 2</span><small>Quicksand Bold 20</small></li>
+        <li><span style="font-weight:400;font-size:min(20px,3.12vw + 12px)">Subheading</span><small>Quicksand Regular 20</small></li>
+        <li><span style="font-weight:400;font-size:min(16px,2.50vw + 12px)">Main</span><small>Quicksand Regular 16</small></li>
+        <li><span style="font-weight:400;font-size:min(14px,2.19vw + 12px)">Body</span><small>Quicksand Regular 14</small></li>
+      </ul>
+    </div>
   </div>
 </section>
 
-<!-- ═══ The system ═══════════════════════════════════════════════════════ -->
-<section class="c-sec" id="design">
+<!-- ═══ Components, built live ═══════════════════════════════════════════ -->
+<section class="c-sec nds" id="components">
   <p class="c-label">{{ system label }}</p>
   <h2>{{ system heading }}</h2>
   <div class="c-body">
     <p>{{ system paragraph }}</p>
   </div>
-  <div class="c-gal">
-    <figure class="c-feat c-gal__wide"><img src="/images/nest-system.jpg" width="1024" height="735" loading="lazy" alt="The Nest design system board: heat and cool sliders, an office picker, an icon set in four states, day and week pickers, temperature dials, color swatches, meeting and person cards, and an In the office or Away toggle"><figcaption>{{ system caption }}</figcaption></figure>
+  <p class="c-try c-try--top nds-try"><span class="c-try__tag">Interactive</span>{{ components try }}</p>
+  <div class="nds-comps">
+
+    <div class="nds-spec nds-spec--dial">
+      <p class="nds-spec__t">Temperature dial · device</p>
+      <div class="nds-dial" data-min="70" data-max="77" data-val="76">
+        <svg viewBox="0 0 200 200" aria-hidden="true">
+          <path class="nds-dial__track" d="M45.4 154.6 A77 77 0 1 1 154.6 154.6"/>
+          <path class="nds-dial__fill" d=""/>
+          <g class="nds-dial__min"><circle r="12"/><text dy="4">70</text></g>
+          <g class="nds-dial__knob"><circle r="13"/><text dy="4">76</text></g>
+        </svg>
+        <div class="nds-dial__read" aria-live="polite"><small>OFFICE 1</small><b class="nds-dial__num">76</b><small>IN 1+ HR</small></div>
+      </div>
+      <div class="nds-dial__btns"><button type="button" data-step="-1" aria-label="Cooler">−</button><button type="button" data-step="1" aria-label="Warmer">+</button></div>
+    </div>
+
+    <div class="nds-spec">
+      <p class="nds-spec__t">Preferred temperature · app</p>
+      <div class="nds-sliders">
+        <label class="nds-vs nds-vs--heat"><span class="nds-vs__v">72°</span><input type="range" min="66" max="78" value="72" orient="vertical" aria-label="Preferred heat temperature"><span aria-hidden="true">🔥</span></label>
+        <label class="nds-vs nds-vs--cool"><span class="nds-vs__v">67°</span><input type="range" min="60" max="72" value="67" orient="vertical" aria-label="Preferred cool temperature"><span aria-hidden="true">❄︎</span></label>
+      </div>
+    </div>
+
+    <div class="nds-spec">
+      <p class="nds-spec__t">Office toggle · app</p>
+      <div class="nds-toggle" role="group" aria-label="Where are you today">
+        <button type="button" aria-pressed="true">In the office</button><button type="button" aria-pressed="false">Away</button>
+      </div>
+      <p class="nds-spec__t">Day picker · app</p>
+      <div class="nds-days" role="group" aria-label="Select a day">
+        <button type="button" aria-pressed="false">Mon</button><button type="button" aria-pressed="false">Tue</button><button type="button" aria-pressed="true">Wed</button><button type="button" aria-pressed="false">Thu</button><button type="button" aria-pressed="false">Fri</button>
+      </div>
+    </div>
+
+    <div class="nds-spec nds-spec--cards">
+      <p class="nds-spec__t">Cards · app and device</p>
+      <div class="nds-card nds-card--meet"><div><small>Design Team Meeting</small><b>75°F</b></div><span class="nds-faces" aria-label="3 people and 2 more"><i>JS</i><i>LC</i><i>MR</i><em>+2</em></span></div>
+      <div class="nds-card nds-card--person"><i class="nds-face">LC</i><div><b>Lily Chen</b><small>Social Media Manager</small></div><span class="nds-pref"><span>🔥 76°F</span><span>❄︎ 70°F</span></span></div>
+      <div class="nds-card nds-card--room"><b>78°</b><small>12:00 – 2:00 PM</small><small>12 people</small></div>
+    </div>
+
+  </div>
+  <div class="c-gal c-long">
+    <figure class="c-feat"><img src="/images/nest-system.jpg" width="1024" height="735" loading="lazy" alt="The Nest design system board: heat and cool sliders, an office picker, an icon set in four states, day and week pickers, temperature dials, color swatches, meeting and person cards, and an In the office or Away toggle"><figcaption>{{ system caption }}</figcaption></figure>
     <figure class="c-feat"><img src="/images/nest-device.jpg" width="792" height="1024" loading="lazy" alt="Device components page: temperature dials, heat and cool badges, a meeting card, gesture buttons, a day picker and the H/AC menu"><figcaption>{{ device caption }}</figcaption></figure>
   </div>
 </section>
 
-<!-- ═══ Testing changed the system ═══════════════════════════════════════ -->
+<!-- ═══ Testing updated the system ═══════════════════════════════════════ -->
 <section class="c-sec" id="testing">
   <p class="c-label">{{ testing label }}</p>
   <h2>{{ testing heading }}</h2>
@@ -166,6 +243,7 @@
   </ul>
   <div class="c-gal c-long">
     <figure class="c-feat"><img src="/images/nest-testing.jpg" width="1082" height="1400" loading="lazy" alt="Process book page: Testing Iterations. New gesture buttons, heat and cool range sliders, and the revised app and device flow"><figcaption>{{ testing caption }}</figcaption></figure>
+    <figure class="c-feat"><img src="/images/nest-styleguide.jpg" width="792" height="1024" loading="lazy" alt="Style guide page: primary colors with tints, five grays, and the Quicksand type scale"><figcaption>{{ styleguide caption }}</figcaption></figure>
   </div>
 </section>
 
