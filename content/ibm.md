@@ -50,7 +50,7 @@ The opportunity
 Who is the user when the user is an agent?
 
 ## opportunity paragraph
-I was asked to work on a new offering within Db2. Before designing anything, I widened my scope to understand Db2 itself and what the offering would change. That changed who the user was: not only the people who use Db2, but the AI agents working alongside them.
+I was asked to work on a new offering within Db2. Before designing anything, I stepped back to understand Db2 itself and what the offering would change. That changed who the user was: not only the people who use Db2, but the AI agents working alongside them.
 
 ## nda heading
 This project is under NDA
@@ -241,7 +241,7 @@ Handed off, and live on ibm.com.
 The Db2 work, including 3 prototypes, was handed over for the new offering’s roadmap at a final playback to 24 people. The two Support pages are live on ibm.com.
 
 ## reflection 1 title
-Widen the brief before you design.
+Zoom out before you zoom in.
 
 ## reflection 1 text
 I was asked to work on one offering and started by learning Db2 itself. That’s how I found the user included AI agents.
