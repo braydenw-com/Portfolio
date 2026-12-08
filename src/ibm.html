@@ -157,6 +157,7 @@
 <!-- ═══ Db2 work ═════════════════════════════════════════════════════════ -->
 <section class="c-sec c-tl" id="db2">
   <div class="c-tl__intro">
+    <p class="c-label">{{ moments label }}</p>
     <h2>{{ db2 heading }}</h2>
   </div>
   <ol class="c-tl__list">
@@ -191,13 +192,24 @@
 
 </section>
 
+<!-- ═══ Impact ══════════════════════════════════════════════════════════ -->
+<section class="c-sec" id="impact">
+  <p class="c-label">{{ impact label }}</p>
+  <h2>{{ impact heading }}</h2>
+  <div class="c-body">
+    <p>{{ impact paragraph }}</p>
+  </div>
+</section>
+
 <!-- ═══ Takeaway ═════════════════════════════════════════════════════════ -->
 <section class="c-sec c-sec--end" id="takeaway">
-  <p class="c-label">{{ learned label }}</p>
-  <h2>{{ learned heading }}</h2>
-  <div class="c-body">
-    <p>{{ learned paragraph }}</p>
-  </div>
+  <p class="c-label">Reflections</p>
+  <h2>What I’m taking into what’s next.</h2>
+  <ul class="c-probs c-refl">
+    <li><b>{{ reflection 1 title }}</b><span>{{ reflection 1 text }}</span></li>
+    <li><b>{{ reflection 2 title }}</b><span>{{ reflection 2 text }}</span></li>
+    <li><b>{{ reflection 3 title }}</b><span>{{ reflection 3 text }}</span></li>
+  </ul>
 </section>
 
 <!-- ═══ More work ════════════════════════════════════════════════════════ -->

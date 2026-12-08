@@ -107,7 +107,7 @@ The app and wall-mounted device work as a pair: personalized control through the
 
 
 ## testing label
-Testing updated the system
+Key moments
 
 ## testing heading
 Testing showed three parts of the system to change.
@@ -132,7 +132,7 @@ We revamped the flow around the office, simplifying interactions to reduce confu
 
 
 ## result label
-The result
+Impact
 
 ## result heading
 A friendlier Nest, from one system.
@@ -160,3 +160,15 @@ Three saturated primaries with tints, five grays, and one rounded sans-serif, Qu
 
 ## components try
 Try them: change the temperature, drag a slider, pick a day, or switch to Away.
+
+## reflection 1 title
+Start with how it should feel.
+
+## reflection 1 text
+Two words, Friendly and Cheerful, gave every later decision something to answer to, from a color to a button.
+
+## reflection 2 title
+One system, two surfaces.
+
+## reflection 2 text
+Building the app and the wall device from the same components kept them working as a pair.

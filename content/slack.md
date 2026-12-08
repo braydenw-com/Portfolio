@@ -78,7 +78,7 @@ managed their notifications
 
 
 ## did saved messages heading
-The concept wasn’t the problem. The language was.
+Say who can see it: Save for Me, Pin for Everyone.
 
 ## did saved messages paragraph
 Saved, Pinned, and Later all sounded alike, and none said who could see what. We renamed the actions around ownership: Save for Me, Pin for Everyone.
@@ -100,7 +100,7 @@ in unmoderated testing
 
 
 ## did notifications heading
-Showing people what Slack will notify them about.
+Show what’s on: one place for notifications.
 
 ## did notifications paragraph
 Notification controls were spread across menus, with no sign of what was already on. We added a persistent status and put every control in one place.
@@ -160,10 +160,10 @@ Keep in mind
 Eight people per round is a small study. The numbers show a clear direction, not a statistical result, and the quotes explain why the changes worked.
 
 ## result label
-The result
+Impact
 
 ## result heading
-Most of the fix was wording and visibility, not new features.
+3/8 and 2/8 became 8/8.
 
 ## result paragraph
 We validated both changes with 8 new people on UserTesting, with no researcher in the room. The same failures didn’t come back.
@@ -239,3 +239,24 @@ Before and after
 
 ## photo 4 caption
 **After**Every control in one place, with a status
+
+## outcomes label
+Redesign outcomes
+
+## reflection 1 title
+Watch people before deciding what to fix.
+
+## reflection 1 text
+Our heuristic review told us where to look. Only watching people get stuck showed us why, and every change we made came from something we saw in a session.
+
+## reflection 2 title
+Fix the words before adding features.
+
+## reflection 2 text
+Most of the fix was wording and visibility. A smaller change to point to, but it went straight at what tripped people up.
+
+## reflection 3 title
+Be honest about the sample.
+
+## reflection 3 text
+Eight people per round is a small study. The numbers show a clear direction, not a statistical result.
