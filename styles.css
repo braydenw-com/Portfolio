@@ -2404,3 +2404,4 @@ body[data-read="quick"] .c-tl__step{padding-bottom:1.2rem}
 body[data-read="quick"] :is(.nds-hint,#tokens,#photos,#support){display:none}
 body[data-read="quick"][data-page="slack"] :is(.c-quote){display:none}
 .nds-spec{min-width:0;max-width:100%}
+a[href="/nest"] .g-p__media>img{object-position:center}
