@@ -61,8 +61,6 @@ I can walk through the work, my process, and what I contributed in an interview.
 ## nda button
 Copy email
 
-## did ibm support pages label
-Side mission · IBM Support pages
 
 ## did ibm support pages heading
 Redesigning IBM Support pages, now live on ibm.com.
@@ -175,8 +173,6 @@ prototypes, including a live one with working tools
 ## photo 2 caption
 **IBM Sovereign Support ↗**Live on ibm.com
 
-## db2 label
-What I did · Db2
 
 ## db2 heading
 From understanding the system to working prototypes.

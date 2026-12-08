@@ -799,10 +799,17 @@
     d.addEventListener('pointerup',function(){drag=false});
     draw();
   }
-  document.querySelectorAll('.nds-vs input').forEach(function(i){
-    var out=i.parentNode.querySelector('.nds-vs__v'),card=document.querySelector('[data-out="'+i.dataset.pref+'"]');
-    function up(){i.style.setProperty('--p',((i.value-i.min)/(i.max-i.min)*100)+'%');out.textContent=i.value+'°';if(card)card.textContent=i.value}
-    i.addEventListener('input',up);up();
+  document.querySelectorAll('.nds-track').forEach(function(t){
+    var mn=+t.dataset.min,mx=+t.dataset.max,v=+t.dataset.val,drag=false,
+        out=t.parentNode.querySelector('.nds-vs__v'),card=document.querySelector('[data-out="'+t.dataset.pref+'"]');
+    function set(n){v=Math.max(mn,Math.min(mx,Math.round(n)));t.style.setProperty('--p',((v-mn)/(mx-mn)*100)+'%');
+      t.setAttribute('aria-valuenow',v);out.textContent=v+'°';if(card)card.textContent=v}
+    function at(e){var r=t.getBoundingClientRect();set(mn+(r.bottom-e.clientY)/r.height*(mx-mn))}
+    t.addEventListener('pointerdown',function(e){drag=true;t.setPointerCapture(e.pointerId);at(e)});
+    t.addEventListener('pointermove',function(e){if(drag)at(e)});
+    t.addEventListener('pointerup',function(){drag=false});
+    t.addEventListener('keydown',function(e){var d={ArrowUp:1,ArrowRight:1,ArrowDown:-1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();set(v+d)}});
+    set(v);
   });
   document.querySelectorAll('.nds-toggle,.nds-days').forEach(function(g){
     g.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;

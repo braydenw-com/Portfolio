@@ -186,7 +186,7 @@
   <div class="nds-comps">
 
     <div class="nds-spec nds-spec--dial">
-      <p class="nds-spec__t">Temperature dial · device</p>
+      <p class="nds-spec__t">Temperature dial (device)</p>
       <div class="nds-dial" data-min="70" data-max="77" data-val="76" role="slider" tabindex="0" aria-label="Office 1 temperature" aria-valuemin="70" aria-valuemax="77" aria-valuenow="76" aria-valuetext="76 degrees, heating">
         <svg viewBox="0 0 200 200" aria-hidden="true">
           <path class="nds-dial__track" d="M45.4 154.6 A77 77 0 1 1 154.6 154.6"/>
@@ -201,28 +201,28 @@
     </div>
 
     <div class="nds-spec">
-      <p class="nds-spec__t">Preferred temperature · app</p>
+      <p class="nds-spec__t">Preferred temperature (app)</p>
       <p class="nds-hint">Drag to set Lily’s range. Her card below updates.</p>
       <div class="nds-sliders">
-        <label class="nds-vs nds-vs--heat"><span class="nds-vs__v">76°</span><input type="range" min="66" max="80" value="76" data-pref="heat" orient="vertical" aria-label="Preferred heat temperature"><span aria-hidden="true">🔥</span></label>
-        <label class="nds-vs nds-vs--cool"><span class="nds-vs__v">70°</span><input type="range" min="60" max="76" value="70" data-pref="cool" orient="vertical" aria-label="Preferred cool temperature"><span aria-hidden="true">❄︎</span></label>
+        <div class="nds-vs nds-vs--heat"><span class="nds-vs__v">76°</span><span class="nds-track" role="slider" tabindex="0" data-pref="heat" data-min="66" data-max="80" data-val="76" aria-valuemin="66" aria-valuemax="80" aria-valuenow="76" aria-orientation="vertical" aria-label="Preferred heat temperature"><span class="nds-track__fill"><span class="nds-track__knob"></span></span></span><span aria-hidden="true">🔥</span></div>
+        <div class="nds-vs nds-vs--cool"><span class="nds-vs__v">70°</span><span class="nds-track" role="slider" tabindex="0" data-pref="cool" data-min="60" data-max="76" data-val="70" aria-valuemin="60" aria-valuemax="76" aria-valuenow="70" aria-orientation="vertical" aria-label="Preferred cool temperature"><span class="nds-track__fill"><span class="nds-track__knob"></span></span></span><span aria-hidden="true">❄︎</span></div>
       </div>
     </div>
 
     <div class="nds-spec">
-      <p class="nds-spec__t">Office toggle · app</p>
+      <p class="nds-spec__t">Office toggle (app)</p>
       <p class="nds-hint">Switch to Away and Lily drops out of the meeting.</p>
       <div class="nds-toggle" role="group" aria-label="Where are you today">
         <button type="button" aria-pressed="true">In the office</button><button type="button" aria-pressed="false">Away</button>
       </div>
-      <p class="nds-spec__t">Day picker · app</p>
+      <p class="nds-spec__t">Day picker (app)</p>
       <div class="nds-days" role="group" aria-label="Select a day">
         <button type="button" aria-pressed="false">Mon</button><button type="button" aria-pressed="false">Tue</button><button type="button" aria-pressed="true">Wed</button><button type="button" aria-pressed="false">Thu</button><button type="button" aria-pressed="false">Fri</button>
       </div>
     </div>
 
     <div class="nds-spec nds-spec--cards">
-      <p class="nds-spec__t">Cards · app and device</p>
+      <p class="nds-spec__t">Cards (app and device)</p>
       <div class="nds-card nds-card--meet"><div><small>Design Team Meeting</small><b>75°F</b></div><span class="nds-faces" aria-label="3 people and 2 more"><i>JS</i><i>LC</i><i>MR</i><em>+2</em></span></div>
       <div class="nds-card nds-card--person"><i class="nds-face">LC</i><div><b>Lily Chen</b><small>Social Media Manager</small></div><span class="nds-pref"><span>🔥 <b data-out="heat">76</b>°F</span><span>❄︎ <b data-out="cool">70</b>°F</span></span><em class="nds-away">Away</em></div>
       <div class="nds-card nds-card--room"><b>78°</b><small>12:00 – 2:00 PM</small><small>12 people</small></div>

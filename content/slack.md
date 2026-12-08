@@ -76,8 +76,6 @@ found a saved message
 ## opportunity stat 2 meaning
 managed their notifications
 
-## did saved messages label
-What I did · Saved messages
 
 ## did saved messages heading
 The concept wasn’t the problem. The language was.
@@ -100,8 +98,6 @@ Participant
 ## did saved messages result note
 in unmoderated testing
 
-## did notifications label
-What I did · Notifications
 
 ## did notifications heading
 Showing people what Slack will notify them about.

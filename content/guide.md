@@ -12,7 +12,7 @@ Making a case study
 **Nobody is digging through 43 Figma frames to understand what you built.** Show people what you made, how you got there, and what you contributed. A good case study covers four things: the overview, the problem, the decisions, and the results.
 
 ## overview label
-01 · The Overview
+01 The Overview
 
 ## overview heading
 Show the finished work first.
@@ -33,7 +33,7 @@ Skip
 A project timeline or a mood board before anyone has seen what you made.
 
 ## problem label
-02 · The Problem
+02 The Problem
 
 ## problem heading
 Explain what you were trying to solve and why it mattered.
@@ -54,7 +54,7 @@ Skip
 A 20-slide research summary. Keep the one finding that explains why the project exists.
 
 ## decisions label
-03 · The Decisions
+03 The Decisions
 
 ## decisions heading
 Show why you chose one approach over another.
@@ -75,7 +75,7 @@ Skip
 Every sticky note and every idea you tried. Show the fork in the road and the side you picked.
 
 ## results label
-04 · The Results
+04 The Results
 
 ## results heading
 Put the finished work front and center.
