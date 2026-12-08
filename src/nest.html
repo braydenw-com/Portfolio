@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NB744JEZ6M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  // Visitors in the EU, EEA, UK and Switzerland start with analytics cookies off
+  // until they say yes (Consent Mode). Everyone else is counted as usual.
+  gtag('consent', 'default', {
+    analytics_storage: 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied',
+    region: ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH'],
+    wait_for_update: 500
+  });
+  try {
+    var bwConsent = localStorage.getItem('bw-consent');
+    if (bwConsent) gtag('consent', 'update', { analytics_storage: bwConsent });
+  } catch (e) {}
+  gtag('js', new Date());
+
+  gtag('config', 'G-NB744JEZ6M');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>Nest — Brayden Wisniewski</title>
+<meta name="description" content="Making focus feel a little easier: a focus app for students built from a 30-student survey and tested with 23 more. Indigo Design Award winner.">
+
+<link rel="canonical" href="https://www.braydenw.com/nest">
+<meta property="og:url" content="https://www.braydenw.com/nest">
+<meta property="og:title" content="Nest — Design System">
+<meta property="og:description" content="Making the office friendly and cheerful, one degree at a time.">
+<meta property="og:image" content="https://www.braydenw.com/images/nest-hero.jpg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="735">
+<meta property="og:image:alt" content="The redesigned Nest app on phones beside two wall-mounted thermostats">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/images/icon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+
+<link rel="preload" href="/fonts/IBMPlexSans-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/SchibstedGrotesk-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Open+Sans:ital,wght@0,300..700;1,300..600&family=Lato:wght@400;700;900&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Serif:wght@300;400&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="no-js v2" data-page="nest">
+<script>document.body.classList.remove('no-js');</script>
+
+<a class="skip" href="#story">Skip to the story</a>
+<!-- @include icons -->
+
+<header class="g-hello">
+  <div class="h-bar" id="h-bar">
+    <a class="h-bar__name" href="/">Brayden Wisniewski</a>
+    <nav class="h-bar__links" aria-label="Sections">
+      <a href="/#work" aria-current="page">Work</a>
+      <a href="/about">About</a>
+      <a href="/resume">Résumé</a>
+      <a class="h-bar__wide" href="https://linkedin.com/in/braydenwisniewski" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="mailto:brayden@braydenw.com">Say Hello</a>
+    </nav>
+  </div>
+  <div class="g-hello__body">
+    <a class="g-mark g-mark--link" href="/"><span>{{ site/first name }}</span> <span>{{ site/last name }}</span></a>
+    <p class="g-hey">{{ site/tagline }}</p>
+    <div class="g-hello__row">
+      <p>{{ site/status }}</p>
+    </div>
+  </div>
+</header>
+
+<nav class="h-pill-nav" id="h-pill-nav" aria-label="Sections, pinned" hidden>
+  <a href="/">Home</a>
+  <a href="/#work" aria-current="page">Work</a>
+  <a href="/about">About</a>
+      <a href="/resume">Résumé</a>
+  <a class="h-bar__wide" href="https://linkedin.com/in/braydenwisniewski" target="_blank" rel="noopener">LinkedIn</a>
+  <a class="h-pill-nav__hi" href="mailto:brayden@braydenw.com">Say Hello</a>
+</nav>
+
+<main id="top" class="g-wrap cs">
+
+<!-- ═══ Opening ══════════════════════════════════════════════════════════ -->
+<section class="c-open">
+  <figure class="c-cover c-cover--top c-cover--hero">
+    <img class="hero-vid" src="/images/nest-hero.jpg" width="1024" height="735" alt="The redesigned Nest app on three phones (home, schedule, settings) between two wall-mounted thermostats, with the Nest logo and the words Friendly and Cheerful">
+  </figure>
+  <h1>{{ intro title }}</h1>
+  <p class="c-sum">{{ intro summary }}</p>
+  <dl class="c-facts">
+    <div><dt>{{ intro fact 1 name }}</dt><dd>{{ intro fact 1 value }}</dd></div>
+    <div><dt>{{ intro fact 2 name }}</dt><dd>{{ intro fact 2 value }}</dd></div>
+    <div><dt>{{ intro fact 3 name }}</dt><dd>{{ intro fact 3 value }}</dd></div>
+    <div><dt>{{ intro fact 4 name }}</dt><dd>{{ intro fact 4 value }}</dd></div>
+    <div><dt>{{ intro fact 5 name }}</dt><dd>{{ intro fact 5 value }}</dd></div>
+  </dl>
+  <div class="c-read" role="group" aria-label="How much to read">
+    <button type="button" data-read="quick" aria-pressed="false">Quick read</button>
+    <button type="button" data-read="full" aria-pressed="true">Full story</button>
+  </div>
+</section>
+
+<!-- ═══ At a glance ══════════════════════════════════════════════════════ -->
+<section class="c-sec" id="glance">
+  <p class="c-label">{{ glance label }}</p>
+  <dl class="c-stats c-stats--3">
+    <div><dt>{{ glance 1 number }}</dt><dd>{{ glance 1 meaning }}</dd></div>
+    <div><dt>{{ glance 2 number }}</dt><dd>{{ glance 2 meaning }}</dd></div>
+    <div><dt>{{ glance 3 number }}</dt><dd>{{ glance 3 meaning }}</dd></div>
+  </dl>
+</section>
+
+<!-- ═══ Problem ══════════════════════════════════════════════════════════ -->
+<section class="c-sec" id="story">
+  <p class="c-label">{{ opportunity label }}</p>
+  <h2>{{ opportunity heading }}</h2>
+  <div class="c-body">
+    <p>{{ opportunity paragraph }}</p>
+  </div>
+</section>
+
+<!-- ═══ Foundations ══════════════════════════════════════════════════════ -->
+<section class="c-sec" id="foundations">
+  <p class="c-label">{{ decision label }}</p>
+  <h2>{{ decision heading }}</h2>
+  <div class="c-body">
+    <p>{{ decision paragraph }}</p>
+  </div>
+  <ul class="c-probs">
+    <li><b>{{ principle 1 title }}</b><span>{{ principle 1 text }}</span></li>
+    <li><b>{{ principle 2 title }}</b><span>{{ principle 2 text }}</span></li>
+    <li><b>{{ principle 3 title }}</b><span>{{ principle 3 text }}</span></li>
+  </ul>
+</section>
+
+<!-- ═══ Tokens, built live ═══════════════════════════════════════════════ -->
+<section class="c-sec nds" id="tokens">
+  <p class="c-label">{{ tokens label }}</p>
+  <h2>{{ tokens heading }}</h2>
+  <div class="c-body">
+    <p>{{ tokens paragraph }}</p>
+  </div>
+  <div class="nds-board">
+    <div class="nds-spec">
+      <p class="nds-spec__t">Primary colors</p>
+      <div class="nds-ramp" style="--c:#6993EE">
+        <span style="--m:100%"><b>Blue</b>#6993EE</span><span style="--m:75%"></span><span style="--m:50%"></span><span style="--m:25%"></span>
+      </div>
+      <div class="nds-ramp" style="--c:#FF6670">
+        <span style="--m:100%"><b>Red</b>#FF6670</span><span style="--m:75%"></span><span style="--m:50%"></span><span style="--m:25%"></span>
+      </div>
+      <div class="nds-ramp" style="--c:#FFD166">
+        <span style="--m:100%"><b>Yellow</b>#FFD166</span><span style="--m:75%"></span><span style="--m:50%"></span><span style="--m:25%"></span>
+      </div>
+      <p class="nds-spec__t">Gray scale</p>
+      <div class="nds-grays"><span style="background:#1C1C1C;color:#fff">#1C1C1C</span><span style="background:#555555;color:#fff">#555555</span><span style="background:#8D8D8D">#8D8D8D</span><span style="background:#C6C6C6">#C6C6C6</span><span style="background:#FFFFFF">#FFFFFF</span></div>
+    </div>
+    <div class="nds-spec">
+      <p class="nds-spec__t">Text styles</p>
+      <ul class="nds-type">
+        <li><span style="font-weight:600;font-size:min(64px,10.00vw + 12px)">Temp 1</span><small>Quicksand SemiBold 64</small></li>
+        <li><span style="font-weight:700;font-size:min(36px,5.62vw + 12px)">Heading</span><small>Quicksand Bold 36</small></li>
+        <li><span style="font-weight:700;font-size:min(20px,3.12vw + 12px)">TEMP 2</span><small>Quicksand Bold 20</small></li>
+        <li><span style="font-weight:400;font-size:min(20px,3.12vw + 12px)">Subheading</span><small>Quicksand Regular 20</small></li>
+        <li><span style="font-weight:400;font-size:min(16px,2.50vw + 12px)">Main</span><small>Quicksand Regular 16</small></li>
+        <li><span style="font-weight:400;font-size:min(14px,2.19vw + 12px)">Body</span><small>Quicksand Regular 14</small></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ Components, built live ═══════════════════════════════════════════ -->
+<section class="c-sec nds" id="components">
+  <p class="c-label">{{ system label }}</p>
+  <h2>{{ system heading }}</h2>
+  <div class="c-body">
+    <p>{{ system paragraph }}</p>
+  </div>
+  <p class="c-try c-try--top nds-try"><span class="c-try__tag">Interactive</span>{{ components try }}</p>
+  <div class="nds-comps">
+
+    <div class="nds-spec nds-spec--dial">
+      <p class="nds-spec__t">Temperature dial · device</p>
+      <div class="nds-dial" data-min="70" data-max="77" data-val="76" role="slider" tabindex="0" aria-label="Office 1 temperature" aria-valuemin="70" aria-valuemax="77" aria-valuenow="76" aria-valuetext="76 degrees, heating">
+        <svg viewBox="0 0 200 200" aria-hidden="true">
+          <path class="nds-dial__track" d="M45.4 154.6 A77 77 0 1 1 154.6 154.6"/>
+          <path class="nds-dial__fill" d=""/>
+          <g class="nds-dial__min"><circle r="12"/><text dy="4">70</text></g>
+          <g class="nds-dial__knob"><circle r="13"/><text dy="4">76</text></g>
+        </svg>
+        <div class="nds-dial__read" aria-live="polite"><small>OFFICE 1</small><b class="nds-dial__num">76</b><small class="nds-dial__note">IN 1+ HR</small><span class="nds-dial__mode" aria-hidden="true">🔥</span></div>
+      </div>
+      <div class="nds-dial__btns"><button type="button" data-step="-1" aria-label="Cooler">−</button><button type="button" class="nds-hac" aria-pressed="false" aria-label="Switch to cooling">H/AC</button><button type="button" data-step="1" aria-label="Warmer">+</button></div>
+      <p class="nds-hint">Drag the dial, use the arrow keys, or tap −, + and H/AC.</p>
+    </div>
+
+    <div class="nds-spec">
+      <p class="nds-spec__t">Preferred temperature · app</p>
+      <p class="nds-hint">Drag to set Lily’s range. Her card below updates.</p>
+      <div class="nds-sliders">
+        <label class="nds-vs nds-vs--heat"><span class="nds-vs__v">76°</span><input type="range" min="66" max="80" value="76" data-pref="heat" orient="vertical" aria-label="Preferred heat temperature"><span aria-hidden="true">🔥</span></label>
+        <label class="nds-vs nds-vs--cool"><span class="nds-vs__v">70°</span><input type="range" min="60" max="76" value="70" data-pref="cool" orient="vertical" aria-label="Preferred cool temperature"><span aria-hidden="true">❄︎</span></label>
+      </div>
+    </div>
+
+    <div class="nds-spec">
+      <p class="nds-spec__t">Office toggle · app</p>
+      <p class="nds-hint">Switch to Away and Lily drops out of the meeting.</p>
+      <div class="nds-toggle" role="group" aria-label="Where are you today">
+        <button type="button" aria-pressed="true">In the office</button><button type="button" aria-pressed="false">Away</button>
+      </div>
+      <p class="nds-spec__t">Day picker · app</p>
+      <div class="nds-days" role="group" aria-label="Select a day">
+        <button type="button" aria-pressed="false">Mon</button><button type="button" aria-pressed="false">Tue</button><button type="button" aria-pressed="true">Wed</button><button type="button" aria-pressed="false">Thu</button><button type="button" aria-pressed="false">Fri</button>
+      </div>
+    </div>
+
+    <div class="nds-spec nds-spec--cards">
+      <p class="nds-spec__t">Cards · app and device</p>
+      <div class="nds-card nds-card--meet"><div><small>Design Team Meeting</small><b>75°F</b></div><span class="nds-faces" aria-label="3 people and 2 more"><i>JS</i><i>LC</i><i>MR</i><em>+2</em></span></div>
+      <div class="nds-card nds-card--person"><i class="nds-face">LC</i><div><b>Lily Chen</b><small>Social Media Manager</small></div><span class="nds-pref"><span>🔥 <b data-out="heat">76</b>°F</span><span>❄︎ <b data-out="cool">70</b>°F</span></span><em class="nds-away">Away</em></div>
+      <div class="nds-card nds-card--room"><b>78°</b><small>12:00 – 2:00 PM</small><small>12 people</small></div>
+    </div>
+
+  </div>
+  <div class="c-gal c-long">
+    <figure class="c-feat"><img src="/images/nest-system.jpg" width="1024" height="735" loading="lazy" alt="The Nest design system board: heat and cool sliders, an office picker, an icon set in four states, day and week pickers, temperature dials, color swatches, meeting and person cards, and an In the office or Away toggle"><figcaption>{{ system caption }}</figcaption></figure>
+    <figure class="c-feat"><img src="/images/nest-device.jpg" width="792" height="1024" loading="lazy" alt="Device components page: temperature dials, heat and cool badges, a meeting card, gesture buttons, a day picker and the H/AC menu"><figcaption>{{ device caption }}</figcaption></figure>
+  </div>
+</section>
+
+<!-- ═══ Testing updated the system ═══════════════════════════════════════ -->
+<section class="c-sec" id="testing">
+  <p class="c-label">{{ testing label }}</p>
+  <h2>{{ testing heading }}</h2>
+  <ul class="c-probs">
+    <li><b>{{ fix 1 title }}</b><span>{{ fix 1 text }}</span></li>
+    <li><b>{{ fix 2 title }}</b><span>{{ fix 2 text }}</span></li>
+    <li><b>{{ fix 3 title }}</b><span>{{ fix 3 text }}</span></li>
+  </ul>
+  <div class="c-gal c-long">
+    <figure class="c-feat"><img src="/images/nest-testing.jpg" width="1082" height="1400" loading="lazy" alt="Process book page: Testing Iterations. New gesture buttons, heat and cool range sliders, and the revised app and device flow"><figcaption>{{ testing caption }}</figcaption></figure>
+    <figure class="c-feat"><img src="/images/nest-styleguide.jpg" width="792" height="1024" loading="lazy" alt="Style guide page: primary colors with tints, five grays, and the Quicksand type scale"><figcaption>{{ styleguide caption }}</figcaption></figure>
+  </div>
+</section>
+
+<!-- ═══ Result ═══════════════════════════════════════════════════════════ -->
+<section class="c-sec c-sec--end" id="takeaway">
+  <p class="c-label">{{ result label }}</p>
+  <h2>{{ result heading }}</h2>
+  <div class="c-body">
+    <p>{{ result paragraph }}</p>
+  </div>
+  <figure class="c-cover c-cover--flat nds-end"><img src="/images/nest-hero.jpg" width="1024" height="735" loading="lazy" alt="The finished Nest: the app on three phones between two wall-mounted thermostats"></figure>
+</section>
+
+<!-- ═══ More work ════════════════════════════════════════════════════════ -->
+<section class="c-more">
+  <p class="c-label">{{ more label }}</p>
+  <div class="c-more__grid">
+      <!-- @card /opal -->
+      <!-- @card /slack -->
+  </div>
+</section>
+
+</main>
+
+<!-- @include foot -->
+
+<script src="script.js"></script>
+</body>
+</html>

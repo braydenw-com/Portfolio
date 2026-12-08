@@ -41,12 +41,13 @@ PAGES = {'page.html':  'index.html',
          'guide.html': 'case-studies/index.html',
          'dsguide.html': 'design-system-guide/index.html',
          '404.html': '404.html',
-         'ibm.html':   'ibm/index.html'}
+         'ibm.html':   'ibm/index.html',
+         'nest.html':  'nest/index.html'}
 
 # Which content file fills which page.
 CONTENT = {'page.html': 'home', 'about.html': 'about', 'slack.html': 'slack',
            'opal.html': 'opal', 'presents.html': 'presents', 'ibm.html': 'ibm',
-           'privacy.html': 'privacy', 'guide.html': 'guide', 'dsguide.html': 'dsguide', '404.html': '404'}
+           'privacy.html': 'privacy', 'guide.html': 'guide', 'dsguide.html': 'dsguide', '404.html': '404', 'nest.html': 'nest'}
 
 
 def partial(name):
