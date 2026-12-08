@@ -2452,3 +2452,24 @@ body[data-read="quick"] .c-vis :is(.c-body,.c-quote){display:none}
 .c-qv__list li.c-qv__noimg{grid-template-rows:auto;grid-template-areas:"num" "t" "x"}
 .c-qv__list li>span{margin-top:.2rem}
 .c-qv__img:not(.c-qv__img--two) img{max-height:320px;object-fit:cover}}
+/* Short version: every point side by side in one row, picture on top. */
+@media (min-width:621px){
+.c-qv .c-qv__list{grid-template-columns:repeat(var(--n,3),1fr)!important;gap:1.6rem!important;align-items:start}
+.c-qv .c-qv__list:has(li:nth-child(4)){--n:4}
+.c-qv__list li,.c-qv__list li:nth-child(even),.c-qv__list li.c-qv__noimg{grid-template-columns:1fr!important;grid-template-rows:auto!important;grid-template-areas:"img" "num" "t" "x"!important;max-width:none;align-content:start}
+.c-qv__img{margin-bottom:1rem;align-self:stretch}
+.c-qv__img:not(.c-qv__img--two) img{aspect-ratio:4/3;height:auto;max-height:none;object-fit:cover}
+.c-qv__img--two{grid-template-columns:1fr;gap:.5rem}
+.c-qv__img--two img{aspect-ratio:auto}
+.c-qv__noimg::after{content:"";grid-area:img}
+.c-qv__list li::before{font-size:1.9rem}}
+/* Short version: one horizontal scroll row of cards. */
+.c-qv .c-qv__list{display:flex!important;gap:1.2rem!important;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 0 1rem;margin-right:calc(-1*clamp(1.8rem,3.5vw,3rem));padding-right:clamp(1.8rem,3.5vw,3rem);scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.c-qv .c-qv__list li,.c-qv .c-qv__list li:nth-child(even),.c-qv .c-qv__list li.c-qv__noimg{flex:0 0 min(78vw,340px);scroll-snap-align:start;grid-template-columns:1fr!important;grid-template-rows:auto!important;grid-template-areas:"img" "num" "t" "x"!important;align-content:start;background:#fff;border-radius:16px;padding:1rem 1rem 1.3rem;max-width:none}
+.c-qv__img{margin:0 0 1rem!important}
+.c-qv__img:not(.c-qv__img--two) img{aspect-ratio:4/3;max-height:none;object-fit:cover}
+.c-qv__img--two{grid-template-columns:1fr 1fr!important}
+.c-qv__img--two img{aspect-ratio:4/3;object-fit:cover;object-position:top}
+.c-qv .c-qv__list li::before{font-size:1.9rem}
+.c-qv .c-qv__list:focus-visible{outline:3px solid var(--blue,#1f4dff);outline-offset:4px}
+.c-qv .c-qv__list{align-items:stretch!important}
