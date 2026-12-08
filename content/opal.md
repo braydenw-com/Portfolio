@@ -228,31 +228,31 @@ We posted it. Opal answered.
 We shared the project on LinkedIn, and Opal commented. That turned into two chats where we walked Opal’s PM through our findings and proposals.
 
 ## impact metrics heading
-If it shipped, we’d track
+If it shipped, here’s what we’d track.
 
 ## metric 1
-How many people start blocks with Tap Stickers
+How many people start their blocks by tapping a sticker.
 
 ## metric 2
-How often someone reaching for a blocked app takes a suggested break instead
+How often someone reaching for a blocked app takes a suggested break instead.
 
 ## metric 3
-How many people use the calendar, and how satisfied they are with the new features
+How many people plan in the calendar, and how they rate the new features.
 
 ## reflection 1 title
-Make the better choice the easier one.
+Ask before you assume.
 
 ## reflection 1 text
-The goal was to make putting the phone down feel better than picking it back up.
+Students didn’t want stricter blocking. The survey pointed us to motivation and better breaks instead.
 
 ## reflection 2 title
-Building on something can be the stronger move.
+Testing is for finding what’s unclear.
 
 ## reflection 2 text
-Opal already handled blocking well. Adding to it, instead of designing one more focus app, let us spend our time on what students actually asked for.
+23 students showed us “Event” made no sense and scanning needed guides. That’s where the design got better.
 
 ## reflection 3 title
-Share the work.
+Post the work.
 
 ## reflection 3 text
-Posting the project is what got it in front of the company it was for.
+A LinkedIn post put our project in front of Opal’s PM.

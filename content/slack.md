@@ -247,16 +247,16 @@ Redesign outcomes
 Watch people before deciding what to fix.
 
 ## reflection 1 text
-Our heuristic review told us where to look. Only watching people get stuck showed us why, and every change we made came from something we saw in a session.
+The heuristic review told us where to look. Watching people get stuck told us why.
 
 ## reflection 2 title
-Fix the words before adding features.
+People think they finished when they didn’t.
 
 ## reflection 2 text
-Most of the fix was wording and visibility. A smaller change to point to, but it went straight at what tripped people up.
+Most participants believed they’d completed tasks they had failed. Watch what people do, not what they say.
 
 ## reflection 3 title
-Be honest about the sample.
+Wording is design.
 
 ## reflection 3 text
-Eight people per round is a small study. The numbers show a clear direction, not a statistical result.
+Save for Me and Pin for Everyone fixed what a new feature wouldn’t have.
