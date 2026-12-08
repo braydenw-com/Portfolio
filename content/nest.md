@@ -58,7 +58,7 @@ primary colors and grays, with a 6-step type scale
 surfaces, the app and the wall device, built from one set of components
 
 ## opportunity label
-The problem
+The opportunity
 
 ## opportunity heading
 Nest’s system wasn’t built for the office.
