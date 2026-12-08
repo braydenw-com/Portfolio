@@ -110,22 +110,22 @@ The app and wall-mounted device work as a seamless duo: personalized control thr
 Testing updated the system
 
 ## testing heading
-Testing changed the components, not just the screens.
+Testing showed three parts of the system to change.
 
 ## fix 1 title
-Button component
+Buttons that show how they move
 
 ## fix 1 text
 People often mistook the previous button for a back button. The new buttons visually show the physical motion of the button.
 
 ## fix 2 title
-Temperature slider
+A temperature slider with office limits
 
 ## fix 2 text
 People can now adjust the temperature at any time, within an ideal range set for the office.
 
 ## fix 3 title
-Flow
+A simpler flow around the office
 
 ## fix 3 text
 We revamped the flow around the office, simplifying interactions to reduce confusion.
