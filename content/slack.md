@@ -145,7 +145,7 @@ We tested twice, with different people each time.
 Round 1: 8 people, moderated
 
 ## how rounds 1 text
-We watched people try everyday tasks. Only 3 found a saved message, and 2 managed their notifications.
+We recruited people from online groups and watched them try everyday tasks. Only 3 found a saved message, and 2 managed their notifications.
 
 ## how rounds 2 title
 Round 2: 8 new people, unmoderated

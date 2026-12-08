@@ -10,7 +10,7 @@
 Updating Nest’s design system for the office
 
 ## intro summary
-Google Nest’s system was built for the home, not the office. On a team of five, we updated it from the foundations up: two words, Friendly and Cheerful, became principles, then tokens, then a shared set of components for the phone app and the wall-mounted device.
+Google Nest’s system was built for the home, not the office. On a team of five, we updated it from the foundations up: two words, Friendly and Cheerful, became principles, then tokens, then a shared set of components for the phone app and the wall-mounted device. I worked on the app, the brand, and the presentation.
 
 ## intro fact 1 name
 Focus
@@ -64,7 +64,7 @@ The opportunity
 Nest’s system wasn’t built for the office.
 
 ## opportunity paragraph
-The current Google Nest system doesn’t effectively support office environments, causing employee discomfort and a sense of lost control.
+Google Nest was designed for the home. We set out to redesign its system for offices, where a whole room shares one thermostat.
 
 ## decision label
 Foundations
@@ -110,7 +110,7 @@ The app and wall-mounted device work as a pair: personalized control through the
 Key moments
 
 ## testing heading
-Testing showed three parts of the system to change.
+Testing with 5 people showed three parts of the system to change.
 
 ## fix 1 title
 Buttons that show how they move

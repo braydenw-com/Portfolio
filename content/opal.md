@@ -41,7 +41,7 @@ Expansion of the Opal app
 Recognition
 
 ## intro fact 5 value
-[Indigo Design Award](https://indigoaward.com/winners/11033)
+[Indigo Design Award](https://indigoaward.com/winners/11038)
 
 ## opportunity label
 The opportunity
