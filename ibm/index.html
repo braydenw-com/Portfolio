@@ -24,7 +24,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#ffffff">
-<title>Design at enterprise speed — Brayden Wisniewski</title>
+<title>Designing for people and AI agents — Brayden Wisniewski</title>
 <meta name="description" content="Twelve weeks as a product design intern on IBM's Core Software Data Design team in Austin, Texas.">
 
 <link rel="canonical" href="https://www.braydenw.com/ibm">
@@ -2310,6 +2310,55 @@ button.c-link{font:inherit;cursor:pointer;background:none}
 .c-gal__wide{grid-column:1/-1}
 @media (max-width:620px){.c-gal{grid-template-columns:1fr}}
 body[data-read="quick"] :is(.c-long,.c-how,#decision,#insight,#result,#story .c-probs,.c-try){display:none}
+.c-steps{counter-reset:step}
+.c-steps li{counter-increment:step}
+.c-steps b::before{content:counter(step,decimal-leading-zero) "  ";color:var(--blue);font-variant-numeric:tabular-nums}
+body[data-read="quick"] .c-steps span{display:none}
+body[data-read="quick"] .c-steps{gap:1rem 2rem}
+
+/* IBM Db2: "What I did" as a timeline. */
+.c-tl{display:grid;gap:2.5rem}
+.c-tl .c-tl__intro{display:flex;flex-direction:column}
+.c-tl .c-tl__intro h2{order:-2;margin:0}
+.c-tl .c-tl__intro .c-label{order:-1;margin:.7rem 0 0;color:var(--h-soft)}
+.c-tl__list{list-style:none;margin:0;padding:0;counter-reset:tl;position:relative}
+.c-tl__list::before{content:"";position:absolute;left:1.1rem;top:1.2rem;bottom:1.2rem;width:2px;
+  background:linear-gradient(var(--blue),color-mix(in srgb,var(--blue) 15%,transparent))}
+.c-tl__step{counter-increment:tl;position:relative;padding:0 0 2.2rem 3.6rem;font-family:var(--display)}
+.c-tl__step:last-child{padding-bottom:0}
+.c-tl__step::before{content:counter(tl);position:absolute;left:0;top:0;width:2.25rem;height:2.25rem;border-radius:50%;
+  display:grid;place-items:center;background:#fff;border:2px solid var(--blue);color:var(--blue);font-weight:600;font-size:.95rem}
+.c-tl__step:last-child::before{background:var(--blue);color:#fff}
+.c-tl__head{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem .8rem;min-height:2.25rem}
+.c-tl__head b{font-weight:500;font-size:1.25rem;letter-spacing:-.02em;color:var(--h-text)}
+.c-tl__badge{font-style:normal;font-size:.8rem;padding:.25rem .65rem;border-radius:99px;background:var(--blue-wash);color:var(--blue);font-weight:500}
+.c-tl__step>span{display:block;margin-top:.4rem;color:var(--h-soft);line-height:1.55;max-width:40rem}
+body[data-read="quick"] .c-tl__step>span{display:none}
+body[data-read="quick"] .c-tl__step{padding-bottom:1.2rem}
+@media (min-width:1001px){
+  .c-tl{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:3rem;align-items:start}
+  .c-tl .c-tl__intro{position:sticky;top:6rem}
+}
+.js-tl .c-tl__step{opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s ease}
+.js-tl .c-tl__step.is-in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js-tl .c-tl__step{opacity:1;transform:none;transition:none}}
+.cs .c-sec.c-tl{display:grid}
+@media (min-width:1001px){.cs .c-sec.c-tl{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}}
+.c-reach{padding-top:clamp(2.5rem,4vw,3.5rem)!important}
+.c-reach ul{list-style:none;margin:.6rem 0 0;padding:1rem 0;display:flex;flex-wrap:wrap;gap:.6rem 2.2rem;
+  border-block:1px solid var(--h-line);font-family:var(--display);color:var(--h-soft);font-size:.95rem}
+.c-reach b{color:var(--blue);font-weight:600;font-size:1.15rem;margin-right:.15rem}
+@media (min-width:1001px){.c-reach ul{flex-wrap:nowrap;justify-content:space-between;gap:1rem;font-size:.9rem;white-space:nowrap}}
+.c-tl__step::before{content:"";width:.9rem;height:.9rem;left:.68rem;top:.68rem;border-width:2px}
+.c-tl__list::before{left:1.06rem}
+/* IBM: the Support pages read as a smaller side chapter after the Db2 story. */
+.c-side{margin-top:clamp(3rem,6vw,5rem);padding:clamp(1.8rem,3.5vw,3rem)!important;background:var(--h-fill);border-radius:18px}
+.c-side h2{font-size:clamp(1.5rem,2.6vw,2.1rem)!important}
+.c-side .c-jump{margin-top:1.5rem}
+.c-gal--tight{gap:1.2rem;margin-top:1.5rem}
+.c-gal--tight .c-feat img{background:#fff}
+@media (max-width:620px){.c-gal--tight{grid-template-columns:1fr}}
+.cs .c-sec.c-side{margin-top:clamp(4rem,8vw,6.5rem)}
 
 </style>
 </head>
@@ -2356,14 +2405,15 @@ body[data-read="quick"] :is(.c-long,.c-how,#decision,#insight,#result,#story .c-
   <figure class="c-cover c-cover--top c-cover--hero">
     <img class="hero-vid" src="/images/hero-ibm-L.jpg" width="1920" height="1200" alt="IBM Platinum Experience and IBM Sovereign Support pages, the Sovereign page in front with its glass-block banner">
   </figure>
-  <h1>Design at enterprise speed</h1>
-  <p class="c-sum">Twelve weeks on IBM’s Core Software Data Design team in Austin. Most of it went to how people and AI agents learn complex products in Db2. Then came a side mission that ended up live on IBM.com.</p>
+  <h1>Designing for people and AI agents</h1>
+  <p class="c-sum">Twelve weeks on IBM’s Core Software Data Design team in Austin, exploring a new offering within Db2 whose users aren’t only people, but AI agents too. It ended in 3 prototypes, handed over for the offering’s roadmap. Then came a side mission that ended up live on IBM.com.</p>
 
   <dl class="c-facts">
     <div><dt>Role</dt><dd>Product Design Intern</dd></div>
     <div><dt>Team</dt><dd>Core Software Data Design</dd></div>
     <div><dt>Location</dt><dd>Austin, Texas</dd></div>
     <div><dt>Timeline</dt><dd>12 weeks, summer 2026</dd></div>
+    <div><dt>Outcome</dt><dd>Handed off to the roadmap</dd></div>
   </dl>
   <div class="c-read" role="group" aria-label="How much to read">
     <button type="button" data-read="quick" aria-pressed="false">Quick read</button>
@@ -2375,18 +2425,18 @@ body[data-read="quick"] :is(.c-long,.c-how,#decision,#insight,#result,#story .c-
 <section class="c-sec" id="glance">
   <p class="c-label">At a glance</p>
   <dl class="c-stats c-stats--3">
-    <div><dt>18 hrs</dt><dd>from the ask on Thursday to the playback on Friday</dd></div>
-    <div><dt>2</dt><dd>IBM Support pages redesigned, now live on ibm.com</dd></div>
-    <div><dt>12 wks</dt><dd>on IBM’s Core Software Data Design team in Austin</dd></div>
+    <div><dt>3</dt><dd>playbacks, from first research to final handoff</dd></div>
+    <div><dt>24</dt><dd>people at the final playback, where the work was handed over for the roadmap</dd></div>
+    <div><dt>3</dt><dd>prototypes, including a live one with working tools</dd></div>
   </dl>
 </section>
 
 <!-- ═══ Db2 ══════════════════════════════════════════════════════════════ -->
 <section class="c-sec" id="story">
   <p class="c-label">The opportunity</p>
-  <h2>How does a product teach both people and agents?</h2>
+  <h2>Who is the user when the user is an agent?</h2>
   <div class="c-body">
-    <p>Most of my summer went to product guidance in Db2: research, exploration, prototyping, and a lot of playbacks with the team. It shaped how I think about AI, agents, and the future of product guidance.</p>
+    <p>I was asked to work on a new offering within Db2. Before designing anything, I widened my scope to understand Db2 itself and what the offering would change. That changed who the user was: not only the people who use Db2, but the AI agents working alongside them.</p>
   </div>
   <div class="c-nda">
     <div>
@@ -2397,34 +2447,36 @@ body[data-read="quick"] :is(.c-long,.c-how,#decision,#insight,#result,#story .c-
   </div>
 </section>
 
+<!-- ═══ Db2 work ═════════════════════════════════════════════════════════ -->
+<section class="c-sec c-tl" id="db2">
+  <div class="c-tl__intro">
+    <p class="c-label">What I did · Db2</p>
+    <h2>From understanding the system to working prototypes.</h2>
+  </div>
+  <ol class="c-tl__list">
+      <li class="c-tl__step"><div class="c-tl__head"><b>Understand</b></div><span>I mapped the existing architecture and possible new actions, and asked how you design for an AI agent as a user. I shared it in my first playback.</span></li>
+      <li class="c-tl__step"><div class="c-tl__head"><b>Learn from agent teams</b></div><span>I talked with people across IBM already working on agent projects.</span></li>
+      <li class="c-tl__step"><div class="c-tl__head"><b>Ground it</b><em class="c-tl__badge">6 stakeholders</em></div><span>I ran a hills workshop with 6 stakeholders, using insights from my research sessions to write the hills for the project.</span></li>
+      <li class="c-tl__step"><div class="c-tl__head"><b>Build</b></div><span>I built a small design system for it, then 3 prototypes, including a live one with working tools.</span></li>
+      <li class="c-tl__step"><div class="c-tl__head"><b>Test it with people</b><em class="c-tl__badge">8 stakeholders</em></div><span>I played the prototype back to 8 stakeholders and got design feedback.</span></li>
+      <li class="c-tl__step"><div class="c-tl__head"><b>Share it widely</b><em class="c-tl__badge">13 + 40 people</em></div><span>I shared it in a design critique with 13 designers and on a weekly product-growth call with about 40 designers and PMs.</span></li>
+      <li class="c-tl__step"><div class="c-tl__head"><b>Hand it off</b><em class="c-tl__badge">24 people</em></div><span>In my final playback, to 24 people, I handed the work over for the new offering’s roadmap.</span></li>
+  </ol>
+</section>
+
 <!-- ═══ Support pages ════════════════════════════════════════════════════ -->
-<section class="c-sec" id="support">
-  <p class="c-label">What I did · IBM Support pages</p>
-  <h2>Ask on Thursday. Presenting on Friday.</h2>
+<section class="c-sec c-side" id="support">
+  <p class="c-label">Side mission · IBM Support pages</p>
+  <h2>Redesigning IBM Support pages, now live on ibm.com.</h2>
   <div class="c-body">
     <p>Near the end of the internship, my manager asked if anyone had time to redesign IBM Support pages that weren’t showing their offerings well. I said yes. I took them from Figma to code with IBM Bob and worked inside Drupal’s constraints.</p>
   </div>
-  <p class="c-jump"><span>4 PM Thursday</span><i aria-hidden="true">&rarr;</i><b>10 AM Friday</b><small>ask, design, build, present</small></p>
 
-  <figure class="c-cover c-cover--flat">
-    <img src="/images/ibm-sovereign-page.jpg" width="1800" height="1013" loading="lazy" alt="The redesigned IBM Sovereign Support page, live on ibm.com">
-  </figure>
+  <div class="c-gal c-gal--tight">
+    <figure class="c-feat"><img src="/images/ibm-platinum-site.jpg" width="1657" height="932" loading="lazy" alt="The IBM Platinum Experience page on ibm.com: a serif headline, a Get started button, an isometric illustration of two people beside a glowing ring, and three benefits below"><figcaption><b>IBM Platinum Support</b>Live on ibm.com</figcaption></figure>
+    <figure class="c-feat"><img src="/images/ibm-sovereign-site.jpg" width="1657" height="932" loading="lazy" alt="The IBM Sovereign Support page on ibm.com: a large headline over glassy blue blocks, and a Purpose-built sovereign support section below"><figcaption><b>IBM Sovereign Support</b>Live on ibm.com</figcaption></figure>
+  </div>
 
-  <details class="c-how">
-    <summary>See the full process</summary>
-    <div class="c-how__body">
-      <h3>Thursday to Friday</h3>
-      <p>Eighteen hours from the ask to the playback, inside the tools IBM already uses.</p>
-      <ul class="c-probs">
-        <li><b>Ask</b><span>4 PM Thursday. My manager asked who had time to redesign IBM Support pages that weren’t showing their offerings well. I said yes.</span></li>
-        <li><b>Design</b><span>I designed the pages in Figma, working from the offerings each page needed to explain.</span></li>
-        <li><b>Build</b><span>I took the designs from Figma to code with IBM Bob and worked inside Drupal’s constraints.</span></li>
-        <li><b>Present</b><span>10 AM Friday. I presented the pages to the team. They’re now live on ibm.com.</span></li>
-      </ul>
-      <h3>What I can’t show</h3>
-      <p>Most of my summer went to product guidance in Db2, which is under NDA. I’m happy to walk through that work in an interview.</p>
-    </div>
-  </details>
 
   <p class="c-label c-label--team">From the team at IBM</p>
   <div class="c-quotes">
@@ -2433,15 +2485,6 @@ body[data-read="quick"] :is(.c-long,.c-how,#decision,#insight,#result,#story .c-
   </div>
 
   <p class="c-links"><a class="c-link" href="https://www.ibm.com/support/pages/sovereign-support" target="_blank" rel="noopener">Sovereign Support ↗</a> <a class="c-link" href="https://www.ibm.com/support/pages/ibm-platinum-support-offering" target="_blank" rel="noopener">IBM Platinum Support ↗</a></p>
-</section>
-
-<!-- ═══ Photos ═══════════════════════════════════════════════════════════ -->
-<section class="c-sec" id="photos">
-  <p class="c-label">The pages, live</p>
-  <div class="c-gal">
-    <figure class="c-feat c-gal__wide"><img src="/images/ibm-platinum-hero.jpg" width="1501" height="668" loading="lazy" alt="The IBM Platinum Experience banner: serif headline, Get started button, and an isometric illustration of two people beside a glowing ring"><figcaption><b>IBM Platinum Experience</b>The banner</figcaption></figure>
-    <figure class="c-feat c-gal__wide"><img src="/images/ibm-platinum.jpg" width="1800" height="1013" loading="lazy" alt="The redesigned IBM Platinum Support page, live on ibm.com"><figcaption><b>IBM Platinum Support</b>The full page on ibm.com</figcaption></figure>
-  </div>
 </section>
 
 <!-- ═══ Takeaway ═════════════════════════════════════════════════════════ -->
@@ -3243,6 +3286,15 @@ body[data-read="quick"] :is(.c-long,.c-how,#decision,#insight,#result,#story .c-
   var s;try{s=localStorage.getItem('read')}catch(e){}
   set(s==='quick'?'quick':'full');
   b.forEach(function(x){x.addEventListener('click',function(){set(x.dataset.read,true)})});
+})();
+
+/* IBM Db2 timeline: steps fade in as they scroll into view. */
+(function(){
+  var s=document.querySelectorAll('.c-tl__step');
+  if(!s.length||!('IntersectionObserver' in window))return;
+  document.body.classList.add('js-tl');
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('is-in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -10% 0px'});
+  s.forEach(function(x){io.observe(x)});
 })();
 
 </script>

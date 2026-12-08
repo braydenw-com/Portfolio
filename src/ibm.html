@@ -24,7 +24,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#ffffff">
-<title>Design at enterprise speed — Brayden Wisniewski</title>
+<title>Designing for people and AI agents — Brayden Wisniewski</title>
 <meta name="description" content="Twelve weeks as a product design intern on IBM's Core Software Data Design team in Austin, Texas.">
 
 <link rel="canonical" href="https://www.braydenw.com/ibm">
@@ -99,6 +99,7 @@
     <div><dt>{{ intro fact 2 name }}</dt><dd>{{ intro fact 2 value }}</dd></div>
     <div><dt>{{ intro fact 3 name }}</dt><dd>{{ intro fact 3 value }}</dd></div>
     <div><dt>{{ intro fact 4 name }}</dt><dd>{{ intro fact 4 value }}</dd></div>
+    <div><dt>{{ intro fact 5 name }}</dt><dd>{{ intro fact 5 value }}</dd></div>
   </dl>
   <div class="c-read" role="group" aria-label="How much to read">
     <button type="button" data-read="quick" aria-pressed="false">Quick read</button>
@@ -132,34 +133,36 @@
   </div>
 </section>
 
+<!-- ═══ Db2 work ═════════════════════════════════════════════════════════ -->
+<section class="c-sec c-tl" id="db2">
+  <div class="c-tl__intro">
+    <p class="c-label">{{ db2 label }}</p>
+    <h2>{{ db2 heading }}</h2>
+  </div>
+  <ol class="c-tl__list">
+      <li class="c-tl__step"><div class="c-tl__head"><b>{{ db2 step 1 title }}</b></div><span>{{ db2 step 1 text }}</span></li>
+      <li class="c-tl__step"><div class="c-tl__head"><b>{{ db2 step 2 title }}</b></div><span>{{ db2 step 2 text }}</span></li>
+      <li class="c-tl__step"><div class="c-tl__head"><b>{{ db2 step 3 title }}</b><em class="c-tl__badge">{{ db2 step 3 badge }}</em></div><span>{{ db2 step 3 text }}</span></li>
+      <li class="c-tl__step"><div class="c-tl__head"><b>{{ db2 step 4 title }}</b></div><span>{{ db2 step 4 text }}</span></li>
+      <li class="c-tl__step"><div class="c-tl__head"><b>{{ db2 step 5 title }}</b><em class="c-tl__badge">{{ db2 step 5 badge }}</em></div><span>{{ db2 step 5 text }}</span></li>
+      <li class="c-tl__step"><div class="c-tl__head"><b>{{ db2 step 6 title }}</b><em class="c-tl__badge">{{ db2 step 6 badge }}</em></div><span>{{ db2 step 6 text }}</span></li>
+      <li class="c-tl__step"><div class="c-tl__head"><b>{{ db2 step 7 title }}</b><em class="c-tl__badge">{{ db2 step 7 badge }}</em></div><span>{{ db2 step 7 text }}</span></li>
+  </ol>
+</section>
+
 <!-- ═══ Support pages ════════════════════════════════════════════════════ -->
-<section class="c-sec" id="support">
+<section class="c-sec c-side" id="support">
   <p class="c-label">{{ did ibm support pages label }}</p>
   <h2>{{ did ibm support pages heading }}</h2>
   <div class="c-body">
     <p>{{ did ibm support pages paragraph }}</p>
   </div>
-  <p class="c-jump"><span>{{ did ibm support pages timing from }}</span><i aria-hidden="true">&rarr;</i><b>{{ did ibm support pages timing to }}</b><small>{{ did ibm support pages timing note }}</small></p>
 
-  <figure class="c-cover c-cover--flat">
-    <img src="/images/ibm-sovereign-page.jpg" width="1800" height="1013" loading="lazy" alt="The redesigned IBM Sovereign Support page, live on ibm.com">
-  </figure>
+  <div class="c-gal c-gal--tight">
+    <figure class="c-feat"><img src="/images/ibm-platinum-site.jpg" width="1657" height="932" loading="lazy" alt="The IBM Platinum Experience page on ibm.com: a serif headline, a Get started button, an isometric illustration of two people beside a glowing ring, and three benefits below"><figcaption>{{ photo 1 caption }}</figcaption></figure>
+    <figure class="c-feat"><img src="/images/ibm-sovereign-site.jpg" width="1657" height="932" loading="lazy" alt="The IBM Sovereign Support page on ibm.com: a large headline over glassy blue blocks, and a Purpose-built sovereign support section below"><figcaption>{{ photo 2 caption }}</figcaption></figure>
+  </div>
 
-  <details class="c-how">
-    <summary>{{ how summary }}</summary>
-    <div class="c-how__body">
-      <h3>{{ how steps heading }}</h3>
-      <p>{{ how steps text }}</p>
-      <ul class="c-probs">
-        <li><b>{{ how steps 1 title }}</b><span>{{ how steps 1 text }}</span></li>
-        <li><b>{{ how steps 2 title }}</b><span>{{ how steps 2 text }}</span></li>
-        <li><b>{{ how steps 3 title }}</b><span>{{ how steps 3 text }}</span></li>
-        <li><b>{{ how steps 4 title }}</b><span>{{ how steps 4 text }}</span></li>
-      </ul>
-      <h3>{{ how private heading }}</h3>
-      <p>{{ how private text }}</p>
-    </div>
-  </details>
 
   <p class="c-label c-label--team">{{ team label }}</p>
   <div class="c-quotes">
@@ -168,15 +171,6 @@
   </div>
 
   <p class="c-links">{{ did ibm support pages links }}</p>
-</section>
-
-<!-- ═══ Photos ═══════════════════════════════════════════════════════════ -->
-<section class="c-sec" id="photos">
-  <p class="c-label">{{ photos label }}</p>
-  <div class="c-gal">
-    <figure class="c-feat c-gal__wide"><img src="/images/ibm-platinum-hero.jpg" width="1501" height="668" loading="lazy" alt="The IBM Platinum Experience banner: serif headline, Get started button, and an isometric illustration of two people beside a glowing ring"><figcaption>{{ photo 1 caption }}</figcaption></figure>
-    <figure class="c-feat c-gal__wide"><img src="/images/ibm-platinum.jpg" width="1800" height="1013" loading="lazy" alt="The redesigned IBM Platinum Support page, live on ibm.com"><figcaption>{{ photo 2 caption }}</figcaption></figure>
-  </div>
 </section>
 
 <!-- ═══ Takeaway ═════════════════════════════════════════════════════════ -->
