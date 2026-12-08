@@ -2466,6 +2466,10 @@ body[data-read="quick"] .c-tl__step{padding-bottom:1.2rem}
 .is-away .nds-faces i:nth-child(2){display:none}
 .nds-end{margin-top:2rem;border-radius:18px;overflow:hidden}
 @media (prefers-reduced-motion:reduce){.nds-card,.nds-dial__fill,.nds-dial__btns button{transition:none}}
+.c-read button small{opacity:.7;margin-left:.25rem;font-size:.85em}
+/* Quick read stays near 2 minutes: drop the supporting detail. */
+body[data-read="quick"] :is(.nds-hint,#foundations .c-probs span,#testing .c-probs span,#tokens .c-body){display:none}
+body[data-read="quick"][data-page="slack"] :is(.c-quote,#saved .c-body,#notifications .c-body){display:none}
 
 </style>
 </head>
@@ -2547,13 +2551,12 @@ body[data-read="quick"] .c-tl__step{padding-bottom:1.2rem}
     <div class="g-p__cap"><h2>Making Slack’s hidden state visible</h2><p>Two everyday tasks most people couldn’t finish. Two small changes fixed both.</p><span class="g-pills"><span>Research Lead</span><span>3/8 → 8/8 task success</span></span></div>
   </a>
 
-  <a class="g-p g-p--work g-pr" href="/presents">
+  <a class="g-p g-p--work g-pr" href="/nest">
     <div class="g-p__media">
-    <img class="hero-vid" src="/images/hero-presents-P.jpg" width="1280" height="1200" alt="The Presents shuffle screen: a soft glow of color behind the five-dot mark, with a Shuffle button below">
+    <img class="hero-vid" src="/images/nest-card.jpg" width="1280" height="1200" alt="The redesigned Nest app on three phones between two wall-mounted thermostats">
     </div>
-    <div class="g-p__cap"><h2>Capture a moment, together</h2><p>A private time capsule for a small group of friends.</p><span class="g-pills"><span>Designer &amp; iOS build</span><span>SVSD Design Sprint</span></span></div>
+    <div class="g-p__cap"><h2>Updating Nest’s design system for the office</h2><p>Friendly and cheerful, from principles to live components.</p><span class="g-pills"><span>Design System</span><span>Indigo Design Award</span></span></div>
   </a>
-
   <div class="g-p g-p--loud g-f">
     <h2>Chronically online.</h2>
     <p>I share my design process out loud, and post a lot. Follow along!</p>

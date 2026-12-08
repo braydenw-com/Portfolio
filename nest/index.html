@@ -2451,6 +2451,10 @@ body[data-read="quick"] .c-tl__step{padding-bottom:1.2rem}
 .is-away .nds-faces i:nth-child(2){display:none}
 .nds-end{margin-top:2rem;border-radius:18px;overflow:hidden}
 @media (prefers-reduced-motion:reduce){.nds-card,.nds-dial__fill,.nds-dial__btns button{transition:none}}
+.c-read button small{opacity:.7;margin-left:.25rem;font-size:.85em}
+/* Quick read stays near 2 minutes: drop the supporting detail. */
+body[data-read="quick"] :is(.nds-hint,#foundations .c-probs span,#testing .c-probs span,#tokens .c-body){display:none}
+body[data-read="quick"][data-page="slack"] :is(.c-quote,#saved .c-body,#notifications .c-body){display:none}
 
 </style>
 </head>
@@ -2507,8 +2511,8 @@ body[data-read="quick"] .c-tl__step{padding-bottom:1.2rem}
     <div><dt>Recognition</dt><dd><a class="c-link" href="https://www.indigoaward.com/winners/9540" target="_blank" rel="noopener">Indigo Design Award</a></dd></div>
   </dl>
   <div class="c-read" role="group" aria-label="How much to read">
-    <button type="button" data-read="quick" aria-pressed="false">Quick read</button>
-    <button type="button" data-read="full" aria-pressed="true">Full story</button>
+    <button type="button" data-read="quick" aria-pressed="false">Quick read <small>2 min</small></button>
+    <button type="button" data-read="full" aria-pressed="true">Full story <small>5 min</small></button>
   </div>
 </section>
 

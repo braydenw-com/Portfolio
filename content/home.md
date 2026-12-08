@@ -37,17 +37,17 @@ Product Designer
 ## opal card tag 2
 Indigo Design Award
 
-## presents card heading
-Capture a moment, together
+## nest card heading
+Updating Nest’s design system for the office
 
-## presents card text
-A private time capsule for a small group of friends.
+## nest card text
+Friendly and cheerful, from principles to live components.
 
-## presents card tag 1
-Designer & iOS build
+## nest card tag 1
+Design System
 
-## presents card tag 2
-SVSD Design Sprint
+## nest card tag 2
+Indigo Design Award
 
 ## photo ceramics caption
 Recent ceramic pics
