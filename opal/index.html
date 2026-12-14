@@ -2558,6 +2558,9 @@ body[data-read="quick"] .c-vis :is(.c-body,.c-quote){display:none}
 @media (max-width:560px){.ab-steps{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){.ab-steps li{transition:none}.ab-steps li:hover{transform:none}}
 
+/* One body color for reading text */
+.c-how__body p{color:var(--h-soft);font-size:clamp(1.05rem,1.3vw,1.2rem);line-height:1.6;max-width:44rem}
+
 </style>
 <script type="application/ld+json">
 {
@@ -2618,13 +2621,12 @@ body[data-read="quick"] .c-vis :is(.c-body,.c-quote){display:none}
     <img class="hero-vid" src="/images/hero-opal-L.jpg" width="1920" height="1200" alt="Three Opal features: the calendar and to-do list, break suggestions, and Tap Stickers">
   </figure>
   <h1>Making focus feel a little easier</h1>
-  <p class="c-sum">Opal already blocks distractions. With two teammates, I designed an expansion of the app around planning, motivation, and breaks worth taking, built from a 30-student survey and tested with 7 more. I led the research and designed the Tap Sticker scanning.</p>
+  <p class="c-sum">Opal already blocks distractions. On a team of three, we expanded it around planning, motivation, and breaks worth taking. I led the research, a survey of 30 students, and designed the Tap Sticker scanning.</p>
 
   <dl class="c-facts">
     <div><dt>Role</dt><dd>Product Designer</dd></div>
     <div><dt>Team</dt><dd>3 designers</dd></div>
     <div><dt>Timeline</dt><dd>3 weeks, 2025</dd></div>
-    <div><dt>Project</dt><dd>Expansion of the Opal app</dd></div>
     <div><dt>Recognition</dt><dd><a class="c-link" href="https://indigoaward.com/winners/11038" target="_blank" rel="noopener">Indigo Design Award</a></dd></div>
   </dl>
   <div class="c-read" role="group" aria-label="How much to read">
@@ -2656,10 +2658,9 @@ body[data-read="quick"] .c-vis :is(.c-body,.c-quote){display:none}
   <div class="c-body">
     <p>We surveyed 30 college students. They wanted help staying motivated, planning their time, and taking breaks without falling straight back into scrolling.</p>
   </div>
-  <dl class="c-stats c-stats--3">
+  <dl class="c-stats c-stats--2">
     <div><dt>27/30</dt><dd>struggled with procrastination</dd></div>
     <div><dt>21/30</dt><dd>were distracted by their phones</dd></div>
-    <div><dt>61%</dt><dd>had never used a focus app</dd></div>
   </dl>
 </section>
 
@@ -2670,52 +2671,30 @@ body[data-read="quick"] .c-vis :is(.c-body,.c-quote){display:none}
   <div class="c-body">
     <p>Students liked pieces of Forest, Finch, and Focus Friend, but no single app did it all. Rather than design one more focus app, we added planning, rewards, and better breaks to Opal, which already handled the blocking. It meant working inside an existing product instead of starting fresh, and it meant students wouldn’t need another app.</p>
   </div>
-  <div class="c-how c-how--open">
-    <div class="c-how__body">
-      <h3>The survey</h3>
-      <p>We surveyed 30 college students about how they study, what distracts them, and what they’d tried before. 27 struggled with procrastination, 21 were distracted by their phones, and 61% had never used a focus app.</p>
-      <h3>What other apps were doing</h3>
-      <ul class="c-probs">
-        <li><b>Forest</b><span>Blocks distractions.</span></li>
-        <li><b>Finch</b><span>Makes self-care rewarding.</span></li>
-        <li><b>Focus Friend</b><span>Adds accountability.</span></li>
-      </ul>
-    </div>
-  </div>
 </section>
 
 
 <!-- ═══ Design ═══════════════════════════════════════════════════════════ -->
 <section class="c-sec c-vis" id="design">
   <p class="c-label">Redesign outcomes</p>
-  <h2>Students don’t need another app telling them to focus.</h2>
+  <h2>Three additions to Opal.</h2>
 
   <div class="c-feats">
     <figure class="c-feat">
       <img src="/images/opal-feat-calendar.jpg" width="1120" height="1120" loading="lazy"
            alt="The Opal calendar showing Thursday&rsquo;s classes and a to-do list, next to the Add Event sheet">
-      <figcaption><b>Know what’s next: Calendar</b>Classes, tasks, and to-dos live in one plan inside Opal. Students decide what to do and start it in the same place, instead of bouncing between a planner and a focus app.</figcaption>
+      <figcaption><b>Calendar</b>Classes, tasks, and to-dos live in one plan inside Opal. Students decide what to do and start it in the same place, instead of bouncing between a planner and a focus app.</figcaption>
     </figure>
     <figure class="c-feat">
       <img src="/images/opal-feat-stickers.jpg" width="1120" height="1120" loading="lazy"
            alt="Two Sticker Found screens: one confirming a focus sticker was detected, one ready to block social media and dating apps at Home">
-      <figcaption><b>Make progress feel good: Tap Stickers</b>Collectible gem stickers you place around your space. Tap your phone on one and Opal starts that spot’s block, so locking in is something you physically do.</figcaption>
+      <figcaption><b>Tap Stickers</b>Collectible gem stickers you place around your space. Tap your phone on one and Opal starts that spot’s block, so locking in is something you physically do.</figcaption>
     </figure>
     <figure class="c-feat">
       <img src="/images/opal-feat-breaks.jpg" width="1120" height="1120" loading="lazy"
            alt="The Opal pause screen over a photo of Paris, suggesting &ldquo;Have you danced today?&rdquo; with a Wait for 18s button">
-      <figcaption><b>Put the phone down: Break Suggestions</b>When you reach for a blocked app, Opal suggests something better to do: step outside, read, dance. Being told what to do instead makes stepping away easier.</figcaption>
+      <figcaption><b>Break Suggestions</b>When you reach for a blocked app, Opal suggests something better to do: step outside, read, dance. Being told what to do instead makes stepping away easier.</figcaption>
     </figure>
-  </div>
-</section>
-
-<!-- ═══ Photos ═══════════════════════════════════════════════════════════ -->
-<section class="c-sec c-vis" id="photos">
-  <p class="c-label">A closer look</p>
-  <div class="c-gal">
-    <figure class="c-feat"><img src="/images/opal-calendar.jpg" width="1600" height="1013" loading="lazy" alt="The Opal calendar with classes, tasks and to-dos in one plan"><figcaption><b>Calendar</b>One plan inside Opal</figcaption></figure>
-    <figure class="c-feat"><img src="/images/opal-stickers.jpg" width="1600" height="1013" loading="lazy" alt="Opal Tap Stickers: scanning a gem sticker to start a block"><figcaption><b>Tap Stickers</b>Tap a sticker to start that spot’s block</figcaption></figure>
-    <figure class="c-feat c-gal__wide"><img src="/images/opal-breaks.jpg" width="1600" height="1013" loading="lazy" alt="Opal break suggestions on the pause screen"><figcaption><b>Break Suggestions</b>Something better to do than scroll</figcaption></figure>
   </div>
 </section>
 
@@ -2724,7 +2703,7 @@ body[data-read="quick"] .c-vis :is(.c-body,.c-quote){display:none}
   <p class="c-label">Key moments</p>
   <h2>Bringing it to the users.</h2>
   <div class="c-body">
-    <p>We tested with 7 students. Being surrounded by our target users made that easy. Testing didn’t just confirm what we’d made. It showed us where it still wasn’t clear.</p>
+    <p>We tested with 7 students. Testing didn’t just confirm what we’d made. It showed us where it still wasn’t clear.</p>
   </div>
   <ul class="c-probs">
     <li><b>“Event” didn’t make sense</b><span>We switched to familiar words like Task and Activity, with icons.</span></li>
@@ -2735,7 +2714,7 @@ body[data-read="quick"] .c-vis :is(.c-body,.c-quote){display:none}
 
 <!-- ═══ Impact ══════════════════════════════════════════════════════════ -->
 <section class="c-sec" id="impact">
-  <p class="c-label">Impact</p>
+  <p class="c-label">What happened next</p>
   <h2>We posted it. Opal answered.</h2>
   <div class="c-body">
     <p>We shared the project on LinkedIn, and Opal commented. That turned into two chats where we walked Opal’s PM through our findings and proposals.</p>

@@ -11,7 +11,7 @@
 Making focus feel a little easier
 
 ## intro summary
-Opal already blocks distractions. With two teammates, I designed an expansion of the app around planning, motivation, and breaks worth taking, built from a 30-student survey and tested with 7 more. I led the research and designed the Tap Sticker scanning.
+Opal already blocks distractions. On a team of three, we expanded it around planning, motivation, and breaks worth taking. I led the research, a survey of 30 students, and designed the Tap Sticker scanning.
 
 ## intro fact 1 name
 Role
@@ -134,16 +134,16 @@ We added help the first time someone meets a feature.
 Redesign outcomes
 
 ## made heading
-Students don’t need another app telling them to focus.
+Three additions to Opal.
 
 ## made caption 1
-**Know what’s next: Calendar**Classes, tasks, and to-dos live in one plan inside Opal. Students decide what to do and start it in the same place, instead of bouncing between a planner and a focus app.
+**Calendar**Classes, tasks, and to-dos live in one plan inside Opal. Students decide what to do and start it in the same place, instead of bouncing between a planner and a focus app.
 
 ## made caption 2
-**Make progress feel good: Tap Stickers**Collectible gem stickers you place around your space. Tap your phone on one and Opal starts that spot’s block, so locking in is something you physically do.
+**Tap Stickers**Collectible gem stickers you place around your space. Tap your phone on one and Opal starts that spot’s block, so locking in is something you physically do.
 
 ## made caption 3
-**Put the phone down: Break Suggestions**When you reach for a blocked app, Opal suggests something better to do: step outside, read, dance. Being told what to do instead makes stepping away easier.
+**Break Suggestions**When you reach for a blocked app, Opal suggests something better to do: step outside, read, dance. Being told what to do instead makes stepping away easier.
 
 ## learned label
 Reflections
@@ -216,10 +216,10 @@ Key moments
 Bringing it to the users.
 
 ## moments paragraph
-We tested with 7 students. Being surrounded by our target users made that easy. Testing didn’t just confirm what we’d made. It showed us where it still wasn’t clear.
+We tested with 7 students. Testing didn’t just confirm what we’d made. It showed us where it still wasn’t clear.
 
 ## impact label
-Impact
+What happened next
 
 ## impact heading
 We posted it. Opal answered.

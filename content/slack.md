@@ -157,7 +157,7 @@ We ran the redesign on UserTesting with no researcher in the room. All 8 finishe
 Keep in mind
 
 ## how limits text
-Eight people per round is a small study. The numbers show a clear direction, not a statistical result, and the quotes explain why the changes worked.
+Eight people per round is a small study. Round 1 was moderated on Slack itself, and round 2 was unmoderated on our prototype, so it isn’t a perfect comparison. The numbers show a clear direction, not a statistical result, and the quotes explain why the changes worked.
 
 ## result label
 Impact

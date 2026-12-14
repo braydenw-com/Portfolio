@@ -202,7 +202,7 @@ Build
 I built a small design system for it, then 3 prototypes, including a live one with working tools.
 
 ## db2 step 5 title
-Test it with people
+Get feedback
 
 ## db2 step 5 badge
 8 stakeholders
@@ -226,7 +226,7 @@ Hand it off
 24 people
 
 ## db2 step 7 text
-In my final playback, to 24 people, I handed the work over for the new offering’s roadmap.
+I also shared it in a design critique with 13 designers and on a product-growth call with about 40 designers and PMs. In my final playback, to 24 people, I handed the work over for the new offering’s roadmap.
 
 ## moments label
 Key moments
