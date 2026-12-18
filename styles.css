@@ -2215,7 +2215,7 @@ button.c-link{font:inherit;cursor:pointer;background:none}
 .g-focus{margin:-.3rem 0 1.2rem;font-size:clamp(1rem,1.3vw,1.1rem);line-height:1.45;color:var(--h-text);max-width:30ch}
 .c-hint{margin:.2rem 0 1rem;color:var(--h-soft);font-size:.95rem}
 /* Spot illustrations: grainy white-on-blue marks, one per case study. Decorative. */
-.c-mark{display:block;width:clamp(64px,7vw,88px);height:auto;aspect-ratio:1;border-radius:18px;margin:clamp(1.2rem,2.5vw,2rem) 0 1rem}
+.c-mark{display:block;width:clamp(44px,4vw,56px);height:auto;aspect-ratio:1;border-radius:12px;margin:clamp(1.2rem,2.5vw,2rem) 0 1rem}
 .ab-n{position:relative}
 .ab-mark{width:clamp(56px,5vw,72px);height:auto;aspect-ratio:1;border-radius:14px;margin-bottom:.4rem}
-.g-p.ab-n img.ab-mark{width:72px!important;height:72px!important;max-width:72px;flex:none;object-fit:cover}
+.g-p.ab-n img.ab-mark{width:52px!important;height:52px!important;max-width:52px;border-radius:11px;flex:none;object-fit:cover}
