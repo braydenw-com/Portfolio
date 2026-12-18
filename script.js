@@ -744,3 +744,10 @@
   cv.addEventListener('contextmenu',function(e){e.preventDefault()});
   cv.addEventListener('touchstart',function(e){e.preventDefault()},{passive:false});
 })();
+
+/* About "Now" flip card: tap or Enter toggles it. */
+document.querySelectorAll('[data-flip]').forEach(function(c){
+  function t(){c.classList.toggle('is-flipped');}
+  c.addEventListener('click',t);
+  c.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();t();}});
+});

@@ -102,10 +102,17 @@
     <figcaption>{{ photo config caption }}</figcaption>
   </figure>
 
-  <div class="g-p ab-n">
-    <img class="ab-mark" src="/images/mark-cow.webp" width="384" height="384" alt="" loading="lazy">
-    <p class="ab-k">{{ now label }}</p>
-    <p class="ab-v">{{ now text }}</p>
+  <div class="g-p ab-n ab-flip" tabindex="0" data-flip>
+    <div class="ab-flip__in">
+      <div class="ab-flip__front" aria-hidden="true">
+        <img src="/images/mark-cow-lg.webp" width="800" height="800" alt="" loading="lazy">
+        <span class="ab-flip__hint">{{ now label }} &#8635;</span>
+      </div>
+      <div class="ab-flip__back">
+        <p class="ab-k">{{ now label }}</p>
+        <p class="ab-v">{{ now text }}</p>
+      </div>
+    </div>
   </div>
 
   <div class="g-p ab-k-tile">

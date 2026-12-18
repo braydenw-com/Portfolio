@@ -2266,9 +2266,19 @@ button.c-link{font:inherit;cursor:pointer;background:none}
 .c-hint{margin:.2rem 0 1rem;color:var(--h-soft);font-size:.95rem}
 /* Spot illustrations: grainy white-on-blue marks, one per case study. Decorative. */
 .c-mark{display:block;width:clamp(44px,4vw,56px);height:auto;aspect-ratio:1;border-radius:12px;margin:clamp(1.2rem,2.5vw,2rem) 0 1rem}
-.ab-n{position:relative}
-.ab-mark{width:clamp(56px,5vw,72px);height:auto;aspect-ratio:1;border-radius:14px;margin-bottom:.4rem}
-.g-p.ab-n img.ab-mark{width:52px!important;height:52px!important;max-width:52px;border-radius:11px;flex:none;object-fit:cover}
+/* About "Now" tile: a flip card. Icon on the front, the words on the back.
+   Hover or focus flips it; tap toggles it on touch screens. */
+.g-p.ab-flip{padding:0;background:none;perspective:1200px;cursor:pointer;min-height:18rem;outline-offset:4px}
+.ab-flip__in{position:relative;height:100%;min-height:inherit;transform-style:preserve-3d;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.ab-flip__front,.ab-flip__back{position:absolute;inset:0;border-radius:inherit;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden}
+.ab-flip,.ab-flip__in{border-radius:inherit}
+.ab-flip__front{background:#0a3dff}
+.ab-flip__front img{width:100%;height:100%;object-fit:cover;display:block}
+.ab-flip__hint{position:absolute;left:1rem;bottom:1rem;background:#fff;color:var(--h-text);font-size:.8rem;padding:.3rem .6rem;border-radius:6px}
+.ab-flip__back{transform:rotateY(180deg);background:var(--h-fill);padding:clamp(1.2rem,2.4vw,2.2rem);display:flex;flex-direction:column;gap:.8rem}
+@media (hover:hover){.ab-flip:hover .ab-flip__in{transform:rotateY(180deg)}}
+.ab-flip:focus-visible .ab-flip__in,.ab-flip.is-flipped .ab-flip__in{transform:rotateY(180deg)}
+@media (prefers-reduced-motion:reduce){.ab-flip__in{transition:none}}
 
 </style>
 </head>
@@ -3154,6 +3164,13 @@ button.c-link{font:inherit;cursor:pointer;background:none}
   cv.addEventListener('contextmenu',function(e){e.preventDefault()});
   cv.addEventListener('touchstart',function(e){e.preventDefault()},{passive:false});
 })();
+
+/* About "Now" flip card: tap or Enter toggles it. */
+document.querySelectorAll('[data-flip]').forEach(function(c){
+  function t(){c.classList.toggle('is-flipped');}
+  c.addEventListener('click',t);
+  c.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();t();}});
+});
 
 </script>
 </body>
