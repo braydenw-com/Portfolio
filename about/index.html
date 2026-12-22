@@ -2771,6 +2771,35 @@ linear-gradient(90deg,transparent 47%,#fff 47% 53%,transparent 53%),linear-gradi
 .zp-friend__stats span{background:rgba(255,255,255,.6);border-radius:12px;padding:.55rem .6rem;font-size:.72rem;line-height:1.2}
 .zp-friend__stats b{display:block;font-size:1.25rem;color:var(--z-ink)}
 @media (max-width:760px){.zp-ph__s{font-size:.8rem;gap:.55rem;padding:1.1rem .95rem}.zp-k{font-size:1.2rem}}
+/* Zest: one combined screen */
+.zp-feat{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:center}
+.zp-feat .fr-mock__note{grid-column:1/-1}
+.zp-screens--one{display:flex;justify-content:center}
+.zp-one{margin:0;width:min(100%,300px)}
+.zp-one .fr-ph{aspect-ratio:9/19.3;display:flex}
+.zp-one__screen{flex:1;background:repeating-linear-gradient(#f2ebdc 0 11px,#e9dfca 11px 12px)!important;color:#1c2118}
+.zp-one .fr-ph__bar{color:#1c2118}
+.zp-one__body{flex:1;display:flex;flex-direction:column;gap:.65rem;padding:.8rem 1.05rem 1rem;font-size:.82rem}
+.zp-one__eyebrow{margin:0;font-size:.64rem;letter-spacing:.14em;text-transform:uppercase;opacity:.65}
+.zp-one .zp-k{font-size:1.55rem;margin:0}
+.zp-one__q{margin:0;font-size:.8rem;opacity:.75;line-height:1.35}
+.zp-one__cols{display:grid;grid-template-columns:1fr 1.25fr;gap:.6rem;background:#fff;border-radius:14px;padding:.75rem}
+.zp-one__row{display:flex;gap:.4rem;margin:.35rem 0 0;font-size:.8rem;line-height:1.2}
+.zp-one__row b{flex:none;width:1.3rem;color:#0a6cff}
+.zp-one__col--go{border-left:1px solid #ece4d3;padding-left:.6rem}
+.zp-one .zp-tag{margin:0}
+.zp-one .zp-tag::after{content:"Saves the fancy spots. Lives at the diner."}
+.zp-one__v{text-align:right}
+.zp-one .zp-btn{margin-top:auto}
+@media (max-width:760px){.zp-feat{grid-template-columns:1fr}.zp-screens--one{overflow:visible;margin:0;padding:0;grid-auto-flow:row}}
+.zp-one__nav{display:flex;justify-content:space-between;align-items:center;font-size:1rem;margin:-.1rem 0 .1rem}
+.zp-one__nav b{font-size:.82rem;font-weight:700;display:flex;align-items:center;gap:.3rem}
+.zp-one__nav b::before{content:"";width:.55rem;height:.55rem;border-radius:50%;background:#f29a1f}
+.zp-one__stats{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
+.zp-one__stats span{background:#fff;border-radius:12px;padding:.55rem .6rem;font-size:.68rem;line-height:1.25;opacity:.9}
+.zp-one__stats b{display:block;font-size:1.3rem;letter-spacing:-.02em;color:#1c2118}
+.zp-one .zp-tag::after{content:none}
+.zp-one__body{gap:.6rem}
 
 </style>
 </head>
