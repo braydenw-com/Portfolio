@@ -79,4 +79,4 @@ Some of my work
 Schedule a call
 
 ## call link
-mailto:brayden@braydenw.com?subject=Let%27s%20find%20a%20time
+https://cal.com/braydenwisniewski/chat
