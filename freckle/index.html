@@ -2638,6 +2638,10 @@ body[data-read="quick"] .c-vis :is(.c-body,.c-quote){display:none}
 .fr-ui__small{margin:0;color:var(--h-soft)}
 .fr-ui--kid .fr-ui__send{align-self:stretch}
 .fr-ui{aspect-ratio:auto;height:340px}
+.fr-ideas3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(.6rem,1.1vw,1rem);margin-top:clamp(.6rem,1.1vw,1rem)}
+.fr-ideas3 .fr-cell{padding:clamp(1.2rem,2.2vw,1.6rem)}
+.fr-ideas3 .fr-cell p:not(.fr-hire-t){color:var(--h-soft)}
+@media (max-width:760px){.fr-ideas3{grid-template-columns:1fr}}
 
 </style>
 </head>
@@ -2711,7 +2715,7 @@ body[data-read="quick"] .c-vis :is(.c-body,.c-quote){display:none}
       </div>
   </div>
   <div class="fr-mock">
-    <h3>One idea, sketched</h3>
+    <h3>1. Quest builder, sketched</h3>
     <p class="fr-mock__text">A rough idea for the Quest builder and the unlock that follows. A parent picks a template, tweaks one thing and sends it in seconds. The kid gets a reward that feels earned.</p>
     <div class="fr-mock__row">
       <figure class="fr-screen" aria-label="Sketch of a parent's Quest builder">
@@ -2740,6 +2744,12 @@ body[data-read="quick"] .c-vis :is(.c-body,.c-quote){display:none}
       </figure>
     </div>
     <p class="fr-mock__note">A quick sketch from the outside, not Freckle’s real screens.</p>
+  </div>
+
+  <div class="fr-ideas3">
+    <div class="fr-cell"><p class="fr-hire-t">2. Sleepover mode</p><p>When a kid stays at a friend’s house, the parent adds the friend’s mom or dad as a trusted contact for one night. The next morning, it turns off by itself. It solves a real problem in one screen.</p></div>
+    <div class="fr-cell"><p class="fr-hire-t">3. Freckle Yearbook</p><p>At the end of the year, all of a kid’s finds and adventures get turned into a printed book. It’s something families keep forever, and it’s a way for Freckle to sell something without ads.</p></div>
+    <div class="fr-cell"><p class="fr-hire-t">4. “I made it”</p><p>When the kid gets somewhere, they tap once, and the parent gets “Made it to Jake’s.” It’s the smallest of these and the easiest to build.</p></div>
   </div>
 
   <details class="fr-moreideas">

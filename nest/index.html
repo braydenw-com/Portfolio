@@ -2639,6 +2639,10 @@ body[data-read="quick"] .c-vis :is(.c-body,.c-quote){display:none}
 .fr-ui__small{margin:0;color:var(--h-soft)}
 .fr-ui--kid .fr-ui__send{align-self:stretch}
 .fr-ui{aspect-ratio:auto;height:340px}
+.fr-ideas3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(.6rem,1.1vw,1rem);margin-top:clamp(.6rem,1.1vw,1rem)}
+.fr-ideas3 .fr-cell{padding:clamp(1.2rem,2.2vw,1.6rem)}
+.fr-ideas3 .fr-cell p:not(.fr-hire-t){color:var(--h-soft)}
+@media (max-width:760px){.fr-ideas3{grid-template-columns:1fr}}
 
 </style>
 <script type="application/ld+json">
