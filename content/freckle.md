@@ -13,7 +13,7 @@ I’m a UX designer finishing at SCAD in March, and I do ceramics on the side. I
 Why Freckle
 
 ## why paragraph
-Most kid tech is built around parent anxiety. You started by asking kids what they want, and it shows. ClayOS got me right away.
+Most kid tech is built around parent anxiety. Freckle is free from feeds, and it shows. ClayOS got me right away.
 
 ## ideas label
 A few ideas
@@ -116,7 +116,7 @@ A quick sketch from the outside, not Freckle’s real screens.
 Freckle Yearbook
 
 ## idea 3 text
-At the end of the year, all of a kid’s finds and adventures get turned into a printed book. It’s something families keep forever, and it’s a way to earn more from families who already love it.
+At the end of the year, all of a kid’s discoveries and adventures get turned into a printed book. It’s something families keep forever, and it’s a way to earn more from families who already love it.
 
 ## idea 4 title
 “I made it”
