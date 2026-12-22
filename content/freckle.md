@@ -61,7 +61,7 @@ I’ll grow a network of parent ambassadors who run Quest days in their own citi
 Where can I help?
 
 ## help paragraph 1
-I’m looking for a full-time role starting in April, and I’m happy to help part-time and remote before then.
+I’m looking for a full-time role starting in April.
 
 ## help paragraph 2
 I can design, build in code with help from Claude, and make content. I’d love to hear what you’re working on and where an extra set of hands would actually be useful.
@@ -105,18 +105,6 @@ When a kid stays at a friend’s house, the parent adds the friend’s mom or da
 
 ## mock note
 A quick sketch from the outside, not Freckle’s real screens.
-
-## idea 3 title
-Freckle Yearbook
-
-## idea 3 text
-At the end of the year, all of a kid’s discoveries and adventures get turned into a printed book. It’s something families keep forever, and a way to make money that doesn’t involve ads.
-
-## idea 4 title
-“I made it”
-
-## idea 4 text
-When the kid gets somewhere, they tap once, and the parent gets “Made it to Jake’s.” It’s the smallest of these and the easiest to build.
 
 ## intro summary 2
 I’ve shipped IBM Support pages to ibm.com, built an iOS app in four days, and won 14 international design awards. I made this page because I want to help shape what Freckle becomes next.
