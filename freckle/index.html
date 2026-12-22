@@ -2704,6 +2704,7 @@ linear-gradient(90deg,transparent 47%,#fff 47% 53%,transparent 53%),linear-gradi
 .fr-ui__map i{position:absolute;left:58%;top:28%;width:1.1rem;height:1.1rem;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:#e4572e;box-shadow:0 2px 4px rgba(0,0,0,.25)}
 .fr-ui__map span{position:absolute;left:.6rem;bottom:.6rem;background:#fff;border-radius:10px;padding:.35rem .6rem;display:flex;flex-direction:column;font-size:.68rem;line-height:1.2}
 .fr-ui__map b{font-size:.78rem}
+.fr-mock--top{margin-top:clamp(1rem,2vw,1.5rem)}.fr-mock--top h2{margin:0 0 .6rem}
 
 </style>
 </head>
@@ -2756,28 +2757,9 @@ linear-gradient(90deg,transparent 47%,#fff 47% 53%,transparent 53%),linear-gradi
   <div class="c-body"><p>Most kid tech is built around parent anxiety. You started by asking kids what they want, and it shows. ClayOS got me right away.</p></div>
 </section>
 
-<section class="c-sec" id="ideas">
-  <h2>A few ideas</h2>
-  <div class="c-body"><p>I don’t know what’s on your roadmap or what you need most right now. These are just ideas from the outside. I do pottery myself, so I named them after the stages of working clay, as a nod to ClayOS.</p></div>
-  <div class="fr-plan">
-      <div class="fr-col">
-        <div class="fr-stage"><img src="/images/clay-wedging.webp" width="640" height="640" alt="" loading="lazy"><p><span>First 3 months</span><b>Wedging</b><i>Getting the air out before you shape anything.</i></p></div>
-        <div class="fr-cell"><p class="fr-track">Design</p><p>I’ll learn the Freckle phone inside and out, as a parent and as a kid, and fix the parts of the first week where families get stuck.</p></div>
-        <div class="fr-cell fr-cell--quiet"><p class="fr-track">Community</p><p>I’ll talk with the first families, find out what they love, and start a space where parents share tips and Quest ideas.</p></div>
-      </div>
-      <div class="fr-col">
-        <div class="fr-stage"><img src="/images/clay-wheel.webp" width="640" height="640" alt="" loading="lazy"><p><span>By month 6</span><b>On the Wheel</b><i>Shaping it.</i></p></div>
-        <div class="fr-cell"><p class="fr-track">Design</p><p>I’ll design unlocks that feel like a reward for kids and a Quest builder parents can use in seconds.</p></div>
-        <div class="fr-cell fr-cell--quiet"><p class="fr-track">Community</p><p>I’ll host local Quest days in parks where Freckle kids explore together and parents meet each other.</p></div>
-      </div>
-      <div class="fr-col">
-        <div class="fr-stage"><img src="/images/clay-kiln.webp" width="640" height="640" alt="" loading="lazy"><p><span>By month 12</span><b>Out of the Kiln</b><i>Finished and built to last.</i></p></div>
-        <div class="fr-cell"><p class="fr-track">Design</p><p>The Freckle phone grows with kids, so the experience has to grow with them too. I’ll help build a ClayOS design system that can, and give kids reasons to keep coming back, like seasonal Quests and sticker book collections.</p></div>
-        <div class="fr-cell fr-cell--quiet"><p class="fr-track">Community</p><p>I’ll grow a network of parent ambassadors who run Quest days in their own cities as Freckle launches more widely.</p></div>
-      </div>
-  </div>
-  <div class="fr-mock">
-    <h3>1. Sleepover mode</h3>
+<section class="c-sec" id="sleepover">
+  <div class="fr-mock fr-mock--top">
+    <h2>Sleepover mode</h2>
     <p class="fr-mock__text">When a kid stays at a friend’s house, the parent adds the friend’s mom or dad as a trusted contact for one night. The next morning, it turns off by itself. It solves a real problem in one screen.</p>
     <div class="fr-mock__row">
       <figure class="fr-screen" aria-label="Sketch of Sleepover mode in the parent app">
@@ -2806,10 +2788,31 @@ linear-gradient(90deg,transparent 47%,#fff 47% 53%,transparent 53%),linear-gradi
     </div>
     <p class="fr-mock__note">A quick sketch from the outside, not Freckle’s real screens.</p>
   </div>
+</section>
 
+<section class="c-sec" id="ideas">
+  <h2>A few ideas</h2>
+  <div class="c-body"><p>I don’t know what’s on your roadmap or what you need most right now. These are just ideas from the outside. I do pottery myself, so I named them after the stages of working clay, as a nod to ClayOS.</p></div>
+  <div class="fr-plan">
+      <div class="fr-col">
+        <div class="fr-stage"><img src="/images/clay-wedging.webp" width="640" height="640" alt="" loading="lazy"><p><span>First 3 months</span><b>Wedging</b><i>Getting the air out before you shape anything.</i></p></div>
+        <div class="fr-cell"><p class="fr-track">Design</p><p>I’ll learn the Freckle phone inside and out, as a parent and as a kid, and fix the parts of the first week where families get stuck.</p></div>
+        <div class="fr-cell fr-cell--quiet"><p class="fr-track">Community</p><p>I’ll talk with the first families, find out what they love, and start a space where parents share tips and Quest ideas.</p></div>
+      </div>
+      <div class="fr-col">
+        <div class="fr-stage"><img src="/images/clay-wheel.webp" width="640" height="640" alt="" loading="lazy"><p><span>By month 6</span><b>On the Wheel</b><i>Shaping it.</i></p></div>
+        <div class="fr-cell"><p class="fr-track">Design</p><p>I’ll design unlocks that feel like a reward for kids and a Quest builder parents can use in seconds.</p></div>
+        <div class="fr-cell fr-cell--quiet"><p class="fr-track">Community</p><p>I’ll host local Quest days in parks where Freckle kids explore together and parents meet each other.</p></div>
+      </div>
+      <div class="fr-col">
+        <div class="fr-stage"><img src="/images/clay-kiln.webp" width="640" height="640" alt="" loading="lazy"><p><span>By month 12</span><b>Out of the Kiln</b><i>Finished and built to last.</i></p></div>
+        <div class="fr-cell"><p class="fr-track">Design</p><p>The Freckle phone grows with kids, so the experience has to grow with them too. I’ll help build a ClayOS design system that can, and give kids reasons to keep coming back, like seasonal Quests and sticker book collections.</p></div>
+        <div class="fr-cell fr-cell--quiet"><p class="fr-track">Community</p><p>I’ll grow a network of parent ambassadors who run Quest days in their own cities as Freckle launches more widely.</p></div>
+      </div>
+  </div>
   <div class="fr-ideas3 fr-ideas2">
-    <div class="fr-cell"><p class="fr-hire-t">2. Freckle Yearbook</p><p>At the end of the year, all of a kid’s finds and adventures get turned into a printed book. It’s something families keep forever, and it’s a way for Freckle to sell something without ads.</p></div>
-    <div class="fr-cell"><p class="fr-hire-t">3. “I made it”</p><p>When the kid gets somewhere, they tap once, and the parent gets “Made it to Jake’s.” It’s the smallest of these and the easiest to build.</p></div>
+    <div class="fr-cell"><p class="fr-hire-t">Freckle Yearbook</p><p>At the end of the year, all of a kid’s finds and adventures get turned into a printed book. It’s something families keep forever, and it’s a way to earn more from families who already love it.</p></div>
+    <div class="fr-cell"><p class="fr-hire-t">“I made it”</p><p>When the kid gets somewhere, they tap once, and the parent gets “Made it to Jake’s.” It’s the smallest of these and the easiest to build.</p></div>
   </div>
 
   <details class="fr-moreideas">

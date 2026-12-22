@@ -104,7 +104,7 @@ Shaping it.
 Finished and built to last.
 
 ## mock label
-1. Sleepover mode
+Sleepover mode
 
 ## mock text
 When a kid stays at a friend’s house, the parent adds the friend’s mom or dad as a trusted contact for one night. The next morning, it turns off by itself. It solves a real problem in one screen.
@@ -113,13 +113,13 @@ When a kid stays at a friend’s house, the parent adds the friend’s mom or da
 A quick sketch from the outside, not Freckle’s real screens.
 
 ## idea 3 title
-2. Freckle Yearbook
+Freckle Yearbook
 
 ## idea 3 text
-At the end of the year, all of a kid’s finds and adventures get turned into a printed book. It’s something families keep forever, and it’s a way for Freckle to sell something without ads.
+At the end of the year, all of a kid’s finds and adventures get turned into a printed book. It’s something families keep forever, and it’s a way to earn more from families who already love it.
 
 ## idea 4 title
-3. “I made it”
+“I made it”
 
 ## idea 4 text
 When the kid gets somewhere, they tap once, and the parent gets “Made it to Jake’s.” It’s the smallest of these and the easiest to build.
