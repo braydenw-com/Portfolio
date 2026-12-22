@@ -2589,6 +2589,12 @@ body[data-read="quick"] .c-vis :is(.c-body,.c-quote){display:none}
 /* Fade each clay image into its card so no edge shows. */
 .fr-stage img{-webkit-mask-image:linear-gradient(#000 80%,transparent);mask-image:linear-gradient(#000 80%,transparent)}
 .fr-hero img{-webkit-mask-image:linear-gradient(to right,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(to right,transparent,#000 12%,#000 88%,transparent)}
+.fr-hire{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(.6rem,1.1vw,1rem);margin-top:clamp(1.2rem,2.5vw,2rem)}
+.fr-hire .fr-cell{padding:clamp(1.2rem,2.2vw,1.8rem)}
+.fr-hire-t{font-family:var(--g-serif);font-weight:600;font-size:clamp(1.15rem,1.6vw,1.35rem);letter-spacing:-.015em;margin-bottom:.5rem!important}
+.fr-hire .fr-cell p:not(.fr-hire-t){color:var(--h-soft)}
+.fr-hire a{color:var(--blue)}
+@media (max-width:760px){.fr-hire{grid-template-columns:1fr}}
 
 </style>
 </head>
@@ -2668,6 +2674,16 @@ body[data-read="quick"] .c-vis :is(.c-body,.c-quote){display:none}
       <div class="n-btns"><a class="n-btn" href="https://cal.com/braydenwisniewski/chat" target="_blank" rel="noopener">Schedule a call</a></div>
     </div>
   </details>
+</section>
+
+<section class="c-sec" id="hire">
+  <h2>Why hire me</h2>
+  <div class="fr-hire">
+    <div class="fr-cell"><p class="fr-hire-t">I test with real people</p><p>On <a href="/slack">Slack</a>, I led the project and ran the usability tests. Two everyday tasks failed for most people, and two small changes took them from 3/8 and 2/8 to 8/8.</p></div>
+    <div class="fr-cell"><p class="fr-hire-t">I ship fast</p><p>At <a href="/ibm">IBM</a>, my manager asked for a redesign of IBM Support pages at 4 PM on a Thursday. I presented at 10 AM Friday, and the pages are live on ibm.com.</p></div>
+    <div class="fr-cell"><p class="fr-hire-t">I build what I design</p><p>For <a href="/presents">Presents</a>, I built the iOS app in Swift, with a Supabase backend, in four days.</p></div>
+    <div class="fr-cell"><p class="fr-hire-t">I’ve designed for phone habits</p><p>On <a href="/opal">Opal</a>, I led research with 30 students and designed the Tap Sticker scanning. Students didn’t want stricter blocking, which is the same idea Freckle is built on. It won an Indigo Design Award.</p></div>
+  </div>
 </section>
 
 <section class="c-sec c-sec--end" id="help">

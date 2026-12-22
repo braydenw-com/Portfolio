@@ -86,3 +86,30 @@ More ideas
 
 ## more ideas text
 I have a lot more ideas, for kids, parents, families and growth. I’d love to share all of them. Let’s schedule a call.
+
+## hire label
+Why hire me
+
+## hire 1 title
+I test with real people
+
+## hire 1 text
+On [Slack](/slack), I led the project and ran the usability tests. Two everyday tasks failed for most people, and two small changes took them from 3/8 and 2/8 to 8/8.
+
+## hire 2 title
+I ship fast
+
+## hire 2 text
+At [IBM](/ibm), my manager asked for a redesign of IBM Support pages at 4 PM on a Thursday. I presented at 10 AM Friday, and the pages are live on ibm.com.
+
+## hire 3 title
+I build what I design
+
+## hire 3 text
+For [Presents](/presents), I built the iOS app in Swift, with a Supabase backend, in four days.
+
+## hire 4 title
+I’ve designed for phone habits
+
+## hire 4 text
+On [Opal](/opal), I led research with 30 students and designed the Tap Sticker scanning. Students didn’t want stricter blocking, which is the same idea Freckle is built on. It won an Indigo Design Award.

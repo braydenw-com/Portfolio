@@ -2590,6 +2590,12 @@ body[data-read="quick"] .c-vis :is(.c-body,.c-quote){display:none}
 /* Fade each clay image into its card so no edge shows. */
 .fr-stage img{-webkit-mask-image:linear-gradient(#000 80%,transparent);mask-image:linear-gradient(#000 80%,transparent)}
 .fr-hero img{-webkit-mask-image:linear-gradient(to right,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(to right,transparent,#000 12%,#000 88%,transparent)}
+.fr-hire{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(.6rem,1.1vw,1rem);margin-top:clamp(1.2rem,2.5vw,2rem)}
+.fr-hire .fr-cell{padding:clamp(1.2rem,2.2vw,1.8rem)}
+.fr-hire-t{font-family:var(--g-serif);font-weight:600;font-size:clamp(1.15rem,1.6vw,1.35rem);letter-spacing:-.015em;margin-bottom:.5rem!important}
+.fr-hire .fr-cell p:not(.fr-hire-t){color:var(--h-soft)}
+.fr-hire a{color:var(--blue)}
+@media (max-width:760px){.fr-hire{grid-template-columns:1fr}}
 
 </style>
 </head>
