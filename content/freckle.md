@@ -85,9 +85,6 @@ I have a lot more ideas, for kids, parents, families and growth. I’d love to s
 ## resume label
 My résumé
 
-## resume text
-Everything on one page: SCAD, IBM, SCADpro, and the awards.
-
 ## stage 1 sub
 Getting the air out before you shape anything.
 
