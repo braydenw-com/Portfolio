@@ -10,7 +10,7 @@ You build with clay. So do I.
 I’m a UX designer finishing at SCAD in March, and I do ceramics on the side, so ClayOS got me right away. Most kid tech is built around parent anxiety. Freckle is built around kids, and that’s the kind of product I want to spend my time on.
 
 ## ideas label
-A few ideas
+My first year, in clay
 
 ## ideas paragraph
 I don’t know what’s on your roadmap or what you need most right now. These are just ideas from the outside, named after the stages of working clay as a nod to ClayOS.
