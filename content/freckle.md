@@ -43,7 +43,7 @@ Out of the Kiln
 Design
 
 ## design 1
-I’ll learn Freckle inside and out, as a parent and as a kid, and fix the parts of the first week where families get stuck.
+I’ll learn the Freckle phone inside and out, as a parent and as a kid, and fix the parts of the first week where families get stuck.
 
 ## design 2
 I’ll design unlocks that feel like a reward for kids and a Quest builder parents can use in seconds.
