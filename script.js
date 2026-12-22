@@ -745,9 +745,104 @@
   cv.addEventListener('touchstart',function(e){e.preventDefault()},{passive:false});
 })();
 
-/* About "Now" flip card: tap or Enter toggles it. */
-document.querySelectorAll('[data-flip]').forEach(function(c){
-  function t(){c.classList.toggle('is-flipped');}
-  c.addEventListener('click',t);
-  c.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();t();}});
-});
+/* Case studies: Quick read hides the process; Full story shows everything. */
+(function(){
+  var b=document.querySelectorAll('.c-read button');
+  if(!b.length)return;
+  function set(m,save){
+    document.body.setAttribute('data-read',m);
+    b.forEach(function(x){x.setAttribute('aria-pressed',String(x.dataset.read===m))});
+    if(save)try{localStorage.setItem('read',m)}catch(e){}
+  }
+  var s;try{s=localStorage.getItem('read')}catch(e){}
+  set(s==='quick'?'quick':'full');
+  b.forEach(function(x){x.addEventListener('click',function(){set(x.dataset.read,true)})});
+})();
+
+/* IBM Db2 timeline: steps fade in as they scroll into view. */
+(function(){
+  var s=document.querySelectorAll('.c-tl__step');
+  if(!s.length||!('IntersectionObserver' in window))return;
+  document.body.classList.add('js-tl');
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('is-in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -10% 0px'});
+  s.forEach(function(x){io.observe(x)});
+})();
+
+/* Nest design system: live, connected components. */
+(function(){
+  var d=document.querySelector('.nds-dial');
+  if(d){
+    var min=+d.dataset.min,max=+d.dataset.max,val=+d.dataset.val,cool=false,cx=100,cy=100,r=77,a0=135,sweep=270,lo=60,hi=85;
+    var fill=d.querySelector('.nds-dial__fill'),knob=d.querySelector('.nds-dial__knob'),mn=d.querySelector('.nds-dial__min'),
+        num=d.querySelector('.nds-dial__num'),note=d.querySelector('.nds-dial__note'),mode=d.querySelector('.nds-dial__mode'),
+        spec=d.closest('.nds-spec'),hac=spec.querySelector('.nds-hac');
+    function pt(t){var a=(a0+sweep*t)*Math.PI/180;return [cx+r*Math.cos(a),cy+r*Math.sin(a)]}
+    function draw(msg){
+      var tmin=(min-lo)/(hi-lo),tv=(val-lo)/(hi-lo),p0=pt(tmin),p1=pt(tv),large=(tv-tmin)*sweep>180?1:0;
+      fill.setAttribute('d','M'+p0[0]+' '+p0[1]+' A'+r+' '+r+' 0 '+large+' 1 '+p1[0]+' '+p1[1]);
+      mn.setAttribute('transform','translate('+p0[0]+' '+p0[1]+')');
+      knob.setAttribute('transform','translate('+p1[0]+' '+p1[1]+')');
+      knob.querySelector('text').textContent=val;num.textContent=val;
+      note.textContent=msg||'IN 1+ HR';
+      d.setAttribute('aria-valuenow',val);d.setAttribute('aria-valuetext',val+' degrees, '+(cool?'cooling':'heating'));
+    }
+    function set(v){var c=Math.max(min,Math.min(max,v));var hit=c!==v||c===min||c===max;val=c;draw(hit?'TEAM RANGE '+min+'–'+max:'')}
+    spec.querySelectorAll('[data-step]').forEach(function(b){b.addEventListener('click',function(){set(val+(+b.dataset.step))})});
+    hac.addEventListener('click',function(){cool=!cool;spec.classList.toggle('is-cool',cool);mode.textContent=cool?'❄︎':'🔥';
+      hac.setAttribute('aria-pressed',String(cool));hac.setAttribute('aria-label',cool?'Switch to heating':'Switch to cooling');draw()});
+    d.addEventListener('keydown',function(e){var k=e.key;if(k==='ArrowUp'||k==='ArrowRight'){set(val+1);e.preventDefault()}else if(k==='ArrowDown'||k==='ArrowLeft'){set(val-1);e.preventDefault()}else if(k==='Home'){set(min);e.preventDefault()}else if(k==='End'){set(max);e.preventDefault()}});
+    function fromPointer(e){var b=d.getBoundingClientRect(),x=e.clientX-b.left-b.width/2,y=e.clientY-b.top-b.height/2;
+      var a=Math.atan2(y,x)*180/Math.PI;a=(a-a0+720)%360;if(a>sweep)a=a>sweep+45?0:sweep;set(Math.round(lo+(hi-lo)*a/sweep))}
+    var drag=false;
+    d.addEventListener('pointerdown',function(e){drag=true;d.setPointerCapture(e.pointerId);fromPointer(e)});
+    d.addEventListener('pointermove',function(e){if(drag)fromPointer(e)});
+    d.addEventListener('pointerup',function(){drag=false});
+    draw();
+  }
+  document.querySelectorAll('.nds-track').forEach(function(t){
+    var mn=+t.dataset.min,mx=+t.dataset.max,v=+t.dataset.val,drag=false,
+        out=t.parentNode.querySelector('.nds-vs__v'),card=document.querySelector('[data-out="'+t.dataset.pref+'"]');
+    function set(n){v=Math.max(mn,Math.min(mx,Math.round(n)));t.style.setProperty('--p',((v-mn)/(mx-mn)*100)+'%');
+      t.setAttribute('aria-valuenow',v);out.textContent=v+'°';if(card)card.textContent=v}
+    function at(e){var r=t.getBoundingClientRect();set(mn+(r.bottom-e.clientY)/r.height*(mx-mn))}
+    t.addEventListener('pointerdown',function(e){drag=true;t.setPointerCapture(e.pointerId);at(e)});
+    t.addEventListener('pointermove',function(e){if(drag)at(e)});
+    t.addEventListener('pointerup',function(){drag=false});
+    t.addEventListener('keydown',function(e){var d={ArrowUp:1,ArrowRight:1,ArrowDown:-1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();set(v+d)}});
+    set(v);
+  });
+  document.querySelectorAll('.nds-toggle,.nds-days').forEach(function(g){
+    g.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;
+      g.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',String(x===b))});
+      if(g.classList.contains('nds-toggle')){var away=b.textContent.trim()==='Away',c=g.closest('.nds-comps');c.classList.toggle('is-away',away);
+        var f=c.querySelector('.nds-faces');if(f)f.setAttribute('aria-label',away?'2 people and 2 more':'3 people and 2 more')}
+    });
+  });
+})();
+
+/* Recruiter view: one-screen summary on the homepage; case studies open in Quick read. */
+(function(){
+  var on;try{on=localStorage.getItem('mode')==='recruiter'}catch(e){}
+  var t=document.querySelectorAll('[data-rv]'),p=document.getElementById('rv');
+  function set(v,save){
+    on=v;if(v)document.body.setAttribute('data-mode','recruiter');else document.body.removeAttribute('data-mode');
+    if(p)p.hidden=!v;
+    t.forEach(function(x){x.setAttribute('aria-pressed',String(v))});
+    if(save)try{localStorage.setItem('mode',v?'recruiter':'');if(v)localStorage.setItem('read','quick')}catch(e){}
+  }
+  set(!!on);
+  if(on&&document.querySelector('.c-read')){var q=document.querySelector('.c-read [data-read="quick"]');if(q&&document.body.getAttribute('data-read')!=='quick')q.click()}
+  t.forEach(function(x){x.addEventListener('click',function(){set(!on,true);if(on)scrollTo(0,0)})});
+})();
+
+/* Case studies: progress bar from the top of the story to the end of the reflections. */
+(function(){
+  if(!document.querySelector('.c-read'))return;
+  var end=document.getElementById('takeaway'),bar=document.createElement('div');
+  bar.className='c-prog';bar.setAttribute('aria-hidden','true');bar.innerHTML='<i></i>';document.body.appendChild(bar);
+  var i=bar.firstChild,t=false;
+  function up(){t=false;var stop=end?end.getBoundingClientRect().bottom+scrollY-innerHeight:document.body.scrollHeight-innerHeight;
+    var p=stop>0?Math.min(1,Math.max(0,scrollY/stop)):1;i.style.setProperty('--p',p)}
+  addEventListener('scroll',function(){if(!t){t=true;requestAnimationFrame(up)}},{passive:true});
+  addEventListener('resize',up);document.addEventListener('click',function(){setTimeout(up,50)});up();
+})();

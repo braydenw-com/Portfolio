@@ -11,7 +11,7 @@
 Making Slack’s hidden state visible
 
 ## intro summary
-As research lead on a team of three, I studied where everyday Slack tasks break down. Two of them failed for most people, and two small changes to language and system state took success from 3/8 and 2/8 to 8/8.
+On a team of three, I led the project and ran the usability tests to find where everyday Slack tasks break down. Two of them failed for most people, and two small changes to language and system state took success from 3/8 and 2/8 to 8/8.
 
 ## intro fact 1 name
 Role
@@ -76,11 +76,9 @@ found a saved message
 ## opportunity stat 2 meaning
 managed their notifications
 
-## did saved messages label
-What I did · Saved messages
 
 ## did saved messages heading
-The concept wasn’t the problem. The language was.
+Say who can see it: Save for Me, Pin for Everyone.
 
 ## did saved messages paragraph
 Saved, Pinned, and Later all sounded alike, and none said who could see what. We renamed the actions around ownership: Save for Me, Pin for Everyone.
@@ -100,11 +98,9 @@ Participant
 ## did saved messages result note
 in unmoderated testing
 
-## did notifications label
-What I did · Notifications
 
 ## did notifications heading
-Showing people what Slack will notify them about.
+Show what’s on: one place for notifications.
 
 ## did notifications paragraph
 Notification controls were spread across menus, with no sign of what was already on. We added a persistent status and put every control in one place.
@@ -133,9 +129,6 @@ Fix the words before adding features.
 ## decision paragraph
 Both problems could have been answered with something new: another panel, another menu. We kept Slack’s features and changed what they say and show instead, renaming actions around who can see them and showing what’s already on. It’s a smaller change to point to, but it went straight at what tripped people up.
 
-## how summary
-See the full process
-
 ## how review heading
 The heuristic review
 
@@ -152,7 +145,7 @@ We tested twice, with different people each time.
 Round 1: 8 people, moderated
 
 ## how rounds 1 text
-We watched people try everyday tasks. Only 3 found a saved message, and 2 managed their notifications.
+We recruited people from online groups and watched them try everyday tasks. Only 3 found a saved message, and 2 managed their notifications.
 
 ## how rounds 2 title
 Round 2: 8 new people, unmoderated
@@ -164,13 +157,13 @@ We ran the redesign on UserTesting with no researcher in the room. All 8 finishe
 Keep in mind
 
 ## how limits text
-Eight people per round is a small study. The numbers show a clear direction, not a statistical result, and the quotes explain why the changes worked.
+Eight people per round is a small study. Round 1 was moderated on Slack itself, and round 2 was unmoderated on our prototype, so it isn’t a perfect comparison. The numbers show a clear direction, not a statistical result, and the quotes explain why the changes worked.
 
 ## result label
-The result
+Impact
 
 ## result heading
-Most of the fix was wording and visibility, not new features.
+3/8 and 2/8 became 8/8.
 
 ## result paragraph
 We validated both changes with 8 new people on UserTesting, with no researcher in the room. The same failures didn’t come back.
@@ -186,3 +179,84 @@ Our heuristic review told us where to look. Only watching people get stuck showe
 
 ## more label
 View more
+
+## glance label
+At a glance
+
+## glance 1 number
+8/8
+
+## glance 1 meaning
+found a saved message after the redesign, up from 3/8
+
+## glance 2 number
+8/8
+
+## glance 2 meaning
+managed their notifications after the redesign, up from 2/8
+
+## glance 3 number
+20
+
+## glance 3 meaning
+everyday Slack workflows reviewed against Nielsen’s heuristics
+
+## moments label
+Key moments
+
+## moments heading
+Research first, then two small changes.
+
+## moment 1 number
+20
+
+## moment 1 text
+heuristic reviews of everyday Slack workflows
+
+## moment 2 number
+8
+
+## moment 2 text
+moderated tests of the current product
+
+## moment 3 number
+8
+
+## moment 3 text
+unmoderated tests of the redesign, with new people
+
+## photos label
+Before and after
+
+## photo 1 caption
+**Before**Saved, Pinned, and Later
+
+## photo 2 caption
+**After**Save for Me, Pin for Everyone
+
+## photo 3 caption
+**Before**Notification controls across menus
+
+## photo 4 caption
+**After**Every control in one place, with a status
+
+## outcomes label
+Redesign outcomes
+
+## reflection 1 title
+Watch people before deciding what to fix.
+
+## reflection 1 text
+The heuristic review told us where to look. Watching people get stuck told us why.
+
+## reflection 2 title
+People think they finished when they didn’t.
+
+## reflection 2 text
+Most participants believed they’d completed tasks they had failed. Watch what people do, not what they say.
+
+## reflection 3 title
+Wording is design.
+
+## reflection 3 text
+Save for Me and Pin for Everyone fixed what a new feature wouldn’t have.

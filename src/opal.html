@@ -24,13 +24,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#ffffff">
-<title>Opal — Brayden Wisniewski</title>
-<meta name="description" content="Making focus feel a little easier: a focus app for students built from a 30-student survey and tested with 23 more. Indigo Design Award winner.">
+<title>Opal: Making Focus Feel Easier | Brayden Wisniewski</title>
+<meta name="description" content="Opal focus app case study: a calendar, Tap Stickers, and break suggestions for college students, built from a 30-student survey and tested with 7 more. Indigo Design Award winner.">
 
 <link rel="canonical" href="https://www.braydenw.com/opal">
 <meta property="og:url" content="https://www.braydenw.com/opal">
-<meta property="og:title" content="Opal — Product Design">
-<meta property="og:description" content="Making focus feel a little easier.">
+<meta property="og:title" content="Opal: Making focus feel a little easier">
+<meta property="og:description" content="New Opal features for students: plan, focus, and take breaks worth taking. Indigo Design Award.">
 <meta property="og:image" content="https://www.braydenw.com/images/og-opal.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -48,6 +48,20 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Open+Sans:ital,wght@0,300..700;1,300..600&family=Lato:wght@400;700;900&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Serif:wght@300;400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "name": "Opal: Making focus feel a little easier",
+  "description": "Opal focus app case study: a calendar, Tap Stickers, and break suggestions for college students, built from a 30-student survey and tested with 7 more. Indigo Design Award winner.",
+  "url": "https://www.braydenw.com/opal",
+  "author": {
+    "@type": "Person",
+    "name": "Brayden Wisniewski",
+    "url": "https://www.braydenw.com/"
+  }
+}
+</script>
 </head>
 <body class="no-js v2" data-page="opal">
 <script>document.body.classList.remove('no-js');</script>
@@ -69,7 +83,6 @@
   <div class="g-hello__body">
     <a class="g-mark g-mark--link" href="/"><span>{{ site/first name }}</span> <span>{{ site/last name }}</span></a>
     <p class="g-hey">{{ site/tagline }}</p>
-    <p class="g-focus">{{ site/focus }}</p>
     <div class="g-hello__row">
       <p>{{ site/status }}</p>
     </div>
@@ -80,7 +93,7 @@
   <a href="/">Home</a>
   <a href="/#work" aria-current="page">Work</a>
   <a href="/about">About</a>
-  <a href="/resume">Résumé</a>
+      <a href="/resume">Résumé</a>
   <a class="h-bar__wide" href="https://linkedin.com/in/braydenwisniewski" target="_blank" rel="noopener">LinkedIn</a>
   <a class="h-pill-nav__hi" href="mailto:brayden@braydenw.com">Say Hello</a>
 </nav>
@@ -92,7 +105,6 @@
   <figure class="c-cover c-cover--top c-cover--hero">
     <img class="hero-vid" src="/images/hero-opal-L.jpg" width="1920" height="1200" alt="Three Opal features: the calendar and to-do list, break suggestions, and Tap Stickers">
   </figure>
-  <img class="c-mark" src="/images/mark-opal.webp" width="384" height="384" alt="">
   <h1>{{ intro title }}</h1>
   <p class="c-sum">{{ intro summary }}</p>
 
@@ -100,13 +112,29 @@
     <div><dt>{{ intro fact 1 name }}</dt><dd>{{ intro fact 1 value }}</dd></div>
     <div><dt>{{ intro fact 2 name }}</dt><dd>{{ intro fact 2 value }}</dd></div>
     <div><dt>{{ intro fact 3 name }}</dt><dd>{{ intro fact 3 value }}</dd></div>
-    <div><dt>{{ intro fact 4 name }}</dt><dd>{{ intro fact 4 value }}</dd></div>
     <div><dt>{{ intro fact 5 name }}</dt><dd>{{ intro fact 5 value }}</dd></div>
   </dl>
-
-
-
+  <div class="c-read" role="group" aria-label="How much to read">
+    <button type="button" data-read="quick" aria-pressed="false">Quick read <small>2 min</small></button>
+    <button type="button" data-read="full" aria-pressed="true">Full story <small>3 min</small></button>
+  </div>
 </section>
+
+
+<!-- ═══ Quick read only: the short version, in its own words ═════════════ -->
+<section class="c-sec c-side c-qv" id="quick">
+  <p class="c-label">The short version</p>
+  <h2>Helping students put the phone down.</h2>
+  <div class="c-qv__body">
+    <p>Opal already blocks apps. In our survey of 30 students, 27 struggled with procrastination, and what they asked for wasn&rsquo;t more blocking. It was motivation, a plan, and better breaks.</p>
+    <p>Our team of three added those to Opal instead of starting a new app. I led the research and designed the Tap Sticker scanning. 7 students tested the calendar, stickers, and break suggestions.</p>
+  </div>
+  <div class="c-qv__hi">
+    <div><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8.5 13.5 7 22l5-3 5 3-1.5-8.5"/></svg><b>1 Gold &amp; 5 Silver</b><span>Indigo Design Awards, plus a European Product Design Award</span></div>
+    <div><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M2 21c0-4 3-6 7-6s7 2 7 6M19 8v6M16 11h6"/></svg><b>7 students tested it</b><span>And their feedback fixed the words, scanning, and first-time help</span></div>
+  </div>
+</section>
+
 
 <!-- ═══ Overview ═════════════════════════════════════════════════════════ -->
 <section class="c-sec" id="story">
@@ -115,10 +143,9 @@
   <div class="c-body">
     <p>{{ opportunity paragraph }}</p>
   </div>
-  <dl class="c-stats c-stats--3">
+  <dl class="c-stats c-stats--2">
     <div><dt>{{ opportunity stat 1 number }}</dt><dd>{{ opportunity stat 1 meaning }}</dd></div>
     <div><dt>{{ opportunity stat 2 number }}</dt><dd>{{ opportunity stat 2 meaning }}</dd></div>
-    <div><dt>{{ opportunity stat 3 number }}</dt><dd>{{ opportunity stat 3 meaning }}</dd></div>
   </dl>
 </section>
 
@@ -129,33 +156,13 @@
   <div class="c-body">
     <p>{{ decision paragraph }}</p>
   </div>
-  <details class="c-how">
-    <summary>{{ how summary }}</summary>
-    <div class="c-how__body">
-      <h3>{{ how research heading }}</h3>
-      <p>{{ how research text }}</p>
-      <h3>{{ how apps heading }}</h3>
-      <ul class="c-probs">
-        <li><b>{{ how app 1 title }}</b><span>{{ how app 1 text }}</span></li>
-        <li><b>{{ how app 2 title }}</b><span>{{ how app 2 text }}</span></li>
-        <li><b>{{ how app 3 title }}</b><span>{{ how app 3 text }}</span></li>
-      </ul>
-      <h3>{{ how testing heading }}</h3>
-      <p>{{ how testing text }}</p>
-      <ul class="c-probs">
-        <li><b>{{ how fix 1 title }}</b><span>{{ how fix 1 text }}</span></li>
-        <li><b>{{ how fix 2 title }}</b><span>{{ how fix 2 text }}</span></li>
-        <li><b>{{ how fix 3 title }}</b><span>{{ how fix 3 text }}</span></li>
-      </ul>
-    </div>
-  </details>
 </section>
 
+
 <!-- ═══ Design ═══════════════════════════════════════════════════════════ -->
-<section class="c-sec" id="design">
+<section class="c-sec c-vis" id="design">
   <p class="c-label">{{ made label }}</p>
   <h2>{{ made heading }}</h2>
-  <p class="c-hint">{{ zoom hint }}</p>
 
   <div class="c-feats">
     <figure class="c-feat">
@@ -176,20 +183,51 @@
   </div>
 </section>
 
+<!-- ═══ Key moments ═════════════════════════════════════════════════════ -->
+<section class="c-sec" id="moments">
+  <p class="c-label">{{ moments label }}</p>
+  <h2>{{ moments heading }}</h2>
+  <div class="c-body">
+    <p>{{ moments paragraph }}</p>
+  </div>
+  <ul class="c-probs">
+    <li><b>{{ how fix 1 title }}</b><span>{{ how fix 1 text }}</span></li>
+    <li><b>{{ how fix 2 title }}</b><span>{{ how fix 2 text }}</span></li>
+    <li><b>{{ how fix 3 title }}</b><span>{{ how fix 3 text }}</span></li>
+  </ul>
+</section>
+
+<!-- ═══ Impact ══════════════════════════════════════════════════════════ -->
+<section class="c-sec" id="impact">
+  <p class="c-label">{{ impact label }}</p>
+  <h2>{{ impact heading }}</h2>
+  <div class="c-body">
+    <p>{{ impact paragraph }}</p>
+    <p>{{ impact metrics heading }}</p>
+  </div>
+  <ul class="c-probs">
+    <li><b>Tap Sticker use</b><span>{{ metric 1 }}</span></li>
+    <li><b>Breaks taken</b><span>{{ metric 2 }}</span></li>
+    <li><b>Calendar use</b><span>{{ metric 3 }}</span></li>
+  </ul>
+</section>
+
 <!-- ═══ Takeaway ═════════════════════════════════════════════════════════ -->
 <section class="c-sec c-sec--end" id="takeaway">
   <p class="c-label">{{ learned label }}</p>
-  <h2>{{ learned heading }}</h2>
-  <div class="c-body">
-    <p>{{ learned paragraph }}</p>
-  </div>
+  <h2>What I’m taking into what’s next.</h2>
+  <ul class="c-probs c-refl">
+    <li><b>{{ reflection 1 title }}</b><span>{{ reflection 1 text }}</span></li>
+    <li><b>{{ reflection 2 title }}</b><span>{{ reflection 2 text }}</span></li>
+    <li><b>{{ reflection 3 title }}</b><span>{{ reflection 3 text }}</span></li>
+  </ul>
 </section>
 
 <!-- ═══ More work ════════════════════════════════════════════════════════ -->
 <section class="c-more">
   <p class="c-label">{{ more label }}</p>
   <div class="c-more__grid">
-      <!-- @card /presents -->
+      <!-- @card /nest -->
       <!-- @card /slack -->
   </div>
 </section>

@@ -11,7 +11,7 @@
 Making focus feel a little easier
 
 ## intro summary
-Opal already blocks distractions. With two teammates, I designed an expansion of the app around planning, motivation, and breaks worth taking, built from a 30-student survey and tested with 23 more.
+Opal already blocks distractions. On a team of three, we expanded it around planning, motivation, and breaks worth taking. I led the research, a survey of 30 students, and designed the Tap Sticker scanning.
 
 ## intro fact 1 name
 Role
@@ -29,7 +29,7 @@ Team
 Timeline
 
 ## intro fact 3 value
-10 weeks, 2025
+3 weeks, 2025
 
 ## intro fact 4 name
 Project
@@ -41,7 +41,7 @@ Expansion of the Opal app
 Recognition
 
 ## intro fact 5 value
-[Indigo Design Award](https://indigoaward.com/winners/11033)
+[Indigo Design Award](https://indigoaward.com/winners/11038)
 
 ## opportunity label
 The opportunity
@@ -79,9 +79,6 @@ Build on Opal instead of starting a new app.
 ## decision paragraph
 Students liked pieces of Forest, Finch, and Focus Friend, but no single app did it all. Rather than design one more focus app, we added planning, rewards, and better breaks to Opal, which already handled the blocking. It meant working inside an existing product instead of starting fresh, and it meant students wouldn’t need another app.
 
-## how summary
-See the full process
-
 ## how research heading
 The survey
 
@@ -113,7 +110,7 @@ Adds accountability.
 What testing changed
 
 ## how testing text
-We tested the designs with 23 students and fixed what tripped them up.
+We tested the designs with 7 students and fixed what tripped them up.
 
 ## how fix 1 title
 “Event” didn’t make sense
@@ -134,22 +131,22 @@ New users got lost
 We added help the first time someone meets a feature.
 
 ## made label
-What we made
+Redesign outcomes
 
 ## made heading
-Three new features for the whole cycle: plan, focus, step away.
+Three additions to Opal.
 
 ## made caption 1
-**Calendar**Classes, tasks, and to-dos live in one plan inside Opal, so deciding what to do and starting it happen in the same place.
+**Calendar**Classes, tasks, and to-dos live in one plan inside Opal. Students decide what to do and start it in the same place, instead of bouncing between a planner and a focus app.
 
 ## made caption 2
-**Tap Stickers**Collectible gem stickers you place around your space. Tap your phone on one and Opal starts that spot’s block, like Home.
+**Tap Stickers**Collectible gem stickers you place around your space. Tap your phone on one and Opal starts that spot’s block, so locking in is something you physically do.
 
 ## made caption 3
-**Break Suggestions**When you reach for a blocked app, Opal’s pause screen suggests something better to do: step outside, read, dance.
+**Break Suggestions**When you reach for a blocked app, Opal suggests something better to do: step outside, read, dance. Being told what to do instead makes stepping away easier.
 
 ## learned label
-What I learned
+Reflections
 
 ## learned heading
 Make the better choice the easier one.
@@ -160,5 +157,102 @@ The goal was to make putting the phone down feel better than picking it back up.
 ## more label
 View more
 
-## zoom hint
-Tap any screen to see it full size.
+## glance label
+At a glance
+
+## glance 1 number
+30
+
+## glance 1 meaning
+college students surveyed before we designed anything
+
+## glance 2 number
+7
+
+## glance 2 meaning
+students tested the designs, and we fixed what tripped them up
+
+## glance 3 number
+3
+
+## glance 3 meaning
+new features for the whole cycle: plan, focus, step away
+
+
+## moment 1 number
+30
+
+## moment 1 text
+students surveyed about how they study and what distracts them
+
+## moment 2 number
+3
+
+## moment 2 text
+apps compared: Forest, Finch, and Focus Friend
+
+## moment 3 number
+7
+
+## moment 3 text
+students in usability testing
+
+## photos label
+A closer look
+
+## photo 1 caption
+**Calendar**One plan inside Opal
+
+## photo 2 caption
+**Tap Stickers**Tap a sticker to start that spot’s block
+
+## photo 3 caption
+**Break Suggestions**Something better to do than scroll
+
+## moments label
+Key moments
+
+## moments heading
+Bringing it to the users.
+
+## moments paragraph
+We tested with 7 students. Testing didn’t just confirm what we’d made. It showed us where it still wasn’t clear.
+
+## impact label
+What happened next
+
+## impact heading
+We posted it. Opal answered.
+
+## impact paragraph
+We shared the project on LinkedIn, and Opal commented. That turned into two chats where we walked Opal’s PM through our findings and proposals.
+
+## impact metrics heading
+If it shipped, here’s what we’d track.
+
+## metric 1
+How many people start their blocks by tapping a sticker.
+
+## metric 2
+How often someone reaching for a blocked app takes a suggested break instead.
+
+## metric 3
+How many people plan in the calendar, and how they rate the new features.
+
+## reflection 1 title
+Ask before you assume.
+
+## reflection 1 text
+Students didn’t want stricter blocking. The survey pointed us to motivation and better breaks instead.
+
+## reflection 2 title
+Testing is for finding what’s unclear.
+
+## reflection 2 text
+7 students showed us “Event” made no sense and scanning needed guides. That’s where the design got better.
+
+## reflection 3 title
+Post the work.
+
+## reflection 3 text
+A LinkedIn post put our project in front of Opal’s PM.

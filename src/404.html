@@ -68,7 +68,6 @@
   <div class="g-hello__body">
     <a class="g-mark g-mark--link" href="/"><span>{{ site/first name }}</span> <span>{{ site/last name }}</span></a>
     <p class="g-hey">{{ site/tagline }}</p>
-    <p class="g-focus">{{ site/focus }}</p>
     <div class="g-hello__row">
       <p>{{ site/status }}</p>
     </div>
@@ -79,7 +78,7 @@
   <a href="/">Home</a>
   <a href="/#work">Work</a>
   <a href="/about">About</a>
-  <a href="/resume">Résumé</a>
+      <a href="/resume">Résumé</a>
   <a class="h-bar__wide" href="https://linkedin.com/in/braydenwisniewski" target="_blank" rel="noopener">LinkedIn</a>
   <a class="h-pill-nav__hi" href="mailto:brayden@braydenw.com">Say Hello</a>
 </nav>
@@ -88,7 +87,7 @@
 
 <section class="c-open nf" id="lost">
   <div class="bc" id="bagel-catch">
-    <p class="bc__score" aria-live="polite"><b id="bc-score">0</b> {{ game unit }} <span class="bc__best">· {{ game best }} <span id="bc-best">0</span></span></p>
+    <p class="bc__score" aria-live="polite"><b id="bc-score">0</b> {{ game unit }} <span class="bc__best">{{ game best }} <span id="bc-best">0</span></span></p>
     <canvas class="bc__canvas" id="bc-canvas" role="img" aria-label="Bagel Toss game. Click or tap to start, then hold the mouse button or your finger down and let go to toss a bagel onto the plate or the cream cheese."></canvas>
   </div>
   <p class="nf__code">404</p>

@@ -20,7 +20,7 @@ Holding up Config
 Now
 
 ## now text
-Mapping student engagement at SCAD’s career office, and working in ag tech for my capstone
+Mapping student engagement at SCAD’s career office
 
 ## asking label
 Asking
@@ -54,6 +54,33 @@ Adobe & Framer
 
 ## community 3 text
 Building design community for companies @ SCAD
+
+## process heading
+How I work.
+
+## process 1 title
+Zoom out first
+
+## process 1 text
+I learn the whole system before I design one piece of it. At IBM, learning Db2 first is how I found the user included AI agents.
+
+## process 2 title
+Watch people get stuck
+
+## process 2 text
+What people do beats what they say. In Slack testing, most people thought they’d finished tasks they had failed.
+
+## process 3 title
+Fix the simplest thing first
+
+## process 3 text
+Words and visible state before new features. Renaming two Slack actions took success from 3/8 to 8/8.
+
+## process 4 title
+Show it before it’s finished
+
+## process 4 text
+Playbacks and critiques shape the work. At IBM, every round, from 6 stakeholders to 24 people, changed it.
 
 ## life heading
 But design is only part of it.

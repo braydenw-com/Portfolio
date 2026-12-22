@@ -24,20 +24,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#ffffff">
-<title>Résumé — Brayden Wisniewski</title>
-<meta name="description" content="Résumé of Brayden Wisniewski: UX design at SCAD, graduating March 2027, and product design intern at IBM.">
+<title>Résumé | Brayden Wisniewski, Product Designer</title>
+<meta name="description" content="Brayden Wisniewski: product designer, UX at SCAD, graduating March 2027. Experience at IBM, Adobe, Framer, and SCADpro. Indigo and European Product Design Award winner.">
 
 <link rel="canonical" href="https://www.braydenw.com/resume">
 <meta property="og:url" content="https://www.braydenw.com/resume">
-<meta property="og:title" content="Résumé — Brayden Wisniewski">
-<meta property="og:description" content="Designer. People person. Kinda tall.">
-<meta property="og:type" content="website">
-<!-- Share card — never rendered on the page, only unfurled by
-     Messages, LinkedIn, Slack, and the like. -->
+<meta property="og:title" content="Résumé | Brayden Wisniewski">
+<meta property="og:description" content="Product designer. Experience at IBM, Adobe, Framer, and SCADpro.">
 <meta property="og:image" content="https://www.braydenw.com/images/og-card.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Brayden Wisniewski">
+<meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image">
 
 <link rel="icon" href="/favicon.ico" sizes="any">
@@ -48,11 +46,14 @@
 <link rel="preload" href="/fonts/SchibstedGrotesk-Variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Open+Sans:ital,wght@0,300..700;1,300..600&family=Lato:wght@400;700;900&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Serif:wght@300;400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body class="no-js v2" data-page="resume">
 <script>document.body.classList.remove('no-js');</script>
+
+<a class="skip" href="#idea">Skip to the résumé</a>
+<!-- @include icons -->
 
 <header class="g-hello">
   <div class="h-bar" id="h-bar">
@@ -68,7 +69,6 @@
   <div class="g-hello__body">
     <a class="g-mark g-mark--link" href="/"><span>{{ site/first name }}</span> <span>{{ site/last name }}</span></a>
     <p class="g-hey">{{ site/tagline }}</p>
-    <p class="g-focus">{{ site/focus }}</p>
     <div class="g-hello__row">
       <p>{{ site/status }}</p>
     </div>
@@ -84,42 +84,102 @@
   <a class="h-pill-nav__hi" href="mailto:brayden@braydenw.com">Say Hello</a>
 </nav>
 
-<main id="top" class="g-wrap">
-
-<section class="g-grid rs-grid" aria-label="Résumé">
-
-  <div class="g-p rs">
-    <div class="rs-top">
-      <h1 class="ab-h">{{ title }}</h1>
-      <p class="rs-contact">{{ contact }}</p>
-    </div>
-
-    <section class="rs-sec" aria-labelledby="rs-edu">
-      <h2 id="rs-edu">Education</h2>
-      <div class="rs-item">
-        <div class="rs-head"><b>{{ school }}</b><span class="ab-when">{{ school dates }}</span></div>
-        <p class="rs-sub">{{ degree }}</p>
-        <p>{{ honors }}</p>
-        <p>{{ awards }}</p>
-      </div>
-    </section>
-
-    <section class="rs-sec" aria-labelledby="rs-exp">
-      <h2 id="rs-exp">Experience</h2>
-      <div class="rs-item">
-        <div class="rs-head"><b>{{ ibm org }}</b><span class="ab-when">{{ ibm dates }}</span></div>
-        <p class="rs-sub">{{ ibm role }}</p>
-        <ul>
-          <li>{{ ibm 1 }}</li>
-          <li>{{ ibm 2 }}</li>
-          <li>{{ ibm 3 }}</li>
-        </ul>
-      </div>
-    </section>
-  </div>
-
+<main id="top" class="g-wrap cs">
+<!-- Résumé: from Brayden's LinkedIn. Edit the rows here. -->
+<section class="c-open">
+  <h1>Résumé</h1>
+  <p class="c-sum">Designer and builder who shipped pages to ibm.com and graduates from SCAD in March 2027.</p>
 </section>
 
+<section class="c-sec" id="education">
+  <h2>Education</h2>
+  <ul class="rs-list">
+    <li class="rs-co">
+      <span class="rs-icon" role="img" aria-label="SCAD"><span class="rs-icon__mark rs-icon__mark--scad" style="--logo:url(/images/logos/scad.png)"></span></span>
+      <div class="rs-co__body"><p class="rs-co__name">Savannah College of Art and Design</p><ul class="rs-roles"><li><span class="rs-role">UX Design</span><span class="rs-date">Graduating Mar 2027</span></li></ul></div>
+    </li>
+  </ul>
+</section>
+
+<section class="c-sec" id="idea">
+  <h2>Building product</h2>
+  <ul class="rs-list">
+    <li class="rs-co">
+      <span class="rs-icon" role="img" aria-label="SCAD"><span class="rs-icon__mark rs-icon__mark--scad" style="--logo:url(/images/logos/scad.png)"></span></span>
+      <div class="rs-co__body"><p class="rs-co__name">Savannah College of Art and Design<span class="rs-sub">Career &amp; Alumni Success</span></p><ul class="rs-roles"><li><span class="rs-role">Engagement Analyst</span><span class="rs-date">Apr 2026 – Now</span></li></ul></div>
+    </li>
+    <li class="rs-co">
+      <span class="rs-icon" role="img" aria-label="IBM"><span class="rs-icon__mark rs-icon__mark--ibm" style="--logo:url(/images/logos/ibm.svg)"></span></span>
+      <div class="rs-co__body"><p class="rs-co__name">IBM<span class="rs-sub">Austin, Texas</span></p><ul class="rs-roles"><li><span class="rs-role"><a href="/ibm">Design Intern</a></span><span class="rs-date">May – Aug 2026</span></li></ul></div>
+    </li>
+    <li class="rs-co">
+      <span class="rs-icon" role="img" aria-label="Deloitte"><span class="rs-icon__mark" style="--logo:url(/images/logos/deloitte.png);width:18px;height:18px"></span></span>
+      <div class="rs-co__body"><p class="rs-co__name">Deloitte<span class="rs-sub">SCADpro contract</span></p><ul class="rs-roles"><li><span class="rs-role">Project Manager</span><span class="rs-date">Feb – Apr 2026</span></li><li><span class="rs-role">Design &amp; Research Lead</span><span class="rs-date">Sep – Nov 2024</span></li></ul></div>
+    </li>
+    <li class="rs-co">
+      <span class="rs-icon" role="img" aria-label="Hartford HealthCare"><span class="rs-icon__mark" style="--logo:url(/images/logos/hhc.png);width:18px;height:18px"></span></span>
+      <div class="rs-co__body"><p class="rs-co__name">Hartford HealthCare<span class="rs-sub">SCADpro contract</span></p><ul class="rs-roles"><li><span class="rs-role">Project Manager</span><span class="rs-date">Sep – Nov 2025</span></li></ul></div>
+    </li>
+  </ul>
+</section>
+
+<section class="c-sec" id="community">
+  <h2>Building community</h2>
+  <ul class="rs-list">
+    <li class="rs-co">
+      <span class="rs-icon" role="img" aria-label="SCAD FLUX"><span class="rs-icon__mark rs-icon__mark--flux" style="--logo:url(/images/logos/flux.png)"></span></span>
+      <div class="rs-co__body"><p class="rs-co__name">SCAD FLUX</p><ul class="rs-roles"><li><span class="rs-role">Director of Partnerships</span><span class="rs-date">Mar 2026 – Now</span></li><li><span class="rs-role">Partnership Officer</span><span class="rs-date">Mar 2025 – Mar 2026</span></li></ul></div>
+    </li>
+    <li class="rs-co">
+      <span class="rs-icon" role="img" aria-label="SCAD"><span class="rs-icon__mark rs-icon__mark--scad" style="--logo:url(/images/logos/scad.png)"></span></span>
+      <div class="rs-co__body"><p class="rs-co__name">Savannah College of Art and Design<span class="rs-sub">Admission</span></p><ul class="rs-roles"><li><span class="rs-role">Ambassador</span><span class="rs-date">Jan 2024 – Now</span></li></ul></div>
+    </li>
+    <li class="rs-co">
+      <span class="rs-icon" role="img" aria-label="Framer"><span class="rs-icon__mark rs-icon__mark--framer" style="--logo:url(/images/logos/framer.svg)"></span></span>
+      <div class="rs-co__body"><p class="rs-co__name">Framer</p><ul class="rs-roles"><li><span class="rs-role">Campus Ambassador</span><span class="rs-date">Feb – Jun 2026</span></li></ul></div>
+    </li>
+    <li class="rs-co">
+      <span class="rs-icon" role="img" aria-label="Adobe"><span class="rs-icon__mark rs-icon__mark--adobe" style="--logo:url(/images/logos/adobe.png)"></span></span>
+      <div class="rs-co__body"><p class="rs-co__name">Adobe</p><ul class="rs-roles"><li><span class="rs-role">Campus Advocate</span><span class="rs-date">Jul 2024 – Feb 2026</span></li></ul></div>
+    </li>
+  </ul>
+</section>
+
+<section class="c-sec" id="awards">
+  <h2>Awards</h2>
+  <ul class="rs-list rs-list--flat rs-list--noicon">
+    <li class="rs-co"><div class="rs-co__body"><p class="rs-co__name"><a href="https://indigoaward.com/winners/11038" target="_blank" rel="noopener">Indigo Design Award</a></p><ul class="rs-roles"><li><span class="rs-role">1 Gold &amp; 5 Silver, Opal Expansion</span><span class="rs-date">Mar 2026</span></li></ul></div></li>
+    <li class="rs-co"><div class="rs-co__body"><p class="rs-co__name"><a href="https://www.productdesignaward.eu/winners/epda/2026/13226/" target="_blank" rel="noopener">European Product Design Award</a></p><ul class="rs-roles"><li><span class="rs-role">Winner, Interface Design / UX Product Design, Opal Expansion</span><span class="rs-date">2026</span></li></ul></div></li>
+    <li class="rs-co"><div class="rs-co__body"><p class="rs-co__name"><a href="https://www.indigoaward.com/winners/9540" target="_blank" rel="noopener">Indigo Design Award</a></p><ul class="rs-roles"><li><span class="rs-role">1 Gold, 6 Silver &amp; 1 Bronze, Nest Friendly and Cheerful</span><span class="rs-date">Mar 2025</span></li></ul></div></li>
+  </ul>
+</section>
+
+<section class="c-sec" id="skills">
+  <h2>Skills</h2>
+  <dl class="rs-skills">
+    <div class="rs-skill"><dt>Design &amp; research</dt><dd>User Research, Design Strategy, Prototyping, Design Systems, Journey Mapping, Systems Thinking, Data Analysis</dd></div>
+    <div class="rs-skill"><dt>Leadership</dt><dd>Project Management, Team Leadership, Partnership Development, Relationship Building, Public Speaking, Communication</dd></div>
+    <div class="rs-skill"><dt>Community</dt><dd>Community Building, Community Engagement, Community Outreach, Event Planning, Content Creation, Social Media Marketing</dd></div>
+    <div class="rs-skill"><dt>Tools</dt><dd>Figma, Framer, Swift, Supabase, UserTesting, Drupal</dd></div>
+    <div class="rs-skill"><dt>AI</dt><dd>Claude, Claude Code, IBM Bob</dd></div>
+  </dl>
+</section>
+
+<section class="c-sec" id="certs">
+  <h2>Certifications</h2>
+  <ul class="rs-list rs-list--flat">
+    <li class="rs-co"><span class="rs-icon" role="img" aria-label="IBM"><span class="rs-icon__mark rs-icon__mark--ibm" style="--logo:url(/images/logos/ibm.svg)"></span></span><div class="rs-co__body"><p class="rs-co__name">Enterprise Design Thinking Practitioner</p><ul class="rs-roles"><li><span class="rs-role">IBM</span><span class="rs-date">Jun 2026</span></li></ul></div></li>
+    <li class="rs-co"><span class="rs-icon" role="img" aria-label="Lextant"><span class="rs-icon__mark" style="--logo:url(/images/logos/lextant.png);width:20px;height:20px;border-radius:3px"></span></span><div class="rs-co__body"><p class="rs-co__name">Design Research &amp; Insight Translation</p><ul class="rs-roles"><li><span class="rs-role">Lextant</span><span class="rs-date">Jun 2025</span></li></ul></div></li>
+    <li class="rs-co"><span class="rs-icon" role="img" aria-label="SCAD"><span class="rs-icon__mark rs-icon__mark--scad" style="--logo:url(/images/logos/scad.png)"></span></span><div class="rs-co__body"><p class="rs-co__name">SCADamp: Advanced Certificate</p><ul class="rs-roles"><li><span class="rs-role">SCAD</span><span class="rs-date">Nov 2024</span></li></ul></div></li>
+    <li class="rs-co"><span class="rs-icon" role="img" aria-label="SCAD"><span class="rs-icon__mark rs-icon__mark--scad" style="--logo:url(/images/logos/scad.png)"></span></span><div class="rs-co__body"><p class="rs-co__name">SCADamp: Essentials Certificate</p><ul class="rs-roles"><li><span class="rs-role">SCAD</span><span class="rs-date">Nov 2024</span></li></ul></div></li>
+    <li class="rs-co"><span class="rs-icon" role="img" aria-label="Google"><span class="rs-icon__mark rs-icon__mark--google" style="--logo:url(/images/logos/google.svg)"></span></span><div class="rs-co__body"><p class="rs-co__name">Foundations of User Experience (UX) Design</p><ul class="rs-roles"><li><span class="rs-role">Google</span><span class="rs-date">Jan 2024</span></li></ul></div></li>
+  </ul>
+</section>
+
+<section class="c-sec c-sec--end" id="contact">
+  <h2>Contact</h2>
+  <p class="c-links"><a class="c-link" href="mailto:brayden@braydenw.com">brayden@braydenw.com</a> <a class="c-link" href="https://linkedin.com/in/braydenwisniewski" target="_blank" rel="noopener">LinkedIn</a></p>
+</section>
 </main>
 
 <!-- @include foot -->

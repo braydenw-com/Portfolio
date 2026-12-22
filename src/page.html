@@ -24,8 +24,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#ffffff">
-<title>Brayden Wisniewski</title>
-<meta name="description" content="Hey, I'm Brayden. Designer, people person, kinda tall. UX at SCAD, graduating 2027, and open to design roles.">
+<title>Brayden Wisniewski | Product Designer</title>
+<meta name="description" content="Brayden Wisniewski is a product designer studying UX at SCAD, graduating March 2027. Case studies from IBM, Opal, Slack, and Google Nest. Open to new-grad product design roles.">
 
 <link rel="canonical" href="https://www.braydenw.com/">
 <script type="application/ld+json">
@@ -34,7 +34,27 @@
   "@type": "Person",
   "name": "Brayden Wisniewski",
   "url": "https://www.braydenw.com/",
-  "description": "Designer. People person. Kinda tall.",
+  "image": "https://www.braydenw.com/images/brayden-headshot.jpg",
+  "jobTitle": "Product Designer",
+  "description": "Product designer, UX at SCAD, graduating March 2027. Open to new-grad product design roles.",
+  "email": "mailto:brayden@braydenw.com",
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "Savannah College of Art and Design"
+  },
+  "knowsAbout": [
+    "Product design",
+    "UX research",
+    "Design systems",
+    "Usability testing",
+    "Designing for AI agents",
+    "Prototyping"
+  ],
+  "award": [
+    "Indigo Design Award, Student Winner, 2026 (Opal Expansion)",
+    "European Product Design Award, Student Winner, 2026 (Opal Expansion)",
+    "Indigo Design Award, Student Winner, 2025 (Nest Friendly and Cheerful)"
+  ],
   "sameAs": [
     "https://linkedin.com/in/braydenwisniewski",
     "https://braydenwdesign.substack.com"
@@ -42,8 +62,8 @@
 }
 </script>
 <meta property="og:url" content="https://www.braydenw.com/">
-<meta property="og:title" content="Brayden Wisniewski">
-<meta property="og:description" content="Designer. People person. Kinda tall.">
+<meta property="og:title" content="Brayden Wisniewski | Product Designer">
+<meta property="og:description" content="Product designer. UX at SCAD, graduating March 2027. Work from IBM, Opal, Slack, and Google Nest.">
 <meta property="og:type" content="website">
 <!-- Share card — never rendered on the page, only unfurled by
      Messages, LinkedIn, Slack, and the like. -->
@@ -86,10 +106,10 @@
   <div class="g-hello__body">
     <h1 class="g-mark" id="g-mark"><span>{{ site/first name }}</span> <span>{{ site/last name }}</span></h1>
     <p class="g-hey">{{ site/tagline }}</p>
-    <p class="g-focus">{{ site/focus }}</p>
     <div class="g-hello__row">
       <p>{{ site/status }}</p>
     </div>
+    <button class="rv-toggle" type="button" aria-pressed="false" data-rv>Recruiter view</button>
   </div>
 </header>
 
@@ -97,21 +117,22 @@
   <a href="/" aria-current="page">Home</a>
   <a href="#work">Work</a>
   <a href="/about">About</a>
-  <a href="/resume">Résumé</a>
+      <a href="/resume">Résumé</a>
   <a class="h-bar__wide" href="https://linkedin.com/in/braydenwisniewski" target="_blank" rel="noopener">LinkedIn</a>
   <a class="h-pill-nav__hi" href="mailto:brayden@braydenw.com">Say Hello</a>
 </nav>
 
 <main id="top" class="g-wrap">
 
+
 <!-- ═══ The gallery: work, people, and life, in one grid ═══════════════════ -->
 <section class="g-grid" id="work" aria-label="Work and life">
 
-  <a class="g-p g-p--work g-a" href="/slack">
+  <a class="g-p g-p--work g-a" href="/ibm">
     <div class="g-p__media">
-    <img class="hero-vid" src="/images/hero-slack-L.jpg" width="1920" height="1200" alt="Brayden's redesigned Slack: notification settings behind, a message saved for later in front">
+    <img class="hero-vid" src="/images/hero-ibm-L.jpg" width="1920" height="1200" alt="IBM Platinum Experience and IBM Sovereign Support pages, the Sovereign page in front with its glass-block banner">
     </div>
-    <div class="g-p__cap"><h2>{{ slack card heading }}</h2><p>{{ slack card text }}</p><span class="g-pills"><span>{{ slack card tag 1 }}</span><span>{{ slack card tag 2 }}</span></span></div>
+    <div class="g-p__cap"><h2>{{ ibm card heading }}</h2><p>{{ ibm card text }}</p><span class="g-pills"><span>{{ ibm card tag 1 }}</span><span>{{ ibm card tag 2 }}</span></span></div>
   </a>
 
   <figure class="g-p g-p--quote g-b">
@@ -119,18 +140,11 @@
     <figcaption>{{ ibm quote 1 by }}</figcaption>
   </figure>
 
-  <a class="g-p g-p--work g-c" href="/opal">
+  <a class="g-p g-p--work g-e" href="/opal">
     <div class="g-p__media">
     <img class="hero-vid" src="/images/hero-opal-P.jpg" width="1280" height="1200" alt="Three Opal features: the calendar and to-do list, break suggestions, and Tap Stickers">
     </div>
     <div class="g-p__cap"><h2>{{ opal card heading }}</h2><p>{{ opal card text }}</p><span class="g-pills"><span>{{ opal card tag 1 }}</span><span>{{ opal card tag 2 }}</span></span></div>
-  </a>
-
-  <a class="g-p g-p--work g-pr" href="/presents">
-    <div class="g-p__media">
-    <img class="hero-vid" src="/images/hero-presents-P.jpg" width="1280" height="1200" alt="The Presents shuffle screen: a soft glow of color behind the five-dot mark, with a Shuffle button below">
-    </div>
-    <div class="g-p__cap"><h2>{{ presents card heading }}</h2><p>{{ presents card text }}</p><span class="g-pills"><span>{{ presents card tag 1 }}</span><span>{{ presents card tag 2 }}</span></span></div>
   </a>
 
   <figure class="g-p g-p--photo g-d ab-rot" data-rotate="hover">
@@ -142,13 +156,19 @@
     <figcaption>{{ photo ceramics caption }}</figcaption>
   </figure>
 
-  <a class="g-p g-p--work g-e" href="/ibm">
+  <a class="g-p g-p--work g-c" href="/slack">
     <div class="g-p__media">
-    <img class="hero-vid" src="/images/hero-ibm-P.jpg" width="1280" height="1200" alt="IBM Platinum Experience and IBM Sovereign Support pages, the Sovereign page in front with its glass-block banner">
+    <img class="hero-vid" src="/images/hero-slack-P.jpg" width="1280" height="1200" alt="Brayden's redesigned Slack: notification settings behind, a message saved for later in front">
     </div>
-    <div class="g-p__cap"><h2>{{ ibm card heading }}</h2><p>{{ ibm card text }}</p><span class="g-pills"><span>{{ ibm card tag 1 }}</span><span>{{ ibm card tag 2 }}</span></span></div>
+    <div class="g-p__cap"><h2>{{ slack card heading }}</h2><p>{{ slack card text }}</p><span class="g-pills"><span>{{ slack card tag 1 }}</span><span>{{ slack card tag 2 }}</span></span></div>
   </a>
 
+  <a class="g-p g-p--work g-pr" href="/nest">
+    <div class="g-p__media">
+    <img class="hero-vid" src="/images/nest-card.jpg" width="1280" height="1200" alt="The redesigned Nest app on three phones between two wall-mounted thermostats">
+    </div>
+    <div class="g-p__cap"><h2>{{ nest card heading }}</h2><p>{{ nest card text }}</p><span class="g-pills"><span>{{ nest card tag 1 }}</span><span>{{ nest card tag 2 }}</span></span></div>
+  </a>
   <div class="g-p g-p--loud g-f">
     <h2>{{ social heading }}</h2>
     <p>{{ social text }}</p>
@@ -190,9 +210,9 @@
     <div class="aw-wrap"><table class="aw">
       <thead><tr><th scope="col">Award</th><th scope="col">Project</th><th scope="col">Result</th><th scope="col">Year</th></tr></thead>
       <tbody>
-        <tr><th scope="row"><a href="https://www.indigoaward.com/winners/11038" target="_blank" rel="noopener">Indigo Design Award&nbsp;&#8599;</a></th><td>Opal Expansion</td><td>Student Winner</td><td>2026</td></tr>
-        <tr><th scope="row"><a href="https://www.productdesignaward.eu/winners/epda/2026/13226/" target="_blank" rel="noopener">European Product Design Award&nbsp;&#8599;</a></th><td>Opal Expansion</td><td>Student Winner</td><td>2026</td></tr>
-        <tr><th scope="row"><a href="https://www.indigoaward.com/winners/9540" target="_blank" rel="noopener">Indigo Design Award&nbsp;&#8599;</a></th><td>Nest Friendly and Cheerful</td><td>Student Winner</td><td>2025</td></tr>
+        <tr><th scope="row"><a href="https://www.indigoaward.com/winners/11038" target="_blank" rel="noopener">Indigo Design Award</a></th><td>Opal Expansion</td><td>Student Winner</td><td>2026</td></tr>
+        <tr><th scope="row"><a href="https://www.productdesignaward.eu/winners/epda/2026/13226/" target="_blank" rel="noopener">European Product Design Award</a></th><td>Opal Expansion</td><td>Student Winner</td><td>2026</td></tr>
+        <tr><th scope="row"><a href="https://www.indigoaward.com/winners/9540" target="_blank" rel="noopener">Indigo Design Award</a></th><td>Nest Friendly and Cheerful</td><td>Student Winner</td><td>2025</td></tr>
       </tbody>
     </table></div>
   </div>
@@ -200,10 +220,15 @@
   <div class="g-p g-p--hi g-l" id="hi">
     <h2>{{ chat heading }}</h2>
     <p>{{ chat text }}</p>
-    <div class="n-btns"><a class="n-btn n-btn--white" href="mailto:brayden@braydenw.com">brayden@braydenw.com</a></div>
+    <div class="n-btns"><a class="n-btn n-btn--white" href="mailto:brayden@braydenw.com">brayden@braydenw.com</a><a class="n-btn n-btn--ghost" href="https://linkedin.com/in/braydenwisniewski" target="_blank" rel="noopener">LinkedIn</a></div>
   </div>
 
 </section>
+<div class="g-p g-p--loud rv" id="rv" hidden>
+    <h2>My résumé</h2>
+    <p>Product designer, UX at SCAD, graduating March 2027. Open to new-grad product design roles.</p>
+    <div class="n-btns"><a class="n-btn" href="/resume">Résumé &rarr;</a><a class="n-btn n-btn--line" href="https://linkedin.com/in/braydenwisniewski" target="_blank" rel="noopener">LinkedIn &rarr;</a><a class="n-btn n-btn--line" href="mailto:brayden@braydenw.com">Email</a></div>
+  </div>
 
 </main>
 

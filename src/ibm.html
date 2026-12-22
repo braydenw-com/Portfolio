@@ -24,13 +24,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#ffffff">
-<title>Design at enterprise speed — Brayden Wisniewski</title>
-<meta name="description" content="Twelve weeks as a product design intern on IBM's Core Software Data Design team in Austin, Texas.">
+<title>IBM: Designing for People and AI Agents | Brayden Wisniewski</title>
+<meta name="description" content="Product design internship at IBM in Austin: a new Db2 offering for people and AI agents, 3 prototypes handed to the roadmap, and IBM Support pages redesigned and live on ibm.com.">
 
 <link rel="canonical" href="https://www.braydenw.com/ibm">
 <meta property="og:url" content="https://www.braydenw.com/ibm">
-<meta property="og:title" content="Design at enterprise speed — IBM">
-<meta property="og:description" content="A summer designing at enterprise scale.">
+<meta property="og:title" content="IBM: Designing for people and AI agents">
+<meta property="og:description" content="A new Db2 offering for people and AI agents, plus IBM Support pages now live on ibm.com.">
 <meta property="og:image" content="https://www.braydenw.com/images/og-ibm.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -48,6 +48,20 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Open+Sans:ital,wght@0,300..700;1,300..600&family=Lato:wght@400;700;900&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Serif:wght@300;400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "name": "IBM: Designing for people and AI agents",
+  "description": "Product design internship at IBM in Austin: a new Db2 offering for people and AI agents, 3 prototypes handed to the roadmap, and IBM Support pages redesigned and live on ibm.com.",
+  "url": "https://www.braydenw.com/ibm",
+  "author": {
+    "@type": "Person",
+    "name": "Brayden Wisniewski",
+    "url": "https://www.braydenw.com/"
+  }
+}
+</script>
 </head>
 <body class="no-js v2" data-page="ibm">
 <script>document.body.classList.remove('no-js');</script>
@@ -69,7 +83,6 @@
   <div class="g-hello__body">
     <a class="g-mark g-mark--link" href="/"><span>{{ site/first name }}</span> <span>{{ site/last name }}</span></a>
     <p class="g-hey">{{ site/tagline }}</p>
-    <p class="g-focus">{{ site/focus }}</p>
     <div class="g-hello__row">
       <p>{{ site/status }}</p>
     </div>
@@ -80,7 +93,7 @@
   <a href="/">Home</a>
   <a href="/#work" aria-current="page">Work</a>
   <a href="/about">About</a>
-  <a href="/resume">Résumé</a>
+      <a href="/resume">Résumé</a>
   <a class="h-bar__wide" href="https://linkedin.com/in/braydenwisniewski" target="_blank" rel="noopener">LinkedIn</a>
   <a class="h-pill-nav__hi" href="mailto:brayden@braydenw.com">Say Hello</a>
 </nav>
@@ -92,20 +105,36 @@
   <figure class="c-cover c-cover--top c-cover--hero">
     <img class="hero-vid" src="/images/hero-ibm-L.jpg" width="1920" height="1200" alt="IBM Platinum Experience and IBM Sovereign Support pages, the Sovereign page in front with its glass-block banner">
   </figure>
-  <img class="c-mark" src="/images/mark-ibm.webp" width="384" height="384" alt="">
   <h1>{{ intro title }}</h1>
   <p class="c-sum">{{ intro summary }}</p>
 
   <dl class="c-facts">
     <div><dt>{{ intro fact 1 name }}</dt><dd>{{ intro fact 1 value }}</dd></div>
     <div><dt>{{ intro fact 2 name }}</dt><dd>{{ intro fact 2 value }}</dd></div>
-    <div><dt>{{ intro fact 3 name }}</dt><dd>{{ intro fact 3 value }}</dd></div>
     <div><dt>{{ intro fact 4 name }}</dt><dd>{{ intro fact 4 value }}</dd></div>
+    <div><dt>{{ intro fact 5 name }}</dt><dd>{{ intro fact 5 value }}</dd></div>
   </dl>
-
-
-
+  <div class="c-read" role="group" aria-label="How much to read">
+    <button type="button" data-read="quick" aria-pressed="false">Quick read <small>2 min</small></button>
+    <button type="button" data-read="full" aria-pressed="true">Full story <small>3 min</small></button>
+  </div>
 </section>
+
+
+<!-- ═══ Quick read only: the short version, in its own words ═════════════ -->
+<section class="c-sec c-side c-qv" id="quick">
+  <p class="c-label">The short version</p>
+  <h2>A summer designing for people and AI agents.</h2>
+  <div class="c-qv__body">
+    <p>A new Db2 offering would be used by people and by AI agents, so the first question was who the user really is. I mapped Db2, talked with IBM teams, and ran a hills workshop with 6 stakeholders.</p>
+    <p>Then I built a small design system and 3 prototypes, one of them live. Near the end, I also redesigned two IBM Support pages, now live on ibm.com.</p>
+  </div>
+  <div class="c-qv__hi">
+    <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/></svg><b>3 prototypes</b><span>Handed to the roadmap at a playback to 24 people</span></div>
+    <div><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg><b>2 pages live</b><span>IBM Support pages, from Figma to ibm.com</span></div>
+  </div>
+</section>
+
 
 <!-- ═══ Db2 ══════════════════════════════════════════════════════════════ -->
 <section class="c-sec" id="story">
@@ -123,34 +152,35 @@
   </div>
 </section>
 
+<!-- ═══ Db2 work ═════════════════════════════════════════════════════════ -->
+<section class="c-sec c-tl" id="db2">
+  <div class="c-tl__intro">
+    <p class="c-label">{{ moments label }}</p>
+    <h2>{{ db2 heading }}</h2>
+  </div>
+  <ol class="c-tl__list">
+      <li class="c-tl__step"><div class="c-tl__head"><b>{{ db2 step 1 title }}</b></div><span>{{ db2 step 1 text }}</span></li>
+      <li class="c-tl__step"><div class="c-tl__head"><b>{{ db2 step 2 title }}</b></div><span>{{ db2 step 2 text }}</span></li>
+      <li class="c-tl__step"><div class="c-tl__head"><b>{{ db2 step 3 title }}</b><em class="c-tl__badge">{{ db2 step 3 badge }}</em></div><span>{{ db2 step 3 text }}</span></li>
+      <li class="c-tl__step"><div class="c-tl__head"><b>{{ db2 step 4 title }}</b></div><span>{{ db2 step 4 text }}</span></li>
+      <li class="c-tl__step"><div class="c-tl__head"><b>{{ db2 step 5 title }}</b><em class="c-tl__badge">{{ db2 step 5 badge }}</em></div><span>{{ db2 step 5 text }}</span></li>
+      <li class="c-tl__step"><div class="c-tl__head"><b>{{ db2 step 7 title }}</b><em class="c-tl__badge">{{ db2 step 7 badge }}</em></div><span>{{ db2 step 7 text }}</span></li>
+  </ol>
+</section>
+
 <!-- ═══ Support pages ════════════════════════════════════════════════════ -->
-<section class="c-sec" id="support">
-  <p class="c-label">{{ did ibm support pages label }}</p>
+<section class="c-sec c-side" id="support">
+  <p class="c-label">Side mission</p>
   <h2>{{ did ibm support pages heading }}</h2>
   <div class="c-body">
     <p>{{ did ibm support pages paragraph }}</p>
   </div>
-  <p class="c-jump"><span>{{ did ibm support pages timing from }}</span><i aria-hidden="true">&rarr;</i><b>{{ did ibm support pages timing to }}</b><small>{{ did ibm support pages timing note }}</small></p>
 
-  <figure class="c-cover c-cover--flat">
-    <img src="/images/ibm-sovereign-page.jpg" width="1800" height="1013" loading="lazy" alt="The redesigned IBM Sovereign Support page, live on ibm.com">
-  </figure>
+  <div class="c-gal c-gal--tight">
+    <figure class="c-feat c-feat--link"><a href="https://www.ibm.com/support/pages/ibm-platinum-support-offering" target="_blank" rel="noopener"><img src="/images/ibm-platinum-site.jpg" width="1657" height="932" loading="lazy" alt="The IBM Platinum Experience page on ibm.com: a serif headline, a Get started button, an isometric illustration of two people beside a glowing ring, and three benefits below"><figcaption>{{ photo 1 caption }}</figcaption></a></figure>
+    <figure class="c-feat c-feat--link"><a href="https://www.ibm.com/support/pages/sovereign-support" target="_blank" rel="noopener"><img src="/images/ibm-sovereign-site.jpg" width="1657" height="932" loading="lazy" alt="The IBM Sovereign Support page on ibm.com: a large headline over glassy blue blocks, and a Purpose-built sovereign support section below"><figcaption>{{ photo 2 caption }}</figcaption></a></figure>
+  </div>
 
-  <details class="c-how">
-    <summary>{{ how summary }}</summary>
-    <div class="c-how__body">
-      <h3>{{ how steps heading }}</h3>
-      <p>{{ how steps text }}</p>
-      <ul class="c-probs">
-        <li><b>{{ how steps 1 title }}</b><span>{{ how steps 1 text }}</span></li>
-        <li><b>{{ how steps 2 title }}</b><span>{{ how steps 2 text }}</span></li>
-        <li><b>{{ how steps 3 title }}</b><span>{{ how steps 3 text }}</span></li>
-        <li><b>{{ how steps 4 title }}</b><span>{{ how steps 4 text }}</span></li>
-      </ul>
-      <h3>{{ how private heading }}</h3>
-      <p>{{ how private text }}</p>
-    </div>
-  </details>
 
   <p class="c-label c-label--team">{{ team label }}</p>
   <div class="c-quotes">
@@ -158,16 +188,26 @@
     <blockquote class="c-quote"><span>{{ team quote 2 }}</span><cite>{{ team quote 2 by }}</cite></blockquote>
   </div>
 
-  <p class="c-links">{{ did ibm support pages links }}</p>
+</section>
+
+<!-- ═══ Impact ══════════════════════════════════════════════════════════ -->
+<section class="c-sec" id="impact">
+  <p class="c-label">{{ impact label }}</p>
+  <h2>{{ impact heading }}</h2>
+  <div class="c-body">
+    <p>{{ impact paragraph }}</p>
+  </div>
 </section>
 
 <!-- ═══ Takeaway ═════════════════════════════════════════════════════════ -->
 <section class="c-sec c-sec--end" id="takeaway">
-  <p class="c-label">{{ learned label }}</p>
-  <h2>{{ learned heading }}</h2>
-  <div class="c-body">
-    <p>{{ learned paragraph }}</p>
-  </div>
+  <p class="c-label">Reflections</p>
+  <h2>What I’m taking into what’s next.</h2>
+  <ul class="c-probs c-refl">
+    <li><b>{{ reflection 1 title }}</b><span>{{ reflection 1 text }}</span></li>
+    <li><b>{{ reflection 2 title }}</b><span>{{ reflection 2 text }}</span></li>
+    <li><b>{{ reflection 3 title }}</b><span>{{ reflection 3 text }}</span></li>
+  </ul>
 </section>
 
 <!-- ═══ More work ════════════════════════════════════════════════════════ -->
@@ -175,7 +215,7 @@
   <p class="c-label">{{ more label }}</p>
   <div class="c-more__grid">
       <!-- @card /opal -->
-      <!-- @card /presents -->
+      <!-- @card /nest -->
   </div>
 </section>
 
