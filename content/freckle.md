@@ -13,7 +13,7 @@ I’m a UX designer finishing at SCAD in March, and I do ceramics on the side. I
 Why Freckle
 
 ## why paragraph
-Most kid tech is built around parent anxiety. You started by asking kids what they want, and it shows. I’m also a big ceramics person, so ClayOS got me right away.
+Most kid tech is built around parent anxiety. You started by asking kids what they want, and it shows. ClayOS got me right away.
 
 ## ideas label
 A few ideas
