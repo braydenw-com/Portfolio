@@ -2295,6 +2295,10 @@ button.c-link{font:inherit;cursor:pointer;background:none}
 .fr-cta p{max-width:40ch;line-height:1.5;margin:0 0 .8rem;font-size:clamp(1.05rem,1.4vw,1.2rem)}
 .fr-more{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media (max-width:760px){.fr-plan,.fr-more{grid-template-columns:1fr}}
+/* Stage cards carry a grainy clay icon; the card matches the image's blue so they read as one. */
+.fr-stage{padding:0;overflow:hidden;background:#0f32fc;gap:0}
+.fr-stage img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover}
+.fr-stage p{margin:0;padding:0 1.3rem 1.1rem;display:flex;flex-direction:column;gap:.2rem}
 
 </style>
 </head>
