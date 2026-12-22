@@ -7,7 +7,7 @@
 You build with clay. So do I.
 
 ## intro summary
-I’m a UX designer finishing at SCAD. I shipped IBM Support pages to ibm.com overnight, built an iOS app in four days, and won 13 international design awards. I made this page because I want to be Freckle’s next hire.
+I’m a UX designer finishing at SCAD. I shipped IBM Support pages to ibm.com overnight, built an iOS app in four days, and won 14 international design awards. I made this page because I want to be Freckle’s next hire.
 
 ## why label
 Why Freckle
