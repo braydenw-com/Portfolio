@@ -19,7 +19,7 @@ Most kid tech is built around parent anxiety. You started by asking kids what th
 A few ideas
 
 ## ideas paragraph
-I don’t know what’s on your roadmap or what you need most right now. These are just ideas from the outside, named after the stages of working clay.
+I don’t know what’s on your roadmap or what you need most right now. These are just ideas from the outside. I do pottery myself, so I named them after the stages of working clay, as a nod to ClayOS.
 
 ## stage 1 time
 1 month
