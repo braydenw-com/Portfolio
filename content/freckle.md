@@ -70,7 +70,7 @@ Where can I help?
 I’m looking for a role. I can start part-time and remote now, and work in person starting in April.
 
 ## help paragraph 2
-I can design, build in code and make content. I’d love to hear what you’re working on and where an extra set of hands would actually be useful.
+I can design, build in code with help from Claude, and make content. I’d love to hear what you’re working on and where an extra set of hands would actually be useful.
 
 ## more label
 Some of my work
@@ -106,7 +106,7 @@ At [IBM](/ibm), my manager asked for a redesign of IBM Support pages at 4 PM on 
 I build what I design
 
 ## hire 3 text
-For [Presents](/presents), I built the iOS app in Swift, with a Supabase backend, in four days.
+For [Presents](/presents), I built the iOS app in Swift, with a Supabase backend, in four days, using Claude to help me build it.
 
 ## hire 4 title
 I’ve designed for phone habits
