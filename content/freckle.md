@@ -4,10 +4,10 @@
 -->
 
 ## intro title
-Hi Freckle team, I’m Brayden.
+You build with clay. So do I.
 
 ## intro summary
-I’m a UX designer finishing my degree at SCAD. I used to design at IBM. I made this page for you.
+I’m a UX designer finishing at SCAD, I do pottery, and I designed at IBM last summer. I made this page for you.
 
 ## why label
 Why Freckle
