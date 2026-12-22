@@ -104,28 +104,22 @@ Shaping it.
 Finished and built to last.
 
 ## mock label
-1. Quest builder, sketched
+1. Sleepover mode, sketched
 
 ## mock text
-A rough idea for the Quest builder and the unlock that follows. A parent picks a template, tweaks one thing and sends it in seconds. The kid gets a reward that feels earned.
+When a kid stays at a friend’s house, the parent adds the friend’s mom or dad as a trusted contact for one night. The next morning, it turns off by itself. It solves a real problem in one screen.
 
 ## mock note
 A quick sketch from the outside, not Freckle’s real screens.
 
-## idea 2 title
-2. Sleepover mode
-
-## idea 2 text
-When a kid stays at a friend’s house, the parent adds the friend’s mom or dad as a trusted contact for one night. The next morning, it turns off by itself. It solves a real problem in one screen.
-
 ## idea 3 title
-3. Freckle Yearbook
+2. Freckle Yearbook
 
 ## idea 3 text
 At the end of the year, all of a kid’s finds and adventures get turned into a printed book. It’s something families keep forever, and it’s a way for Freckle to sell something without ads.
 
 ## idea 4 title
-4. “I made it”
+3. “I made it”
 
 ## idea 4 text
 When the kid gets somewhere, they tap once, and the parent gets “Made it to Jake’s.” It’s the smallest of these and the easiest to build.

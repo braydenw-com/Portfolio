@@ -120,36 +120,32 @@
     <h3>{{ mock label }}</h3>
     <p class="fr-mock__text">{{ mock text }}</p>
     <div class="fr-mock__row">
-      <figure class="fr-screen" aria-label="Sketch of a parent's Quest builder">
+      <figure class="fr-screen" aria-label="Sketch of Sleepover mode in the parent app">
         <figcaption>Parent</figcaption>
-        <div class="fr-ph"><div class="fr-ph__bar"><span>9:41</span><i></i></div><div class="fr-ui">
-          <p class="fr-ui__top">New Quest</p>
-          <p class="fr-ui__h">Pick a start</p>
-          <div class="fr-ui__chips"><span class="on">Find 3 red leaves</span><span>Spot a dog</span><span>Build a fort</span><span>Draw a cloud</span></div>
-          <p class="fr-ui__h">Where</p>
-          <div class="fr-ui__seg"><span class="on">Park</span><span>Home</span><span>School</span></div>
-          <p class="fr-ui__h">Reward</p>
-          <div class="fr-ui__reward"><i></i>Leaf sticker</div>
-          <span class="fr-ui__send">Send to Maya</span>
-        </div></div>
+        <div class="fr-ph"><div class="fr-ph__screen"><div class="fr-ph__bar"><span>9:41</span><i class="fr-ph__island"></i><span class="fr-ph__icons"><b></b><b></b><b></b></span></div><div class="fr-ui">
+          <p class="fr-ui__top">Sleepover mode</p>
+          <p class="fr-ui__lead">Maya is staying at Jake’s tonight.</p>
+          <p class="fr-ui__h">Trusted for one night</p>
+          <div class="fr-ui__person"><i>S</i><span><b>Sarah</b>Jake’s mom</span></div>
+          <p class="fr-ui__h">Turns off</p>
+          <div class="fr-ui__seg"><span>8 AM</span><span class="on">9 AM</span><span>Noon</span></div>
+          <p class="fr-ui__fine">Sarah can call and message Maya and see where she is. It ends by itself tomorrow.</p>
+          <span class="fr-ui__send">Turn on for tonight</span>
+        </div><i class="fr-ph__home"></i></div></div>
       </figure>
-      <figure class="fr-screen fr-screen--kid" aria-label="Sketch of a kid's unlock screen">
+      <figure class="fr-screen fr-screen--kid" aria-label="Sketch of the kid's contacts on Freckle during a sleepover">
         <figcaption>Kid</figcaption>
-        <div class="fr-dev"><div class="fr-dev__top"><i class="fr-cam"></i><i class="fr-dots"></i><i class="fr-slot"></i></div><div class="fr-dev__bezel"><div class="fr-ui fr-ui--kid">
-          <p class="fr-ui__top">Quest done!</p>
-          <div class="fr-ui__badge"><i></i></div>
-          <p class="fr-ui__big">Leaf sticker unlocked</p>
-          <div class="fr-ui__dots"><i class="on"></i><i class="on"></i><i class="on"></i></div>
-          <p class="fr-ui__small">3 of 3 red leaves found</p>
-          <span class="fr-ui__send">Add to sticker book</span>
+        <div class="fr-dev"><div class="fr-dev__top"><i class="fr-cam"></i><i class="fr-dots"></i><i class="fr-slot"></i></div><div class="fr-dev__bezel"><div class="fr-ui fr-ui--kid fr-ui--list">
+          <div class="fr-ui__row fr-ui__row--new"><i>S</i><span><b>Jake’s mom</b>Tonight only</span><em>☾</em></div>
+          <div class="fr-ui__row"><i class="d">D</i><span><b>dad</b>night night, have fun</span></div>
+          <div class="fr-ui__row"><i class="m">M</i><span><b>mom</b>call me if you need me</span></div>
         </div></div></div>
       </figure>
     </div>
     <p class="fr-mock__note">{{ mock note }}</p>
   </div>
 
-  <div class="fr-ideas3">
-    <div class="fr-cell"><p class="fr-hire-t">{{ idea 2 title }}</p><p>{{ idea 2 text }}</p></div>
+  <div class="fr-ideas3 fr-ideas2">
     <div class="fr-cell"><p class="fr-hire-t">{{ idea 3 title }}</p><p>{{ idea 3 text }}</p></div>
     <div class="fr-cell"><p class="fr-hire-t">{{ idea 4 title }}</p><p>{{ idea 4 text }}</p></div>
   </div>
