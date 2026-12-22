@@ -104,7 +104,7 @@ Shaping it.
 Finished and built to last.
 
 ## mock label
-1. Sleepover mode, sketched
+1. Sleepover mode
 
 ## mock text
 When a kid stays at a friend’s house, the parent adds the friend’s mom or dad as a trusted contact for one night. The next morning, it turns off by itself. It solves a real problem in one screen.
