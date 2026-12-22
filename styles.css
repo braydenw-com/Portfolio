@@ -2247,3 +2247,12 @@ button.c-link{font:inherit;cursor:pointer;background:none}
 .fr-stage{padding:0;overflow:hidden;background:#0f32fc;gap:0}
 .fr-stage img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover}
 .fr-stage p{margin:0;padding:0 1.3rem 1.1rem;display:flex;flex-direction:column;gap:.2rem}
+.fr-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(.6rem,1.1vw,1rem);margin-top:clamp(1.2rem,2.5vw,2rem)}
+.fr-group{background:var(--h-fill);border-radius:16px;padding:clamp(1.2rem,2.2vw,1.8rem)}
+.fr-group h3{margin:0 0 .6rem;color:var(--blue);font-size:.95rem;font-weight:500}
+.fr-ideas{margin:0;padding-left:1.6rem;display:grid;gap:.9rem}
+.fr-ideas li{line-height:1.5}
+.fr-ideas li::marker{color:var(--h-soft);font-size:.9rem}
+.fr-ideas b{display:block;font-family:var(--g-serif);font-weight:600;letter-spacing:-.01em}
+.fr-ideas span{color:var(--h-soft)}
+@media (max-width:760px){.fr-groups{grid-template-columns:1fr}}
