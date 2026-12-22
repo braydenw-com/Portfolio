@@ -2596,6 +2596,12 @@ body[data-read="quick"] .c-vis :is(.c-body,.c-quote){display:none}
 @media (max-width:760px){.fr-hire{grid-template-columns:1fr}}
 .fr-video__frame{margin-top:clamp(1rem,2vw,1.5rem);border-radius:20px;overflow:hidden;aspect-ratio:16/9;background:var(--h-fill)}
 .fr-video__frame iframe,.fr-video__frame video{display:block;width:100%;height:100%;border:0}
+.c-more__grid.fr-more{grid-template-columns:repeat(3,minmax(0,1fr))}
+.fr-more .g-p__cap h2{font-size:clamp(1.15rem,1.6vw,1.45rem)!important;line-height:1.15}
+.fr-more .g-p__cap p{font-size:.95rem}
+.fr-more .g-p__tags span,.fr-more .g-p__tags li{font-size:.8rem}
+@media (max-width:900px){.c-more__grid.fr-more{grid-template-columns:1fr}}
+.fr-more .cs-card{aspect-ratio:3/4!important}@media (max-width:900px){.fr-more .cs-card{aspect-ratio:4/5!important}}
 
 </style>
 </head>
@@ -2682,16 +2688,6 @@ body[data-read="quick"] .c-vis :is(.c-body,.c-quote){display:none}
   </details>
 </section>
 
-<section class="c-sec" id="hire">
-  <h2>Why hire me</h2>
-  <div class="fr-hire">
-    <div class="fr-cell"><p class="fr-hire-t">I test with real people</p><p>On <a href="/slack">Slack</a>, I led the project and ran the usability tests. Two everyday tasks failed for most people, and two small changes took them from 3/8 and 2/8 to 8/8.</p></div>
-    <div class="fr-cell"><p class="fr-hire-t">I ship fast</p><p>At <a href="/ibm">IBM</a>, my manager asked for a redesign of IBM Support pages at 4 PM on a Thursday. I presented at 10 AM Friday, and the pages are live on ibm.com.</p></div>
-    <div class="fr-cell"><p class="fr-hire-t">I build what I design</p><p>For <a href="/presents">Presents</a>, I built the iOS app in Swift, with a Supabase backend, in four days, using Claude to help me build it.</p></div>
-    <div class="fr-cell"><p class="fr-hire-t">I’ve designed for phone habits</p><p>On <a href="/opal">Opal</a>, I led research with 30 students and designed the Tap Sticker scanning. Students didn’t want stricter blocking, which is the same idea Freckle is built on. It won an Indigo Design Award.</p></div>
-  </div>
-</section>
-
 <section class="c-sec c-sec--end" id="help">
   <div class="g-p g-p--hi fr-cta">
     <h2>Where can I help?</h2>
@@ -2703,7 +2699,7 @@ body[data-read="quick"] .c-vis :is(.c-body,.c-quote){display:none}
 
 <section class="c-more">
   <p class="c-label">Some of my work</p>
-  <div class="c-more__grid">
+  <div class="c-more__grid fr-more">
       <a class="g-p g-p--work cs-card" href="/opal">
         <div class="g-p__media">
         <img class="hero-vid" src="/images/hero-opal-P.jpg" width="1280" height="1200" alt="Three Opal features: the calendar and to-do list, break suggestions, and Tap Stickers">
