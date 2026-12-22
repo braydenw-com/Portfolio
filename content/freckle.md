@@ -49,7 +49,7 @@ I’ll learn the Freckle phone inside and out, as a parent and as a kid, and fix
 I’ll design unlocks that feel like a reward for kids and a Quest builder parents can use in seconds.
 
 ## design 3
-I’ll help build a ClayOS design system and give kids reasons to keep coming back, like seasonal Quests and sticker book collections.
+The Freckle phone grows with kids, so the experience has to grow with them too. I’ll help build a ClayOS design system that can, and give kids reasons to keep coming back, like seasonal Quests and sticker book collections.
 
 ## content label
 Community
