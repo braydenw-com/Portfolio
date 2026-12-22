@@ -2614,12 +2614,16 @@ body[data-read="quick"] .c-vis :is(.c-body,.c-quote){display:none}
 .fr-cell .fr-track{color:var(--blue);font-size:.85rem;margin-bottom:.4rem}
 .fr-cta{margin-top:clamp(2rem,4vw,3rem);padding:clamp(1.6rem,4vw,3rem);border-radius:20px}
 .fr-cta p{max-width:40ch;line-height:1.5;margin:0 0 .8rem;font-size:clamp(1.05rem,1.4vw,1.2rem)}
-.fr-more{grid-template-columns:repeat(3,minmax(0,1fr))}
 .fr-moreideas{margin-top:clamp(1rem,2vw,1.5rem);background:var(--h-fill);border-radius:16px;padding:1rem 1.3rem}
 .fr-moreideas summary{cursor:pointer;color:var(--blue);font-weight:500}
 .fr-moreideas__body{padding-top:.8rem}
 .fr-moreideas__body p{margin:0 0 1rem;max-width:48ch;line-height:1.5}
-@media (max-width:760px){.fr-plan,.fr-more{grid-template-columns:1fr}}
+@media (max-width:760px){.fr-plan{grid-template-columns:1fr}}
+.fr-hero{margin:clamp(1rem,2vw,1.5rem) 0 clamp(1.5rem,3vw,2.5rem);border-radius:20px;overflow:hidden;background:#112dfd;aspect-ratio:16/9}
+.fr-hero img{display:block;width:100%;height:100%;object-fit:contain}
+@media (max-width:760px){.fr-hero{aspect-ratio:1}}
+/* Fade each clay image into its card so no edge shows. */
+.fr-stage img{-webkit-mask-image:linear-gradient(#000 80%,transparent);mask-image:linear-gradient(#000 80%,transparent)}
 
 </style>
 </head>
