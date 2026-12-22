@@ -113,3 +113,10 @@ I’ve designed for phone habits
 
 ## hire 4 text
 On [Opal](/opal), I led research with 30 students and designed the Tap Sticker scanning. Students didn’t want stricter blocking, which is the same idea Freckle is built on. It won an Indigo Design Award.
+
+## video label
+A quick hello
+
+## video link
+<!-- Paste an embed link here, e.g. https://www.loom.com/embed/... or https://www.youtube.com/embed/...
+     Leave it empty and the video section stays hidden. -->
