@@ -94,3 +94,9 @@ A quick hello
 ## video link
 <!-- Paste an embed link here, e.g. https://www.loom.com/embed/... or https://www.youtube.com/embed/...
      Leave it empty and the video section stays hidden. -->
+
+## resume label
+My résumé
+
+## resume text
+Everything in one page: SCAD, IBM, SCADpro, and the awards.

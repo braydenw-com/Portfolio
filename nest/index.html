@@ -2603,6 +2603,13 @@ body[data-read="quick"] .c-vis :is(.c-body,.c-quote){display:none}
 .fr-more .g-p__tags span,.fr-more .g-p__tags li{font-size:.8rem}
 @media (max-width:900px){.c-more__grid.fr-more{grid-template-columns:1fr}}
 .fr-more .cs-card{aspect-ratio:3/4!important}@media (max-width:900px){.fr-more .cs-card{aspect-ratio:4/5!important}}
+.fr-resume{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(1.2rem,3vw,2.5rem);align-items:center;margin-top:clamp(1.2rem,2.5vw,2rem);background:var(--h-fill);border-radius:20px;padding:clamp(1.2rem,3vw,2.5rem)}
+.fr-resume__page{display:block;border-radius:8px;overflow:hidden;background:#fff;box-shadow:0 1px 2px rgba(15,23,42,.06),0 12px 32px -12px rgba(15,23,42,.25);transform:rotate(-2deg);transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.fr-resume__page:hover,.fr-resume__page:focus-visible{transform:rotate(0) translateY(-4px)}
+.fr-resume__page img{display:block;width:100%;height:auto}
+.fr-resume__side p{color:var(--h-soft);margin-bottom:1.2rem}
+@media (max-width:760px){.fr-resume{grid-template-columns:1fr}.fr-resume__page{max-width:320px;margin:0 auto}}
+@media (prefers-reduced-motion:reduce){.fr-resume__page{transition:none}}
 
 </style>
 <script type="application/ld+json">
