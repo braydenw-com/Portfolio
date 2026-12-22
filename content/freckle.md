@@ -101,7 +101,7 @@ Finished and built to last.
 Sleepover mode
 
 ## mock text
-When a kid stays at a friend’s house, the parent adds the friend’s mom or dad as a trusted contact for one night. The next morning, it turns off by itself. It solves a real problem in one screen, and it’s trust, not tracking: Sarah gets limited access, and only for one night.
+When a kid stays at a friend’s house, the parent adds the friend’s mom or dad as a trusted contact for one night. The next morning, it turns off by itself. On one screen, the parent picks the friend’s parent and when access ends. Until then, Sarah can call and message Maya, and that’s it. It’s trust, not tracking.
 
 ## mock note
 A quick sketch from the outside, not Freckle’s real screens.
