@@ -28,12 +28,12 @@
 <meta name="description" content="A page for the Freckle team, from Brayden Wisniewski.">
 <meta name="robots" content="noindex, nofollow">
 
-<meta property="og:title" content="Freckle — Brayden Wisniewski">
-<meta property="og:description" content="Capture a moment, together.">
-<meta property="og:image" content="https://www.braydenw.com/images/og-presents.jpg">
+<meta property="og:title" content="You build with clay. So do I.">
+<meta property="og:description" content="A page for the Freckle team, from Brayden Wisniewski.">
+<meta property="og:image" content="https://www.braydenw.com/images/og-freckle.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The Presents shuffle screen">
+<meta property="og:image:alt" content="You build with clay. So do I. A grainy blue drawing of a kids&#39; phone with a clay figure on the screen.">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image">
 
@@ -103,19 +103,51 @@
       <div class="fr-col">
         <div class="fr-stage"><img src="/images/clay-wedging.webp" width="640" height="640" alt="" loading="lazy"><p><span>{{ stage 1 time }}</span><b>{{ stage 1 name }}</b><i>{{ stage 1 sub }}</i></p></div>
         <div class="fr-cell"><p class="fr-track">{{ design label }}</p><p>{{ design 1 }}</p></div>
-        <div class="fr-cell"><p class="fr-track">{{ content label }}</p><p>{{ content 1 }}</p></div>
+        <div class="fr-cell fr-cell--quiet"><p class="fr-track">{{ content label }}</p><p>{{ content 1 }}</p></div>
       </div>
       <div class="fr-col">
         <div class="fr-stage"><img src="/images/clay-wheel.webp" width="640" height="640" alt="" loading="lazy"><p><span>{{ stage 2 time }}</span><b>{{ stage 2 name }}</b><i>{{ stage 2 sub }}</i></p></div>
         <div class="fr-cell"><p class="fr-track">{{ design label }}</p><p>{{ design 2 }}</p></div>
-        <div class="fr-cell"><p class="fr-track">{{ content label }}</p><p>{{ content 2 }}</p></div>
+        <div class="fr-cell fr-cell--quiet"><p class="fr-track">{{ content label }}</p><p>{{ content 2 }}</p></div>
       </div>
       <div class="fr-col">
         <div class="fr-stage"><img src="/images/clay-kiln.webp" width="640" height="640" alt="" loading="lazy"><p><span>{{ stage 3 time }}</span><b>{{ stage 3 name }}</b><i>{{ stage 3 sub }}</i></p></div>
         <div class="fr-cell"><p class="fr-track">{{ design label }}</p><p>{{ design 3 }}</p></div>
-        <div class="fr-cell"><p class="fr-track">{{ content label }}</p><p>{{ content 3 }}</p></div>
+        <div class="fr-cell fr-cell--quiet"><p class="fr-track">{{ content label }}</p><p>{{ content 3 }}</p></div>
       </div>
   </div>
+  <div class="fr-mock">
+    <h3>{{ mock label }}</h3>
+    <p class="fr-mock__text">{{ mock text }}</p>
+    <div class="fr-mock__row">
+      <figure class="fr-screen" aria-label="Sketch of a parent's Quest builder">
+        <figcaption>Parent</figcaption>
+        <div class="fr-ui">
+          <p class="fr-ui__top">New Quest</p>
+          <p class="fr-ui__h">Pick a start</p>
+          <div class="fr-ui__chips"><span class="on">Find 3 red leaves</span><span>Spot a dog</span><span>Build a fort</span><span>Draw a cloud</span></div>
+          <p class="fr-ui__h">Where</p>
+          <div class="fr-ui__seg"><span class="on">Park</span><span>Home</span><span>School</span></div>
+          <p class="fr-ui__h">Reward</p>
+          <div class="fr-ui__reward"><i></i>Leaf sticker</div>
+          <span class="fr-ui__send">Send to Maya</span>
+        </div>
+      </figure>
+      <figure class="fr-screen fr-screen--kid" aria-label="Sketch of a kid's unlock screen">
+        <figcaption>Kid</figcaption>
+        <div class="fr-ui fr-ui--kid">
+          <p class="fr-ui__top">Quest done!</p>
+          <div class="fr-ui__badge"><i></i></div>
+          <p class="fr-ui__big">Leaf sticker unlocked</p>
+          <div class="fr-ui__dots"><i class="on"></i><i class="on"></i><i class="on"></i></div>
+          <p class="fr-ui__small">3 of 3 red leaves found</p>
+          <span class="fr-ui__send">Add to sticker book</span>
+        </div>
+      </figure>
+    </div>
+    <p class="fr-mock__note">{{ mock note }}</p>
+  </div>
+
   <details class="fr-moreideas">
     <summary>{{ more ideas summary }}</summary>
     <div class="fr-moreideas__body">

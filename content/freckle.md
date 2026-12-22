@@ -102,3 +102,12 @@ Shaping it.
 
 ## stage 3 sub
 Finished and built to last.
+
+## mock label
+One idea, sketched
+
+## mock text
+A rough idea for the Quest builder and the unlock that follows. A parent picks a template, tweaks one thing and sends it in seconds. The kid gets a reward that feels earned.
+
+## mock note
+A quick sketch from the outside, not Freckle’s real screens.
