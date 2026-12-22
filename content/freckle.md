@@ -52,7 +52,7 @@ Make unlocks feel earned for kids, and make Quests faster for parents to send.
 Give kids reasons to keep coming back, like seasonal Quests and sticker book collections.
 
 ## content label
-Content
+Community
 
 ## content 1
 Film the first week, from unboxing to the first Quest.
