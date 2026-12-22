@@ -99,7 +99,7 @@ A quick hello
 My résumé
 
 ## resume text
-Everything in one page: SCAD, IBM, SCADpro, and the awards.
+Everything on one page: SCAD, IBM, SCADpro, and the awards.
 
 ## stage 1 sub
 Getting the air out before you shape anything.
