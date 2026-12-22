@@ -25,7 +25,7 @@ Zest already knows both sides of someone’s dining life: the spots they save an
 People save for the dining experience they aspire to have. But their visits reveal the dining life they actually live.
 
 ## quote by
-Mario, on LinkedIn
+Mario Gomez-Hall, co-founder and CEO of Zest, on LinkedIn
 
 ## mock note
 A quick sketch from the outside, not Zest’s real screens.
