@@ -7,19 +7,13 @@
 You build with clay. So do I.
 
 ## intro summary
-I’m a UX designer finishing at SCAD in March, and I do ceramics on the side. I shipped IBM Support pages to ibm.com overnight, built an iOS app in four days, took two failing Slack tasks to 8/8, and won an Indigo Design Award with my team. I made this page because I want to be Freckle’s next hire.
-
-## why label
-Why Freckle
-
-## why paragraph
-Most kid tech is built around parent anxiety. Freckle is free from feeds, and it shows. ClayOS got me right away.
+I’m a UX designer finishing at SCAD in March, and I do ceramics on the side, so ClayOS got me right away. Most kid tech is built around parent anxiety. Freckle is built around kids, and that’s the kind of product I want to spend my time on.
 
 ## ideas label
 A few ideas
 
 ## ideas paragraph
-I don’t know what’s on your roadmap or what you need most right now. These are just ideas from the outside. I do pottery myself, so I named them after the stages of working clay, as a nod to ClayOS.
+I don’t know what’s on your roadmap or what you need most right now. These are just ideas from the outside, named after the stages of working clay as a nod to ClayOS.
 
 ## stage 1 time
 First 3 months
@@ -107,7 +101,7 @@ Finished and built to last.
 Sleepover mode
 
 ## mock text
-When a kid stays at a friend’s house, the parent adds the friend’s mom or dad as a trusted contact for one night. The next morning, it turns off by itself. It solves a real problem in one screen.
+When a kid stays at a friend’s house, the parent adds the friend’s mom or dad as a trusted contact for one night. The next morning, it turns off by itself. It solves a real problem in one screen, and it’s trust, not tracking: Sarah only gets access for one night.
 
 ## mock note
 A quick sketch from the outside, not Freckle’s real screens.
@@ -116,10 +110,13 @@ A quick sketch from the outside, not Freckle’s real screens.
 Freckle Yearbook
 
 ## idea 3 text
-At the end of the year, all of a kid’s discoveries and adventures get turned into a printed book. It’s something families keep forever, and it’s a way to earn more from families who already love it.
+At the end of the year, all of a kid’s discoveries and adventures get turned into a printed book. It’s something families keep forever, and a way to make money that doesn’t involve ads.
 
 ## idea 4 title
 “I made it”
 
 ## idea 4 text
 When the kid gets somewhere, they tap once, and the parent gets “Made it to Jake’s.” It’s the smallest of these and the easiest to build.
+
+## intro summary 2
+I’ve shipped IBM Support pages to ibm.com, built an iOS app in four days, and won 14 international design awards. I made this page because I want to help shape what Freckle becomes next.
