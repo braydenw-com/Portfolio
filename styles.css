@@ -2560,3 +2560,5 @@ body[data-read="quick"] .c-vis :is(.c-body,.c-quote){display:none}
 .fr-resume__side p{color:var(--h-soft);margin-bottom:1.2rem}
 @media (max-width:760px){.fr-resume{grid-template-columns:1fr}.fr-resume__page{max-width:320px;margin:0 auto}}
 @media (prefers-reduced-motion:reduce){.fr-resume__page{transition:none}}
+.fr-stage i{display:block;font-style:normal;font-size:.95rem;opacity:.85;margin-top:.3rem;line-height:1.35}
+@media (min-width:761px){.fr-plan{grid-template-rows:auto auto auto}.fr-col{display:grid;grid-row:span 3;grid-template-rows:subgrid}}

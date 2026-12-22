@@ -22,19 +22,19 @@ A few ideas
 I don’t know what’s on your roadmap or what you need most right now. These are just ideas from the outside. I do pottery myself, so I named them after the stages of working clay, as a nod to ClayOS.
 
 ## stage 1 time
-1 month
+First 3 months
 
 ## stage 1 name
 Wedging
 
 ## stage 2 time
-3 months
+By month 6
 
 ## stage 2 name
 On the Wheel
 
 ## stage 3 time
-6 months
+By month 12
 
 ## stage 3 name
 Out of the Kiln
@@ -43,25 +43,25 @@ Out of the Kiln
 Design
 
 ## design 1
-Use Freckle as a parent and a kid, talk to Batch 1 families, and fix what feels stuck in the first week.
+I’ll learn Freckle inside and out, as a parent and as a kid, and fix the parts of the first week where families get stuck.
 
 ## design 2
-Make unlocks feel earned for kids, and make Quests faster for parents to send.
+I’ll design unlocks that feel like a reward for kids and a Quest builder parents can use in seconds.
 
 ## design 3
-Give kids reasons to keep coming back, like seasonal Quests and sticker book collections.
+I’ll help build a ClayOS design system and give kids reasons to keep coming back, like seasonal Quests and sticker book collections.
 
 ## content label
 Community
 
 ## content 1
-Film the first week, from unboxing to the first Quest.
+I’ll talk with the first families, find out what they love, and start a space where parents share tips and Quest ideas.
 
 ## content 2
-Start a weekly series of real kids’ finds and Quest ideas.
+I’ll host local Quest days in parks where Freckle kids explore together and parents meet each other.
 
 ## content 3
-Run seasonal campaigns around new Quests.
+I’ll grow a network of parent ambassadors who run Quest days in their own cities as Freckle launches more widely.
 
 ## help label
 Where can I help?
@@ -100,3 +100,12 @@ My résumé
 
 ## resume text
 Everything in one page: SCAD, IBM, SCADpro, and the awards.
+
+## stage 1 sub
+Getting the air out before you shape anything.
+
+## stage 2 sub
+Shaping it.
+
+## stage 3 sub
+Finished and built to last.
