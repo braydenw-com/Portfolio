@@ -25,7 +25,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#ffffff">
 <title>Freckle — Brayden Wisniewski</title>
-<meta name="description" content="A concept for a kid’s first week with Freckle, by Brayden Wisniewski.">
+<meta name="description" content="A page for the Freckle team, from Brayden Wisniewski.">
 <meta name="robots" content="noindex, nofollow">
 
 <meta property="og:title" content="Freckle — Brayden Wisniewski">
@@ -2281,6 +2281,17 @@ button.c-link{font:inherit;cursor:pointer;background:none}
 /* Freckle pitch page */
 .fr-week{list-style:none;padding:0}
 .fr-cta{margin-top:clamp(2rem,4vw,3rem);padding:clamp(1.6rem,4vw,3rem);border-radius:var(--r,20px)}
+.fr-plan{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(.6rem,1.1vw,1rem);margin-top:clamp(1.5rem,3vw,2.5rem)}
+.fr-col{display:flex;flex-direction:column;gap:clamp(.6rem,1.1vw,1rem)}
+.fr-stage{margin:0;background:var(--blue);color:#fff;border-radius:16px;padding:1.1rem 1.3rem;display:flex;flex-direction:column;gap:.2rem}
+.fr-stage span{font-size:.85rem;opacity:.8}
+.fr-stage b{font-family:var(--g-serif);font-weight:600;font-size:clamp(1.3rem,2vw,1.7rem);letter-spacing:-.02em}
+.fr-cell{background:var(--h-fill);border-radius:16px;padding:1.1rem 1.3rem;flex:1}
+.fr-cell p{margin:0;line-height:1.5}
+.fr-cell .fr-track{color:var(--blue);font-size:.85rem;margin-bottom:.4rem}
+.fr-cta p{max-width:40ch;line-height:1.5;margin:0 0 .8rem;font-size:clamp(1.05rem,1.4vw,1.2rem)}
+.fr-more{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:760px){.fr-plan,.fr-more{grid-template-columns:1fr}}
 
 </style>
 </head>
@@ -2324,80 +2335,67 @@ button.c-link{font:inherit;cursor:pointer;background:none}
 <main id="top" class="g-wrap cs">
 
 <section class="c-open">
-  <h1>A kid’s first week with Freckle</h1>
-  <p class="c-sum">Hi Sam, I’m Brayden, a UX designer at SCAD. For most kids, Freckle will be their first phone, so the first week sets the habits. Here’s how I’d think about that week, for the kid holding it and the parent setting it up. It’s a concept, built only from what Freckle has shared publicly.</p>
-  <dl class="c-facts">
-    <div><dt>For</dt><dd>Sam Terris, Freckle</dd></div>
-    <div><dt>From</dt><dd>Brayden Wisniewski</dd></div>
-    <div><dt>Type</dt><dd>Unsolicited concept</dd></div>
-    <div><dt>Made</dt><dd>December 2026</dd></div>
-  </dl>
+  <img class="c-mark" src="/images/mark-mug.webp" width="384" height="384" alt="">
+  <h1>Hi Freckle team, I’m Brayden.</h1>
+  <p class="c-sum">I’m a UX designer finishing my degree at SCAD. I used to design at IBM. I made this page for you.</p>
 </section>
 
 <section class="c-sec" id="why">
-  <p class="c-label">The opportunity</p>
-  <h2>A first phone without the usual hooks.</h2>
-  <div class="c-body"><p>Freckle takes out the browser, the app store, social media and YouTube, and keeps calling, messaging and getting outside. That means the first week can’t lean on a feed to pull kids in. It has to make the phone feel like a passport, not a leash, for the kid, and feel calm and clear for the parent.</p></div>
+  <h2>Why Freckle</h2>
+  <div class="c-body"><p>Most kid tech is built around parent anxiety. You started by asking kids what they want, and it shows. I’m also a big ceramics person, so ClayOS got me right away.</p></div>
 </section>
 
-<section class="c-sec" id="setup">
-  <p class="c-label">For parents</p>
-  <h2>Setup in ten minutes, done together.</h2>
-  <ul class="c-probs">
-    <li><b>The kid opens the box</b><span>The kid holds it first and makes it theirs: a name for the phone, a color, a wallpaper. The parent finishes setup on their own phone afterward, so the first memory is the kid’s, not a settings screen.</span></li>
-    <li><b>Pick the first circle</b><span>The parent approves the first few contacts. The kid adds a photo and a nickname for each, so “Grandma” looks like Grandma.</span></li>
-    <li><b>Rules as a conversation</b><span>Defaults written in plain words, like “Calls from your circle any time. Quiet after 8 PM.” The kid can read the same rules on their phone, so nothing feels hidden.</span></li>
-  </ul>
+<section class="c-sec" id="ideas">
+  <h2>A few ideas</h2>
+  <div class="c-body"><p>I don’t know what’s on your roadmap or what you need most right now. These are just ideas from the outside, named after the stages of working clay.</p></div>
+  <div class="fr-plan">
+      <div class="fr-col">
+        <p class="fr-stage"><span>1 month</span><b>Wedging</b></p>
+        <div class="fr-cell"><p class="fr-track">Design</p><p>Use Freckle as a parent and a kid, talk to Batch 1 families, and fix what feels stuck in the first week.</p></div>
+        <div class="fr-cell"><p class="fr-track">Content</p><p>Film the first week, from unboxing to the first Quest.</p></div>
+      </div>
+      <div class="fr-col">
+        <p class="fr-stage"><span>3 months</span><b>On the Wheel</b></p>
+        <div class="fr-cell"><p class="fr-track">Design</p><p>Make unlocks feel earned for kids, and make Quests faster for parents to send.</p></div>
+        <div class="fr-cell"><p class="fr-track">Content</p><p>Start a weekly series of real kids’ finds and Quest ideas.</p></div>
+      </div>
+      <div class="fr-col">
+        <p class="fr-stage"><span>6 months</span><b>Out of the Kiln</b></p>
+        <div class="fr-cell"><p class="fr-track">Design</p><p>Give kids reasons to keep coming back, like seasonal Quests and sticker book collections.</p></div>
+        <div class="fr-cell"><p class="fr-track">Content</p><p>Run seasonal campaigns around new Quests.</p></div>
+      </div>
+  </div>
 </section>
 
-<section class="c-sec" id="week">
-  <p class="c-label">For kids</p>
-  <h2>Seven days, one new thing each day.</h2>
-  <ol class="c-probs fr-week">
-    <li><b>Day 1 · Make it yours</b><span>First call goes to someone in the circle, picked by the kid. A small moment, but it’s the one they’ll remember.</span></li>
-    <li><b>Day 2 · First photo</b><span>Send a photo to the circle. Replies come back as reactions the kid can see, without a like count.</span></li>
-    <li><b>Day 3 · First trip outside</b><span>A short outdoor mission, like “find three kinds of leaves.” It sets up exploration as the thing this phone is for.</span></li>
-    <li><b>Day 4 · A friend joins</b><span>The kid asks to add a friend. They see “Waiting for an OK from Mom” instead of a silent block, so the rule has a face.</span></li>
-    <li><b>Day 5 · Something goes wrong</b><span>Low battery, or lost on the way home. The phone shows one big button: call home. Practicing this early makes it calm later.</span></li>
-    <li><b>Day 6 · Weekend adventure</b><span>A family outing becomes a shared mission, with photos that land in one place for everyone in the trip.</span></li>
-    <li><b>Day 7 · Look back</b><span>The kid gets a recap of their week: places, photos, people. The parent gets a one-screen summary that reads like a postcard, not a report.</span></li>
-  </ol>
-</section>
-
-<section class="c-sec" id="ask">
-  <p class="c-label">What I’d want to learn</p>
-  <h2>Three questions for the first few hundred families.</h2>
-  <ul class="c-probs">
-    <li><b>What do parents set up first?</b><span>That shows which worry the product has to calm on day one.</span></li>
-    <li><b>When do kids stop reaching for it?</b><span>The day the novelty fades is the day the outdoor features have to earn their place.</span></li>
-    <li><b>What do kids show their friends?</b><span>Whatever they show off is what makes Freckle the phone other kids ask for.</span></li>
-  </ul>
-</section>
-
-<section class="c-sec c-sec--end" id="me">
-  <p class="c-label">Why me</p>
-  <h2>Hardware and software, designed together.</h2>
-  <div class="c-body"><p>Freckle designs the device and its software as one thing, and that’s the kind of problem I like most. I’m prototyping a smart insole, where the hardware and the app have to make sense together. In <a href="/presents">Presents</a> we built a working iOS app where friends make a group by holding their phones close. In <a href="/opal">Opal</a> we designed Tap Stickers, physical stickers that start a focus block when you tap your phone on one.</p></div>
+<section class="c-sec c-sec--end" id="help">
   <div class="g-p g-p--hi fr-cta">
-    <h2>I’d love to talk.</h2>
-    <div class="n-btns"><a class="n-btn n-btn--white" href="mailto:brayden@braydenw.com">brayden@braydenw.com</a></div>
+    <h2>Where can I help?</h2>
+    <p>I’m looking for a role. I can start part-time and remote now, and work in person starting in April.</p>
+    <p>I can design, build in code and make content. I’d love to hear what you’re working on and where an extra set of hands would actually be useful.</p>
+    <div class="n-btns"><a class="n-btn n-btn--white" href="mailto:brayden@braydenw.com?subject=Let%27s%20find%20a%20time" target="_blank" rel="noopener">Schedule a call</a><a class="n-btn n-btn--ghost" href="mailto:brayden@braydenw.com">brayden@braydenw.com</a></div>
   </div>
 </section>
 
 <section class="c-more">
-  <p class="c-label">Related work</p>
-  <div class="c-more__grid">
+  <p class="c-label">Some of my work</p>
+  <div class="c-more__grid fr-more">
+      <a class="g-p g-p--work cs-card" href="/opal">
+        <div class="g-p__media">
+        <img class="hero-vid" src="/images/hero-opal-P.jpg" width="1280" height="1200" alt="Three Opal features: the calendar and to-do list, break suggestions, and Tap Stickers">
+        </div>
+        <div class="g-p__cap"><h2>Making focus feel a little easier</h2><p>New features for the Opal focus app: plan, focus, and take breaks worth taking.</p><span class="g-pills"><span>Product Designer</span><span>Indigo Design Award</span></span></div>
+      </a>
       <a class="g-p g-p--work cs-card" href="/presents">
         <div class="g-p__media">
         <img class="hero-vid" src="/images/hero-presents-P.jpg" width="1280" height="1200" alt="The Presents shuffle screen: a soft glow of color behind the five-dot mark, with a Shuffle button below">
         </div>
         <div class="g-p__cap"><h2>Capture a moment, together</h2><p>A private time capsule for a small group of friends.</p><span class="g-pills"><span>Designer &amp; iOS build</span><span>SVSD Design Sprint</span></span></div>
       </a>
-      <a class="g-p g-p--work cs-card" href="/opal">
+      <a class="g-p g-p--work cs-card" href="/slack">
         <div class="g-p__media">
-        <img class="hero-vid" src="/images/hero-opal-P.jpg" width="1280" height="1200" alt="Three Opal features: the calendar and to-do list, break suggestions, and Tap Stickers">
+        <img class="hero-vid" src="/images/hero-slack-L.jpg" width="1920" height="1200" alt="Brayden's redesigned Slack: notification settings behind, a message saved for later in front">
         </div>
-        <div class="g-p__cap"><h2>Making focus feel a little easier</h2><p>New features for the Opal focus app: plan, focus, and take breaks worth taking.</p><span class="g-pills"><span>Product Designer</span><span>Indigo Design Award</span></span></div>
+        <div class="g-p__cap"><h2>Making Slack’s hidden state visible</h2><p>Two everyday tasks most people couldn’t finish. Two small changes fixed both.</p><span class="g-pills"><span>Research Lead</span><span>3/8 → 8/8 task success</span></span></div>
       </a>
   </div>
 </section>

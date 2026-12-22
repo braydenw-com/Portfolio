@@ -1,154 +1,82 @@
 <!--
-  A private pitch page for Freckle. Not linked from the nav, hidden from
+  A private page for Freckle. Not linked from the nav, hidden from
   search engines. Change the text under any "## name" heading.
 -->
 
 ## intro title
-A kid’s first week with Freckle
+Hi Freckle team, I’m Brayden.
 
 ## intro summary
-Hi Sam, I’m Brayden, a UX designer at SCAD. For most kids, Freckle will be their first phone, so the first week sets the habits. Here’s how I’d think about that week, for the kid holding it and the parent setting it up. It’s a concept, built only from what Freckle has shared publicly.
-
-## fact 1 name
-For
-
-## fact 1 value
-Sam Terris, Freckle
-
-## fact 2 name
-From
-
-## fact 2 value
-Brayden Wisniewski
-
-## fact 3 name
-Type
-
-## fact 3 value
-Unsolicited concept
-
-## fact 4 name
-Made
-
-## fact 4 value
-December 2026
+I’m a UX designer finishing my degree at SCAD. I used to design at IBM. I made this page for you.
 
 ## why label
-The opportunity
-
-## why heading
-A first phone without the usual hooks.
+Why Freckle
 
 ## why paragraph
-Freckle takes out the browser, the app store, social media and YouTube, and keeps calling, messaging and getting outside. That means the first week can’t lean on a feed to pull kids in. It has to make the phone feel like a passport, not a leash, for the kid, and feel calm and clear for the parent.
+Most kid tech is built around parent anxiety. You started by asking kids what they want, and it shows. I’m also a big ceramics person, so ClayOS got me right away.
 
-## setup label
-For parents
+## ideas label
+A few ideas
 
-## setup heading
-Setup in ten minutes, done together.
+## ideas paragraph
+I don’t know what’s on your roadmap or what you need most right now. These are just ideas from the outside, named after the stages of working clay.
 
-## setup 1 title
-The kid opens the box
+## stage 1 time
+1 month
 
-## setup 1 text
-The kid holds it first and makes it theirs: a name for the phone, a color, a wallpaper. The parent finishes setup on their own phone afterward, so the first memory is the kid’s, not a settings screen.
+## stage 1 name
+Wedging
 
-## setup 2 title
-Pick the first circle
+## stage 2 time
+3 months
 
-## setup 2 text
-The parent approves the first few contacts. The kid adds a photo and a nickname for each, so “Grandma” looks like Grandma.
+## stage 2 name
+On the Wheel
 
-## setup 3 title
-Rules as a conversation
+## stage 3 time
+6 months
 
-## setup 3 text
-Defaults written in plain words, like “Calls from your circle any time. Quiet after 8 PM.” The kid can read the same rules on their phone, so nothing feels hidden.
+## stage 3 name
+Out of the Kiln
 
-## week label
-For kids
+## design label
+Design
 
-## week heading
-Seven days, one new thing each day.
+## design 1
+Use Freckle as a parent and a kid, talk to Batch 1 families, and fix what feels stuck in the first week.
 
-## day 1 title
-Day 1 · Make it yours
+## design 2
+Make unlocks feel earned for kids, and make Quests faster for parents to send.
 
-## day 1 text
-First call goes to someone in the circle, picked by the kid. A small moment, but it’s the one they’ll remember.
+## design 3
+Give kids reasons to keep coming back, like seasonal Quests and sticker book collections.
 
-## day 2 title
-Day 2 · First photo
+## content label
+Content
 
-## day 2 text
-Send a photo to the circle. Replies come back as reactions the kid can see, without a like count.
+## content 1
+Film the first week, from unboxing to the first Quest.
 
-## day 3 title
-Day 3 · First trip outside
+## content 2
+Start a weekly series of real kids’ finds and Quest ideas.
 
-## day 3 text
-A short outdoor mission, like “find three kinds of leaves.” It sets up exploration as the thing this phone is for.
+## content 3
+Run seasonal campaigns around new Quests.
 
-## day 4 title
-Day 4 · A friend joins
+## help label
+Where can I help?
 
-## day 4 text
-The kid asks to add a friend. They see “Waiting for an OK from Mom” instead of a silent block, so the rule has a face.
+## help paragraph 1
+I’m looking for a role. I can start part-time and remote now, and work in person starting in April.
 
-## day 5 title
-Day 5 · Something goes wrong
-
-## day 5 text
-Low battery, or lost on the way home. The phone shows one big button: call home. Practicing this early makes it calm later.
-
-## day 6 title
-Day 6 · Weekend adventure
-
-## day 6 text
-A family outing becomes a shared mission, with photos that land in one place for everyone in the trip.
-
-## day 7 title
-Day 7 · Look back
-
-## day 7 text
-The kid gets a recap of their week: places, photos, people. The parent gets a one-screen summary that reads like a postcard, not a report.
-
-## ask label
-What I’d want to learn
-
-## ask heading
-Three questions for the first few hundred families.
-
-## ask 1 title
-What do parents set up first?
-
-## ask 1 text
-That shows which worry the product has to calm on day one.
-
-## ask 2 title
-When do kids stop reaching for it?
-
-## ask 2 text
-The day the novelty fades is the day the outdoor features have to earn their place.
-
-## ask 3 title
-What do kids show their friends?
-
-## ask 3 text
-Whatever they show off is what makes Freckle the phone other kids ask for.
-
-## me label
-Why me
-
-## me heading
-Hardware and software, designed together.
-
-## me paragraph
-Freckle designs the device and its software as one thing, and that’s the kind of problem I like most. I’m prototyping a smart insole, where the hardware and the app have to make sense together. In [Presents](/presents) we built a working iOS app where friends make a group by holding their phones close. In [Opal](/opal) we designed Tap Stickers, physical stickers that start a focus block when you tap your phone on one.
-
-## cta heading
-I’d love to talk.
+## help paragraph 2
+I can design, build in code and make content. I’d love to hear what you’re working on and where an extra set of hands would actually be useful.
 
 ## more label
-Related work
+Some of my work
+
+## call label
+Schedule a call
+
+## call link
+mailto:brayden@braydenw.com?subject=Let%27s%20find%20a%20time

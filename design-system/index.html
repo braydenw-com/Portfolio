@@ -2282,6 +2282,17 @@ button.c-link{font:inherit;cursor:pointer;background:none}
 /* Freckle pitch page */
 .fr-week{list-style:none;padding:0}
 .fr-cta{margin-top:clamp(2rem,4vw,3rem);padding:clamp(1.6rem,4vw,3rem);border-radius:var(--r,20px)}
+.fr-plan{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(.6rem,1.1vw,1rem);margin-top:clamp(1.5rem,3vw,2.5rem)}
+.fr-col{display:flex;flex-direction:column;gap:clamp(.6rem,1.1vw,1rem)}
+.fr-stage{margin:0;background:var(--blue);color:#fff;border-radius:16px;padding:1.1rem 1.3rem;display:flex;flex-direction:column;gap:.2rem}
+.fr-stage span{font-size:.85rem;opacity:.8}
+.fr-stage b{font-family:var(--g-serif);font-weight:600;font-size:clamp(1.3rem,2vw,1.7rem);letter-spacing:-.02em}
+.fr-cell{background:var(--h-fill);border-radius:16px;padding:1.1rem 1.3rem;flex:1}
+.fr-cell p{margin:0;line-height:1.5}
+.fr-cell .fr-track{color:var(--blue);font-size:.85rem;margin-bottom:.4rem}
+.fr-cta p{max-width:40ch;line-height:1.5;margin:0 0 .8rem;font-size:clamp(1.05rem,1.4vw,1.2rem)}
+.fr-more{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:760px){.fr-plan,.fr-more{grid-template-columns:1fr}}
 
 </style>
 </head>

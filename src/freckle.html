@@ -25,7 +25,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#ffffff">
 <title>Freckle — Brayden Wisniewski</title>
-<meta name="description" content="A concept for a kid’s first week with Freckle, by Brayden Wisniewski.">
+<meta name="description" content="A page for the Freckle team, from Brayden Wisniewski.">
 <meta name="robots" content="noindex, nofollow">
 
 <meta property="og:title" content="Freckle — Brayden Wisniewski">
@@ -87,71 +87,53 @@
 <main id="top" class="g-wrap cs">
 
 <section class="c-open">
+  <img class="c-mark" src="/images/mark-mug.webp" width="384" height="384" alt="">
   <h1>{{ intro title }}</h1>
   <p class="c-sum">{{ intro summary }}</p>
-  <dl class="c-facts">
-    <div><dt>{{ fact 1 name }}</dt><dd>{{ fact 1 value }}</dd></div>
-    <div><dt>{{ fact 2 name }}</dt><dd>{{ fact 2 value }}</dd></div>
-    <div><dt>{{ fact 3 name }}</dt><dd>{{ fact 3 value }}</dd></div>
-    <div><dt>{{ fact 4 name }}</dt><dd>{{ fact 4 value }}</dd></div>
-  </dl>
 </section>
 
 <section class="c-sec" id="why">
-  <p class="c-label">{{ why label }}</p>
-  <h2>{{ why heading }}</h2>
+  <h2>{{ why label }}</h2>
   <div class="c-body"><p>{{ why paragraph }}</p></div>
 </section>
 
-<section class="c-sec" id="setup">
-  <p class="c-label">{{ setup label }}</p>
-  <h2>{{ setup heading }}</h2>
-  <ul class="c-probs">
-    <li><b>{{ setup 1 title }}</b><span>{{ setup 1 text }}</span></li>
-    <li><b>{{ setup 2 title }}</b><span>{{ setup 2 text }}</span></li>
-    <li><b>{{ setup 3 title }}</b><span>{{ setup 3 text }}</span></li>
-  </ul>
+<section class="c-sec" id="ideas">
+  <h2>{{ ideas label }}</h2>
+  <div class="c-body"><p>{{ ideas paragraph }}</p></div>
+  <div class="fr-plan">
+      <div class="fr-col">
+        <p class="fr-stage"><span>{{ stage 1 time }}</span><b>{{ stage 1 name }}</b></p>
+        <div class="fr-cell"><p class="fr-track">{{ design label }}</p><p>{{ design 1 }}</p></div>
+        <div class="fr-cell"><p class="fr-track">{{ content label }}</p><p>{{ content 1 }}</p></div>
+      </div>
+      <div class="fr-col">
+        <p class="fr-stage"><span>{{ stage 2 time }}</span><b>{{ stage 2 name }}</b></p>
+        <div class="fr-cell"><p class="fr-track">{{ design label }}</p><p>{{ design 2 }}</p></div>
+        <div class="fr-cell"><p class="fr-track">{{ content label }}</p><p>{{ content 2 }}</p></div>
+      </div>
+      <div class="fr-col">
+        <p class="fr-stage"><span>{{ stage 3 time }}</span><b>{{ stage 3 name }}</b></p>
+        <div class="fr-cell"><p class="fr-track">{{ design label }}</p><p>{{ design 3 }}</p></div>
+        <div class="fr-cell"><p class="fr-track">{{ content label }}</p><p>{{ content 3 }}</p></div>
+      </div>
+  </div>
 </section>
 
-<section class="c-sec" id="week">
-  <p class="c-label">{{ week label }}</p>
-  <h2>{{ week heading }}</h2>
-  <ol class="c-probs fr-week">
-    <li><b>{{ day 1 title }}</b><span>{{ day 1 text }}</span></li>
-    <li><b>{{ day 2 title }}</b><span>{{ day 2 text }}</span></li>
-    <li><b>{{ day 3 title }}</b><span>{{ day 3 text }}</span></li>
-    <li><b>{{ day 4 title }}</b><span>{{ day 4 text }}</span></li>
-    <li><b>{{ day 5 title }}</b><span>{{ day 5 text }}</span></li>
-    <li><b>{{ day 6 title }}</b><span>{{ day 6 text }}</span></li>
-    <li><b>{{ day 7 title }}</b><span>{{ day 7 text }}</span></li>
-  </ol>
-</section>
-
-<section class="c-sec" id="ask">
-  <p class="c-label">{{ ask label }}</p>
-  <h2>{{ ask heading }}</h2>
-  <ul class="c-probs">
-    <li><b>{{ ask 1 title }}</b><span>{{ ask 1 text }}</span></li>
-    <li><b>{{ ask 2 title }}</b><span>{{ ask 2 text }}</span></li>
-    <li><b>{{ ask 3 title }}</b><span>{{ ask 3 text }}</span></li>
-  </ul>
-</section>
-
-<section class="c-sec c-sec--end" id="me">
-  <p class="c-label">{{ me label }}</p>
-  <h2>{{ me heading }}</h2>
-  <div class="c-body"><p>{{ me paragraph }}</p></div>
+<section class="c-sec c-sec--end" id="help">
   <div class="g-p g-p--hi fr-cta">
-    <h2>{{ cta heading }}</h2>
-    <div class="n-btns"><a class="n-btn n-btn--white" href="mailto:brayden@braydenw.com">brayden@braydenw.com</a></div>
+    <h2>{{ help label }}</h2>
+    <p>{{ help paragraph 1 }}</p>
+    <p>{{ help paragraph 2 }}</p>
+    <div class="n-btns"><a class="n-btn n-btn--white" href="{{ call link }}" target="_blank" rel="noopener">{{ call label }}</a><a class="n-btn n-btn--ghost" href="mailto:brayden@braydenw.com">brayden@braydenw.com</a></div>
   </div>
 </section>
 
 <section class="c-more">
   <p class="c-label">{{ more label }}</p>
-  <div class="c-more__grid">
-      <!-- @card /presents -->
+  <div class="c-more__grid fr-more">
       <!-- @card /opal -->
+      <!-- @card /presents -->
+      <!-- @card /slack -->
   </div>
 </section>
 
