@@ -88,13 +88,6 @@ More ideas
 I have a lot more ideas, for kids, parents, families and growth. I’d love to share all of them. Let’s schedule a call.
 
 
-## video label
-A quick hello
-
-## video link
-<!-- Paste an embed link here, e.g. https://www.loom.com/embed/... or https://www.youtube.com/embed/...
-     Leave it empty and the video section stays hidden. -->
-
 ## resume label
 My résumé
 

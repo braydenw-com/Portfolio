@@ -847,12 +847,3 @@
   addEventListener('resize',up);document.addEventListener('click',function(){setTimeout(up,50)});up();
 })();
 
-/* Freckle video slot: shows only when content/freckle.md has a "video link". */
-document.querySelectorAll('[data-video]').forEach(function(s){
-  var u=(s.getAttribute('data-video')||'').trim();
-  if(!/^https:\/\//.test(u))return;
-  var f=s.querySelector('.fr-video__frame'),el;
-  if(/\.(mp4|webm|mov)(\?|$)/i.test(u)){el=document.createElement('video');el.controls=true;el.playsInline=true;el.preload='metadata';el.src=u;}
-  else{el=document.createElement('iframe');el.src=u;el.title='Video from Brayden';el.allow='autoplay; fullscreen; picture-in-picture';el.allowFullscreen=true;el.loading='lazy';}
-  f.appendChild(el);s.hidden=false;
-});
