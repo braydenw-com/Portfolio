@@ -2707,6 +2707,80 @@ linear-gradient(90deg,transparent 47%,#fff 47% 53%,transparent 53%),linear-gradi
 .fr-mock--top{margin-top:clamp(1rem,2vw,1.5rem)}.fr-mock--top h2{margin:0 0 .6rem}
 .c-sum+.c-sum{margin-top:.8rem}.fr-ideas2__h{font-family:var(--g-serif);font-weight:600;font-size:clamp(1.3rem,2.2vw,1.7rem);letter-spacing:-.02em;margin:clamp(2rem,4vw,3rem) 0 0}
 .fr-moreideas__body .fr-ideas2{margin:0 0 1.2rem}.fr-moreideas__body .fr-ideas2 .fr-cell{background:#fff}
+/* ===== Zest page ===== */
+.zp{--z-ink:#1c2118;--z-cream:#efe7d6;--z-orange:#f29a1f;--z-blue:#0a6cff;--z-teal:#17a398;--z-lav:#dcd7fb}
+.zp .fr-hero.zp-hero{background:var(--z-ink)}
+.zp .fr-hero.zp-hero img{object-position:50% 52%}
+.zp .fr-stage{background:#191d13;color:var(--z-cream)}
+.zp .fr-stage b{color:#fff}
+.zp .fr-track{color:#b85e00}
+.zp .fr-moreideas summary,.zp .fr-cta h2{color:var(--z-ink)}
+.zp .n-btn--blue,.zp .fr-moreideas .n-btn{background:var(--z-blue);border-color:var(--z-blue)}
+.zp .fr-cta{background:var(--z-ink);color:var(--z-cream)}
+.zp .fr-cta h2{color:var(--z-orange)}
+.zp .fr-cta p{color:rgba(239,231,214,.85)}
+.zp .fr-cta .n-btn--white{background:var(--z-cream);color:var(--z-ink);border-color:var(--z-cream)}
+.zp .fr-cta .n-btn--ghost{color:var(--z-cream);border-color:rgba(239,231,214,.5)}
+.zp .n-btn--line{color:var(--z-blue);border-color:var(--z-blue)}
+/* featured idea */
+.zp-feat{display:grid;gap:clamp(1.4rem,3vw,2.4rem)}
+.zp-feat__copy h3{font-family:var(--g-serif);font-weight:600;font-size:clamp(1.6rem,2.8vw,2.2rem);letter-spacing:-.02em;margin:0 0 .6rem}
+.zp-feat .fr-mock__text{margin-bottom:1.2rem}
+.zp-quote{margin:0;max-width:40rem;border-left:3px solid var(--z-orange);padding:.2rem 0 .2rem 1.1rem}
+.zp-quote p{font-family:var(--g-serif);font-size:clamp(1.1rem,1.8vw,1.35rem);line-height:1.35;letter-spacing:-.01em;margin:0 0 .5rem;color:var(--z-ink)}
+.zp-quote cite{font-style:normal;font-size:.85rem;color:var(--h-soft)}
+.zp-screens{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(.8rem,2vw,1.6rem);align-items:start}
+.zp-ph{margin:0}
+.zp-ph figcaption{font-size:.8rem;color:#b85e00;margin-bottom:.6rem;text-align:center}
+.zp-ph__s{aspect-ratio:9/16;border-radius:30px;border:8px solid #111;box-shadow:0 18px 36px -18px rgba(0,0,0,.5);padding:1.1rem 1rem;display:flex;flex-direction:column;gap:.55rem;overflow:hidden;font-size:.8rem;line-height:1.35}
+.zp-btn{margin-top:auto;display:block;text-align:center;background:var(--z-blue);color:#fff;border-radius:99px;padding:.6rem;font-weight:600}
+.zp-btn+.zp-btn{margin-top:0}
+.zp-btn--line{background:transparent;color:var(--z-ink);box-shadow:inset 0 0 0 1.5px var(--z-ink)}
+.zp-small{font-size:.7rem;opacity:.7;margin:0}
+/* chat */
+.zp-ph__s--chat{background:#f7f3ea;color:var(--z-ink)}
+.zp-chat__who{margin:0 0 .2rem;text-align:center;font-weight:700;font-size:.78rem}
+.zp-chat__who::before{content:"";display:inline-block;width:.6rem;height:.6rem;border-radius:50%;background:var(--z-orange);margin-right:.35rem;vertical-align:.02rem}
+.zp-bub{margin:0;max-width:85%;background:#e6e0d2;border-radius:16px 16px 16px 4px;padding:.55rem .7rem}
+.zp-bub--me{align-self:flex-end;background:var(--z-blue);color:#fff;border-radius:16px 16px 4px 16px}
+/* wrapped-style card */
+.zp-ph__s--card{background:repeating-linear-gradient(#efe7d6 0 9px,#e6dcc6 9px 10px);color:var(--z-ink)}
+.zp-k{font-family:var(--g-serif);font-weight:800;text-transform:uppercase;letter-spacing:-.01em;font-size:1.15rem;line-height:1;margin:.2rem 0 .3rem}
+.zp-k i{font-style:normal;color:var(--z-orange)}
+.zp-cols{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;background:#fff;border-radius:12px;padding:.7rem}
+.zp-cols p{margin:0 0 .3rem;font-size:.74rem}
+.zp-cols b{display:inline-block;min-width:1.4rem;color:var(--z-blue)}
+.zp-k2{font-size:.62rem!important;letter-spacing:.08em;text-transform:uppercase;opacity:.6}
+.zp-tag{margin:auto 0 0;background:var(--z-ink);color:var(--z-cream);border-radius:10px;padding:.6rem .7rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+.zp-ph__s--card .zp-small{text-align:right}
+/* friend view */
+.zp-ph__s--friend{background:linear-gradient(160deg,#c9d2fb,#efd9f2);color:var(--z-ink)}
+.zp-ph__s--friend .zp-k{text-transform:none;font-weight:600;font-size:1.25rem}
+.zp-spot{display:flex;gap:.6rem;align-items:center;background:rgba(255,255,255,.75);border-radius:14px;padding:.6rem}
+.zp-spot i{flex:none;width:2.2rem;height:2.2rem;border-radius:10px;background:var(--z-orange)}
+.zp-spot span{display:flex;flex-direction:column;font-size:.72rem}
+.zp-spot b{font-size:.9rem}
+@media (max-width:760px){
+  .zp .fr-hero.zp-hero{aspect-ratio:4/3}
+  .zp-screens{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:72%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:.6rem;margin:0 -1rem;padding-left:1rem;padding-right:1rem}
+  .zp-ph{scroll-snap-align:center}
+}
+.zp .fr-hero.zp-hero{aspect-ratio:3/2}
+.zp .fr-hero.zp-hero img{object-position:50% 62%}
+.zp .c-open h1{font-size:clamp(2.2rem,4.4vw,3.6rem);max-width:20ch}
+.zp-ph__s{aspect-ratio:9/15;font-size:.92rem;gap:.7rem;padding:1.3rem 1.1rem}
+.zp-k{font-size:1.4rem}
+.zp-cols p{font-size:.84rem}
+.zp-k2{font-size:.66rem!important}
+.zp-tag{font-size:.9rem;padding:.75rem .8rem}
+.zp-tag::after{content:"Saves the fancy spots. Lives at the diner.";display:block;font-weight:400;text-transform:none;letter-spacing:0;font-size:.78rem;opacity:.8;margin-top:.2rem}
+.zp-spot b{font-size:1rem}
+.zp-ph__s--friend .zp-small{font-size:.85rem;opacity:.85;font-family:var(--g-serif);font-style:italic}
+.zp-friend__stats{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
+.zp-friend__stats span{background:rgba(255,255,255,.6);border-radius:12px;padding:.55rem .6rem;font-size:.72rem;line-height:1.2}
+.zp-friend__stats b{display:block;font-size:1.25rem;color:var(--z-ink)}
+.zp .fr-cta .n-btn--ghost{background:transparent;color:var(--z-cream);border:1.5px solid rgba(239,231,214,.6)}
+@media (max-width:760px){.zp-ph__s{font-size:.8rem;gap:.55rem;padding:1.1rem .95rem}.zp-k{font-size:1.2rem}}
 
 </style>
 </head>
