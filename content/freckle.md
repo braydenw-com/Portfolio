@@ -67,7 +67,7 @@ I’ll grow a network of parent ambassadors who run Quest days in their own citi
 Where can I help?
 
 ## help paragraph 1
-I’m looking for a role. I can start part-time and remote now, and work in person starting in April.
+I’m looking for a full-time role starting in April.
 
 ## help paragraph 2
 I can design, build in code with help from Claude, and make content. I’d love to hear what you’re working on and where an extra set of hands would actually be useful.
