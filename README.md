@@ -48,5 +48,7 @@ Named tokens at the top of `styles.css`, shown on the design system page
 - Colors: `--color-brayden-blue`, `--color-savannah-night`, `--color-kiln-smoke`,
   `--color-pencil-line`, `--color-porcelain`, `--color-studio-wall`, `--color-sketchbook`
 - Text: `--text-tall-order`, `--text-big-entrance`, `--text-idea-stroll`,
-  `--text-studio-crit`, `--text-opening-line`, `--text-long-chat`,
+  `--text-studio-crit`, `--text-side-quest`, `--text-opening-line`, `--text-long-chat`,
   `--text-survey-says`, `--text-sticky-note`, `--text-name-tag`
+- Sizes behind them: `--fs-h1` to `--fs-cap`, with tablet and phone values in the
+  two media queries under the tokens. Heading tracking is `--ls-h1` to `--ls-h4`

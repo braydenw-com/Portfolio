@@ -103,6 +103,13 @@ def inline(md):
     return re.sub(r'[ \t]*\n[ \t]*', '<br>', s)
 
 
+def kern(page):
+    """Wrap the two letter pairs the fonts space badly: AI in headings, 7/ in stats."""
+    page = re.sub(r'(<h[1-3]\b[^>]*>)(.*?)(</h[1-3]>)', lambda m: m.group(1) + re.sub(
+        r'\bAI\b(?![^<]*>)', '<span class="k-ai">AI</span>', m.group(2)) + m.group(3), page, flags=re.S)
+    return re.sub(r'(<dt\b[^>]*>[^<]*)7/', r'\1<span class="k-7">7</span>/', page)
+
+
 def fill(page, src, words, site):
     def sub(m):
         key = m.group(1)
@@ -117,7 +124,7 @@ def fill(page, src, words, site):
 def render(src, site):
     page = expand((here / 'src' / src).read_text(encoding='utf-8'))
     words = read_content(CONTENT[src]) if src in CONTENT else {}
-    return fill(page, src, words, site)
+    return kern(fill(page, src, words, site))
 
 
 site = read_content('site')

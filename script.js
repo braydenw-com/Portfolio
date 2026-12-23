@@ -563,8 +563,8 @@
 
   console.log(
     '%cHey.%c You opened the console, so we should probably talk.\nbrayden@braydenw.com',
-    'font:700 20px "Bricolage Grotesque",sans-serif;color:#1b4dff',
-    'font:14px/1.6 "Open Sans",system-ui;color:#1c1c1c'
+    'font:700 20px "Schibsted Grotesk",sans-serif;color:#1b4dff',
+    'font:14px/1.6 "IBM Plex Sans",system-ui;color:#1c1c1c'
   );
 })();
 
