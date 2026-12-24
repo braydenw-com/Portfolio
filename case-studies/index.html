@@ -2864,33 +2864,27 @@ linear-gradient(90deg,transparent 47%,#fff 47% 53%,transparent 53%),linear-gradi
 .k-7{letter-spacing:-.08em}
 
 /* ═══ /hire-brayden: the Christmas joke page ═════════════════════════════
-   Each present is a <details>, so it opens without any script. */
+   Each present is a <details>, so it opens without any script. Pictures are
+   the same blue clay style as the /freckle and /zest stages. */
 .xm-gifts{margin-top:2rem;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(.6rem,1.1vw,1rem)}
-.xm-gift{background:var(--h-fill);border-radius:10px;padding:1.6rem 1.4rem;min-height:21rem;text-align:center}
-.xm-gift summary{list-style:none;cursor:pointer;display:grid;justify-items:center;gap:.8rem;border-radius:8px}
+.xm-gift{background:#1435fd;color:#fff;border-radius:16px;overflow:hidden;text-align:center;padding-bottom:1.4rem;align-self:stretch}
+.xm-gift summary{list-style:none;cursor:pointer;display:block;border-radius:16px}
 .xm-gift summary::-webkit-details-marker{display:none}
-.xm-gift summary:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
-.xm-gift summary span{font-size:var(--fs-small);line-height:44px;color:var(--blue)}
-.xm-gift svg{width:min(100%,13rem);height:auto;overflow:visible}
+.xm-gift summary:focus-visible{outline:2px solid #fff;outline-offset:-6px}
+.xm-gift summary span{display:block;font-size:var(--fs-small);font-weight:500;line-height:44px}
+.xm-gift summary:hover span{text-decoration:underline;text-underline-offset:4px}
+.xm-pic{display:block;position:relative;aspect-ratio:1;overflow:hidden}
+.xm-pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .35s ease,transform .5s var(--ease)}
+.xm-pic__open{visibility:hidden;opacity:0;transform:scale(.94)}
+.xm-gift summary:hover .xm-pic img:first-child{transform:rotate(-2deg) scale(1.02)}
+.xm-gift[open] .xm-pic img:first-child{opacity:0}
+.xm-gift[open] .xm-pic__open{visibility:visible;opacity:1;transform:none}
 .xm-gift[open] summary{cursor:default;pointer-events:none}
 .xm-gift[open] summary span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-.xm-gift p{margin:.9rem auto 0;max-width:26ch;font-size:var(--fs-small);line-height:1.5;color:var(--h-soft);text-wrap:balance}
-.xm-gift b{display:block;margin-bottom:.2rem;font:var(--text-side-quest);letter-spacing:var(--ls-h4);color:var(--h-text)}
-.xm-box{fill:var(--blue)}
-.xm-top{fill:#1640d9}
-.xm-rib{fill:#fff}
-.xm-lid .xm-rib{stroke:#1640d9;stroke-width:2;stroke-linejoin:round}
-.xm-card{fill:#fff;stroke:var(--color-porcelain);stroke-width:2}
-.xm-tree{fill:var(--blue)}
-.xm-fold{fill:none;stroke:rgba(255,255,255,.45);stroke-width:2}
-.xm-flap{fill:#1640d9;transform-origin:100px 62px}
-.xm-lid,.xm-card,.xm-tree,.xm-flap{transition:transform .5s var(--ease)}
-.xm-lid{transform-origin:100px 80px}
-.xm-gift summary:hover .xm-lid{transform:rotate(-4deg) translateY(-4px)}
-.xm-gift[open] .xm-lid{transform:translate(14px,-26px) rotate(14deg)}
-.xm-gift[open] .xm-flap{transform:scaleY(0)}
-.xm-gift[open] :is(.xm-card,.xm-tree){transform:translateY(-50px)}
-.xm-end{margin-top:clamp(.6rem,1.1vw,1rem);background:var(--h-fill);border-radius:10px;padding:clamp(1.6rem,3.5vw,3rem)}
+.xm-gift p{margin:0 auto;padding:0 1.2rem;max-width:30ch;min-height:4.6rem;font-size:var(--fs-small);line-height:1.5;text-wrap:balance}
+.xm-gift b{display:block;margin-bottom:.2rem;font:var(--text-side-quest);letter-spacing:var(--ls-h4)}
+.xm-gift:not([open]){padding-bottom:3.25rem}
+.xm-end{margin-top:clamp(.6rem,1.1vw,1rem);background:var(--h-fill);border-radius:16px;padding:clamp(1.6rem,3.5vw,3rem)}
 .cs .xm-end h2{margin:0;font:var(--text-idea-stroll);letter-spacing:var(--ls-h2);color:var(--h-text);text-wrap:balance}
 .xm-end .c-body p{margin:0 0 .8rem}
 @supports selector(:has(a)){
@@ -2898,8 +2892,8 @@ linear-gradient(90deg,transparent 47%,#fff 47% 53%,transparent 53%),linear-gradi
   .xm-end{animation:xm-in .6s var(--ease) both}
 }
 @keyframes xm-in{from{opacity:0;transform:translateY(14px)}}
-@media (max-width:760px){.xm-gifts{grid-template-columns:1fr}.xm-gift{min-height:18.5rem}}
-@media (prefers-reduced-motion:reduce){.xm-lid,.xm-card,.xm-tree,.xm-flap{transition:none}.xm-end{animation:none}}
+@media (max-width:760px){.xm-gifts{grid-template-columns:1fr}.xm-gift{min-height:0}.xm-pic{aspect-ratio:5/4}.xm-gift p{min-height:0}.xm-gift:not([open]){padding-bottom:1rem}}
+@media (prefers-reduced-motion:reduce){.xm-pic img{transition:none}.xm-end{animation:none}}
 
 </style>
 </head>
