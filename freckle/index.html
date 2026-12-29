@@ -3739,7 +3739,7 @@ linear-gradient(90deg,transparent 47%,#fff 47% 53%,transparent 53%),linear-gradi
   function preview(){var v=vel(),h=home();cx.fillStyle=BLUE;for(var i=1;i<9;i++){var t=i*.06,x=h.x+v.vx*t,y=h.y+v.vy*t+.5*G*t*t;if(y>gy)break;cx.globalAlpha=1-i/10;cx.fillRect(snap(x),snap(y),P,P)}cx.globalAlpha=1}
   function label(t,y,font){cx.fillStyle=SOFT;cx.font=font;cx.textAlign='center';cx.fillText(t,W/2,y)}
   function draw(){if(state==='intro')return;cx.setTransform(dpr,0,0,dpr,0,0);cx.clearRect(0,0,W,H);if(shake>0)cx.translate((Math.random()-.5)*14*shake,(Math.random()-.5)*6*shake);
-    if(state==='play'&&res.length===2&&tgt){var gr=cx.createRadialGradient(tgt.x,gy-20,30,tgt.x,gy-20,Math.max(W,H)*.7);gr.addColorStop(0,'rgba(255,255,255,0)');gr.addColorStop(1,'rgba(11,13,26,.10)');cx.fillStyle=gr;cx.fillRect(-20,-20,W+40,H+40)}cx.fillStyle=LINE;cx.fillRect(0,gy,W,1);
+    cx.fillStyle=LINE;cx.fillRect(0,gy,W,1);
     if(state==='play'||state==='over')target();
     if(state==='play'||state==='over'){for(var i=0;i<3;i++){var cxp=W/2+(i-1)*44,cyp=26,r0=res[i];
       if(r0===1)bagel(cxp,cyp);else if(r0===0){bagel(cxp,cyp,1,'#d3d6de','#eceef2');cx.fillStyle=SOFT;cx.fillRect(snap(cxp)-6,snap(cyp)-1,12,3)}
