@@ -13,7 +13,7 @@ Brayden
 Wisniewski
 
 ## tagline
-I watch people get stuck, then design the way out.
+I design and build community with unreasonable audacity.
 
 ## status
 UX at SCAD, graduating March 2027. Open to new-grad product design roles.
