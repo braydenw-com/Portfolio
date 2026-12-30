@@ -3800,7 +3800,7 @@ linear-gradient(90deg,transparent 47%,#fff 47% 53%,transparent 53%),linear-gradi
     if(state==='howto')return;
     if(state!=='play'){if(state==='over'){cx.fillStyle='rgba(255,255,255,.85)';cx.fillRect(0,0,W,gy)}
       if(state==='idle'){var sx=W*(W<520?.68:.72),pw=snap(W<520?120:180),px0=snap(sx-pw/2);cx.fillStyle=INK;cx.fillRect(px0,gy-8,pw,P);cx.fillRect(px0+2*P,gy-4,pw-4*P,P);STACK.forEach(function(o){bagel(sx+o[0],gy-8-18+o[1],1,'#b9bcc6','#e3e6ec')});var o=oPos();cx.fillStyle=INK;cx.textAlign='left';cx.font='800 '+o.fs+'px '+HEAD;cx.fillText('Bagel',0,o.y1);cx.fillText('T',0,o.y2);ring(o.x,o.y,o.r);cx.fillStyle=INK;cx.fillText('ss',o.ss,o.y2);
-        cx.font='800 '+o.fs+'px '+HEAD;var ssw=cx.measureText('ss').width;cx.fillStyle=BLUE;cx.font='500 '+(W<520?13:15)+'px '+BODY;cx.fillText((TOUCH?'Tap':'Click')+' to start'+(beat?'  \u00b7  score to beat: '+beat:best?'  \u00b7  best '+best:''),0,o.y1-o.fs*.9)
+        cx.font='800 '+o.fs+'px '+HEAD;var ssw=cx.measureText('ss').width;cx.fillStyle=BLUE;cx.font='500 '+(W<520?13:15)+'px '+BODY;cx.fillText((TOUCH?'Tap':'Click')+' to start'+'  \u00b7  '+(beat?'score to beat: '+beat:'3 misses, then share your score'),0,o.y1-o.fs*.9-(W<520?22:0))
         if(!raf)loopStart()}
       else{var V=score<1?'The bagels win this round.':beat&&score>beat?'You win. Bagel bragging rights.':record&&score>4?'New high score. Legendary.':score<5?'We don\u2019t talk about this.':score<15?'Respectable. The bagel council approves.':'Certified bagel legend.';
         cx.textAlign='center';cx.fillStyle=BLUE;cx.font='800 '+(W<520?56:64)+'px '+HEAD;cx.fillText(score,W/2,72);cx.fillStyle=INK;cx.font='600 '+(W<520?17:20)+'px '+HEAD;cx.fillText(V,W/2,104);label((TOUCH?'Tap':'Click')+' to go again  \u00b7  best '+best,128,'14px '+BODY)}}}
@@ -3851,8 +3851,9 @@ linear-gradient(90deg,transparent 47%,#fff 47% 53%,transparent 53%),linear-gradi
   window.addEventListener('resize',size);size();
   if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){size()});
   cv.addEventListener('contextmenu',function(e){e.preventDefault()});
-  // Sharing. Phones open the share sheet; computers copy the link or download the image.
-  function shareUrl(){return 'https://www.braydenw.com/bagels/?beat='+score}
+  // Sharing is one link to a page showing this score's image (see src/score.html).
+  // Phones open the share sheet; computers copy the link.
+  function shareUrl(){return 'https://www.braydenw.com/bagels/'+(score>100?'over-100':score)+'/'}
   function card(done){var c=document.createElement('canvas'),x=c.getContext('2d'),u=52;c.width=c.height=1080;x.fillStyle=BLUE;x.fillRect(0,0,1080,1080);
     function px(cx0,cy0,z,a,h){for(var r=0;r<9;r++)for(var q=0;q<9;q++){var v=BAGEL[r][q];if(v==='0')continue;x.fillStyle=v==='2'?h:a;x.fillRect(cx0+(q-4.5)*z,cy0+(r-4.5)*z,z,z)}}
     px(880,940,u,'#fff',SHINE);
@@ -3862,9 +3863,9 @@ linear-gradient(90deg,transparent 47%,#fff 47% 53%,transparent 53%),linear-gradi
     x.font='600 44px '+HEAD;x.fillText('Can you beat me?',84,930);x.font='500 36px '+BODY;x.fillText('braydenw.com/bagels',84,990);
     c.toBlob(done,'image/png')}
   function said(btn,t){var was=btn.getAttribute('data-label')||btn.textContent;btn.setAttribute('data-label',was);btn.textContent=t;clearTimeout(btn._t);btn._t=setTimeout(function(){btn.textContent=was},2000)}
-  shareBtn.addEventListener('click',function(){var url=shareUrl(),text='I scored '+score+' in Bagel Toss. Can you beat me?';
-    function copy(){var full=text+' '+url;if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(full).then(function(){said(shareBtn,'Link copied')},function(){window.prompt('Copy your link',full)});else window.prompt('Copy your link',full)}
-    if(TOUCH&&navigator.share)navigator.share({title:'Bagel Toss',text:text,url:url}).catch(function(e){if(e&&e.name!=='AbortError')copy()});else copy()});
+  shareBtn.addEventListener('click',function(){var url=shareUrl();
+    function copy(){if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(url).then(function(){said(shareBtn,'Link copied')},function(){window.prompt('Copy your link',url)});else window.prompt('Copy your link',url)}
+    if(TOUCH&&navigator.share)navigator.share({url:url}).catch(function(e){if(e&&e.name!=='AbortError')copy()});else copy()});
   saveBtn.addEventListener('click',function(){card(function(blob){if(!blob)return;var file;try{file=new File([blob],'bagel-score.png',{type:'image/png'})}catch(e){}
     function save(){var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='bagel-score.png';document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(a.href)},2000);said(saveBtn,'Image saved')}
     if(TOUCH&&file&&navigator.canShare&&navigator.canShare({files:[file]}))navigator.share({files:[file]}).catch(function(e){if(e&&e.name!=='AbortError')save()});else save()})});

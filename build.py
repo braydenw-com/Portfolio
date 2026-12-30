@@ -52,7 +52,7 @@ PAGES = {'page.html':  'index.html',
 CONTENT = {'page.html': 'home', 'about.html': 'about', 'freckle.html': 'freckle',
            'zest.html': 'zest', 'slack.html': 'slack',
            'opal.html': 'opal', 'presents.html': 'presents', 'ibm.html': 'ibm',
-           'privacy.html': 'privacy', 'hire.html': 'hire', 'guide.html': 'guide', 'dsguide.html': 'dsguide', '404.html': '404', 'bagels.html': 'bagels', 'nest.html': 'nest'}
+           'privacy.html': 'privacy', 'hire.html': 'hire', 'guide.html': 'guide', 'dsguide.html': 'dsguide', '404.html': '404', 'bagels.html': '404', 'nest.html': 'nest'}
 
 
 def partial(name):
@@ -165,3 +165,16 @@ for src, out in PAGES.items():
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_text(page, encoding='utf-8')
     print(f'{out:<18} {len(page):>7,} bytes')
+
+# Shared Bagel Toss scores: a small page per score, so each link previews as
+# that score's image. Scores past 100 share one "100+" page. The pictures are
+# in images/bagel-scores/ and were drawn once in the game's style.
+template = (here / 'src' / 'score.html').read_text(encoding='utf-8')
+for n in range(102):
+    values = {'slug': str(n) if n <= 100 else 'over-100',
+              'score': str(n) if n <= 100 else '100+', 'beat': str(min(n, 100))}
+    page = SLOT.sub(lambda m: values[m.group(1)], template)
+    dest = here / 'bagels' / values['slug'] / 'index.html'
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    dest.write_text(page, encoding='utf-8')
+print('bagels/0 to 100, over-100')
