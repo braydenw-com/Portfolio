@@ -29,7 +29,7 @@
 <meta name="description" content="This page wandered off.">
 <meta property="og:url" content="https://www.braydenw.com/">
 <meta property="og:title" content="Brayden Wisniewski">
-<meta property="og:description" content="Designer. People person. Kinda tall.">
+<meta property="og:description" content="I design and build community with unreasonable audacity.">
 <meta property="og:image" content="https://www.braydenw.com/images/og-card.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -2227,7 +2227,16 @@ button.c-link{font:inherit;cursor:pointer;background:none}
 .nf .bc__score{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .cs .nf{min-height:calc(100vh - 19rem);min-height:calc(100svh - 19rem)}
 .nf .nf__code{margin:0 0 .5rem;font:600 .95rem/1 var(--font-head);letter-spacing:.04em;color:var(--color-brayden-blue)}
-[data-page="404"] .foot__top{display:none}
+[data-page="404"] .foot__top,[data-page="bagels"] .foot__top{display:none}
+/* Share buttons, over the canvas once a run ends */
+.bc__share{position:absolute;left:0;right:0;top:148px;display:flex;justify-content:center;flex-wrap:wrap;gap:.5rem;margin:0;pointer-events:none}
+.bc__share[hidden]{display:none}
+.bc__share .c-link{pointer-events:auto;border:1px solid var(--color-pencil-line);border-radius:999px;padding:.5rem 1rem;background:#fff;font-size:.95rem;line-height:1.3}
+.bc__share #bc-share-link{background:var(--color-brayden-blue);border-color:var(--color-brayden-blue);color:#fff}
+.bc__share .c-link:hover,.bc__share .c-link:focus-visible{border-color:var(--color-savannah-night)}
+.bc__share #bc-share-link:hover,.bc__share #bc-share-link:focus-visible{background:var(--color-savannah-night)}
+@media (max-width:420px){.bc__share .c-link{padding:.5rem .75rem;font-size:.875rem}}
+@media (max-width:359px){.bc__share{flex-wrap:nowrap;gap:.35rem}.bc__share .c-link{padding:.5rem .6rem;font-size:.8125rem;white-space:nowrap}}
 .bc,.bc__canvas{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
 
 /* Footer: tighter and lighter */
@@ -2832,8 +2841,8 @@ linear-gradient(90deg,transparent 47%,#fff 47% 53%,transparent 53%),linear-gradi
   font-family:var(--font-head);font-size:var(--fs-h4);line-height:1.3;letter-spacing:var(--ls-h4)}
 .c-probs b,.c-feat figcaption b,.c-qv__hi b,.c-tl__head b,.c-nda b,.c-how__body h3{font-weight:600}
 .g-hey{font-size:var(--fs-h4);line-height:1.3;letter-spacing:var(--ls-h4)}
-/* Smaller laptops: a touch smaller so the tagline stays on two lines beside the work */
-@media (min-width:1001px) and (max-width:1340px){.g-hey{font-size:1.125rem}}
+/* Narrow sidebar: the phone size keeps the tagline to two lines. */
+@media (min-width:1001px) and (max-width:1365px){.g-hey{font-size:1.125rem}}
 /* Stats */
 .c-stats dt,.c-jump{font-size:var(--fs-stat);line-height:1;letter-spacing:-.02em}
 /* Résumé skill labels */
@@ -2918,7 +2927,7 @@ linear-gradient(90deg,transparent 47%,#fff 47% 53%,transparent 53%),linear-gradi
   </div>
   <div class="g-hello__body">
     <a class="g-mark g-mark--link" href="/"><span>Brayden</span> <span>Wisniewski</span></a>
-    <p class="g-hey">I watch people get stuck, then design the way out.</p>
+    <p class="g-hey">I design and build community with unreasonable audacity.</p>
     <div class="g-hello__row">
       <p>UX at SCAD, graduating March 2027. Open to new-grad product design roles.</p>
     </div>
@@ -2939,7 +2948,11 @@ linear-gradient(90deg,transparent 47%,#fff 47% 53%,transparent 53%),linear-gradi
 <section class="c-open nf" id="lost">
   <div class="bc" id="bagel-catch">
     <p class="bc__score" aria-live="polite"><b id="bc-score">0</b> points <span class="bc__best">best <span id="bc-best">0</span></span></p>
-    <canvas class="bc__canvas" id="bc-canvas" role="img" aria-label="Bagel Toss game. Click or tap to start, then hold the mouse button or your finger down and let go to toss a bagel onto the plate or the cream cheese."></canvas>
+    <canvas class="bc__canvas" id="bc-canvas" role="img" aria-label="Bagel Toss game. Click or tap to start, then hold the mouse button or your finger down and let go to toss a bagel onto the plate or the cream cheese. Three misses end the run."></canvas>
+    <p class="bc__share" id="bc-share" hidden>
+      <button type="button" class="c-link" id="bc-share-link">Share your bagel score</button>
+      <button type="button" class="c-link" id="bc-share-image">Save image</button>
+    </p>
   </div>
   <p class="nf__code">404</p>
   <h1 class="nf__title">Well, this is awkward.</h1>
@@ -3594,7 +3607,8 @@ linear-gradient(90deg,transparent 47%,#fff 47% 53%,transparent 53%),linear-gradi
 
 // Bagel Toss: the game strip on the 404 page. Hold (mouse, finger or space)
 // and let go to toss a bagel onto the target: a plate is
-// worth 1, a tub of cream cheese is worth 3 (a quiet bonus). Best of three throws.
+// worth 1, a tub of cream cheese is worth 3 (a quiet bonus). It keeps going, and
+// gets harder, until three misses. Then you can share the score as a link or image.
 (function(){
   var cv=document.getElementById('bc-canvas');
   if(!cv||!cv.getContext)return;
@@ -3604,32 +3618,34 @@ linear-gradient(90deg,transparent 47%,#fff 47% 53%,transparent 53%),linear-gradi
   var BLUE='#1b4dff',INK='#0b0d1a',SOFT='#5b5e70',LINE='rgba(11,13,26,.18)',SHINE='#a9bcff',P=4,G=760,VMAX=860;
   var BODY="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif",HEAD="'Schibsted Grotesk','Helvetica Neue',Arial,sans-serif";
   var BAGEL=['001111100','011111110','112111111','111000111','111000111','111000111','111111111','011111110','001111100'];
-  var res=[],shake=0,won=false,W=0,H=0,dpr=1,gy=0,state='idle',score=0,best=0,misses=0,b=null,tgt=null,aim={a:50,p:0,charging:false,t:0},drag=null,pop=null,last=0,raf=0,readyAt=0,hintT=0;
+  var shake=0,record=false,overAt=0,beat=0,W=0,H=0,dpr=1,gy=0,state='idle',score=0,best=0,misses=0,b=null,tgt=null,aim={a:50,p:0,charging:false,t:0},drag=null,pop=null,last=0,raf=0,readyAt=0,hintT=0;
   try{best=+localStorage.getItem('bw-bagel-toss')||0}catch(e){}
+  try{beat=Math.min(9999,Math.max(0,parseInt(new URLSearchParams(location.search).get('beat'),10)||0))}catch(e){}
   bestEl.textContent=best;cv.tabIndex=0;
+  var shareBox=document.getElementById('bc-share'),shareBtn=document.getElementById('bc-share-link'),saveBtn=document.getElementById('bc-share-image');
   function size(){var r=cv.getBoundingClientRect();dpr=Math.min(2,window.devicePixelRatio||1);W=r.width;H=r.height;gy=H-14;
     cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);cx.setTransform(dpr,0,0,dpr,0,0);cx.imageSmoothingEnabled=false;
     if(!b)reset();if(!tgt)newTarget();draw()}
   function home(){return {x:48,y:gy-18}}
   function reset(){var h=home();b={x:h.x,y:h.y,vx:0,vy:0,fly:false};readyAt=performance.now();clearTimeout(hintT);hintT=setTimeout(function(){if(state==='play')draw()},10050)}
   function newTarget(){var tub=Math.random()<.35+Math.min(.25,score*.01),lo=Math.max(W*.55,190);
-    tgt=tub?{kind:'tub',w:48,h:40,pts:3}:{kind:'plate',w:Math.max(64,100-score*2),h:8,pts:1};tgt.x=lo+Math.random()*Math.max(0,W-lo-60)}
-  function start(){res=[];won=false;state='play';score=0;misses=0;scoreEl.textContent=0;reset();newTarget();loopStart()}
-  function over(){state='over';if(score>best){best=score;bestEl.textContent=best;try{localStorage.setItem('bw-bagel-toss',best)}catch(e){}}draw()}
+    tgt=tub?{kind:'tub',w:48,h:40,pts:3}:{kind:'plate',w:Math.max(48,100-score*2),h:8,pts:1};tgt.x=lo+Math.random()*Math.max(0,W-lo-60)}
+  function start(){record=false;shareBox.hidden=true;state='play';score=0;misses=0;scoreEl.textContent=0;reset();newTarget();loopStart()}
+  function over(){state='over';overAt=performance.now();shareBox.hidden=false;if(score>best){record=true;best=score;bestEl.textContent=best;try{localStorage.setItem('bw-bagel-toss',best)}catch(e){}}draw()}
   function vel(){var a=48*Math.PI/180,v=VMAX*Math.sqrt(.12+.88*aim.p);return {vx:Math.cos(a)*v,vy:-Math.sin(a)*v}}
   function toss(v){if(state!=='play'||b.fly)return;if(Math.hypot(v.vx,v.vy)<60)return;b.vx=v.vx;b.vy=v.vy;b.fly=true;loopStart()}
   function loopStart(){if(!raf){last=performance.now();raf=requestAnimationFrame(loop)}}
   function loop(now){raf=0;var dt=Math.min(.033,(now-last)/1000);last=now;
-    if(aim.charging){aim.t+=dt;aim.p=.5-.5*Math.cos(aim.t*2.4)}
+    if(aim.charging){aim.t+=dt;aim.p=.5-.5*Math.cos(aim.t*2.4*(1+Math.min(.8,score*.02)))}
     if(pop){pop.t-=dt;if(pop.t<=0)pop=null}if(shake>0)shake=Math.max(0,shake-dt);
-    if(state==='play'&&b.fly){if(res.length===2&&b.vy>0&&Math.abs(b.x-tgt.x)<160)dt*=.35;var py=b.y;b.vy+=G*dt;b.x+=b.vx*dt;b.y+=b.vy*dt;
+    if(state==='play'&&b.fly){if(best&&score<=best&&score+tgt.pts>best&&b.vy>0&&Math.abs(b.x-tgt.x)<160)dt*=.35;var py=b.y;b.vy+=G*dt;b.x+=b.vx*dt;b.y+=b.vy*dt;
       var top=gy-tgt.h,half=tgt.w/2,r=18;
       if(b.vy>0&&py+r*.4<=top&&b.y+r*.4>=top&&Math.abs(b.x-tgt.x)<half){score+=tgt.pts;scoreEl.textContent=score;
         pop={x:tgt.x,y:top-26,t:.9,txt:tgt.kind==='tub'?'Schmear!':'Nice'};b.fly=false;b.y=top-r*.4;b.x=tgt.x;
-        res.push(1);setTimeout(function(){if(state!=='play')return;if(res.length>=3){over();return}reset();newTarget();draw()},650)}
+        setTimeout(function(){if(state!=='play')return;reset();newTarget();draw()},450)}
       else if(tgt.kind==='tub'&&b.y+r*.4>top&&Math.abs(b.x-tgt.x)<half+r*.6&&b.vx>0){b.vx=-b.vx*.35;b.x=tgt.x-half-r*.6}
-      if(b.fly&&(b.y+r*.4>=gy||b.x>W+20||b.x<-20)){b.fly=false;b.y=Math.min(b.y,gy-r*.4);misses++;res.push(0);shake=.35;pop=null;
-        setTimeout(function(){if(state!=='play')return;if(res.length>=3){over();return}reset();newTarget();draw()},650)}}
+      if(b.fly&&(b.y+r*.4>=gy||b.x>W+20||b.x<-20)){b.fly=false;b.y=Math.min(b.y,gy-r*.4);misses++;shake=.35;pop=null;
+        setTimeout(function(){if(state!=='play')return;if(misses>=3){over();return}reset();newTarget();draw()},650)}}
     draw();if((b.fly||aim.charging||pop||shake)&&!raf)raf=requestAnimationFrame(loop)}
   function snap(v){return Math.round(v/P)*P}
   function bagel(x,y,alpha,c1,c2){cx.globalAlpha=alpha||1;var x0=snap(x)-4*P,y0=snap(y)-4*P;
@@ -3642,22 +3658,24 @@ linear-gradient(90deg,transparent 47%,#fff 47% 53%,transparent 53%),linear-gradi
   function label(t,y,font){cx.fillStyle=SOFT;cx.font=font;cx.textAlign='center';cx.fillText(t,W/2,y)}
   function draw(){if(state==='intro')return;cx.setTransform(dpr,0,0,dpr,0,0);cx.clearRect(0,0,W,H);if(shake>0)cx.translate((Math.random()-.5)*14*shake,(Math.random()-.5)*6*shake);
     cx.fillStyle=LINE;cx.fillRect(0,gy,W,1);
-    if(state==='play'||state==='over')target();
-    if(state==='play'||state==='over'){for(var i=0;i<3;i++){var cxp=W/2+(i-1)*44,cyp=26,r0=res[i];
-      if(r0===1)bagel(cxp,cyp);else if(r0===0){bagel(cxp,cyp,1,'#d3d6de','#eceef2');cx.fillStyle=SOFT;cx.fillRect(snap(cxp)-6,snap(cyp)-1,12,3)}
-      else{var pul=(state==='play'&&i===res.length)?.6+.4*Math.sin(performance.now()/160):.45;bagel(cxp,cyp,pul,'#b9bcc6','#e3e6ec')}}
+    if(state==='play')target();
+    if(state==='play'){for(var i=0;i<3;i++){var cxp=W/2+(i-1)*44,cyp=26;
+      if(i<3-misses)bagel(cxp,cyp);else{bagel(cxp,cyp,1,'#d3d6de','#eceef2');cx.fillStyle=SOFT;cx.fillRect(snap(cxp)-6,snap(cyp)-1,12,3)}}
+      cx.textAlign='left';cx.fillStyle=BLUE;cx.font='700 32px '+HEAD;cx.fillText(score,0,36);
+      var goal=Math.max(best,beat);if(goal){cx.textAlign='right';cx.fillStyle=SOFT;cx.font='13px '+BODY;cx.fillText(score>goal?'new best':(beat>best?'beat ':'best ')+goal,W,30)}
       if(state==='play'&&!raf&&!b.fly)loopStart()}
     if(state==='play'&&!b.fly&&aim.charging)preview();
-    if(state==='play'&&(!res.length||(!b.fly&&!aim.charging&&performance.now()-readyAt>1e4))){cx.fillStyle=SOFT;cx.font='12px '+BODY;cx.textAlign='left';cx.fillText((TOUCH?'Hold your finger down, then let go to throw':'Hold the mouse button down, then let go to throw'),70,gy-34)}
+    if(state==='play'&&((!score&&!misses)||(!b.fly&&!aim.charging&&performance.now()-readyAt>1e4))){cx.fillStyle=SOFT;cx.font='12px '+BODY;cx.textAlign='left';cx.fillText((TOUCH?'Hold your finger down, then let go to throw':'Hold the mouse button down, then let go to throw'),70,gy-34)}
     if(aim.charging){cx.fillStyle=LINE;cx.fillRect(28,gy-56,60,P*2);cx.fillStyle=BLUE;cx.fillRect(28,gy-56,60*aim.p,P*2)}
-    if(b&&state!=='idle')bagel(b.x,b.y);
+    if(b&&state!=='idle'&&state!=='over')bagel(b.x,b.y);
     if(pop){cx.fillStyle=pop.txt==='Miss'?SOFT:BLUE;cx.font='600 14px '+HEAD;cx.textAlign='center';cx.fillText(pop.txt,pop.x,pop.y-(.9-pop.t)*14)}
     if(state==='howto')return;
     if(state!=='play'){if(state==='over'){cx.fillStyle='rgba(255,255,255,.85)';cx.fillRect(0,0,W,gy)}
       if(state==='idle'){var sx=W*(W<520?.68:.72),pw=snap(W<520?120:180),px0=snap(sx-pw/2);cx.fillStyle=INK;cx.fillRect(px0,gy-8,pw,P);cx.fillRect(px0+2*P,gy-4,pw-4*P,P);STACK.forEach(function(o){bagel(sx+o[0],gy-8-18+o[1],1,'#b9bcc6','#e3e6ec')});var o=oPos();cx.fillStyle=INK;cx.textAlign='left';cx.font='800 '+o.fs+'px '+HEAD;cx.fillText('Bagel',0,o.y1);cx.fillText('T',0,o.y2);ring(o.x,o.y,o.r);cx.fillStyle=INK;cx.fillText('ss',o.ss,o.y2);
-        cx.font='800 '+o.fs+'px '+HEAD;var ssw=cx.measureText('ss').width;cx.fillStyle=BLUE;cx.font='500 '+(W<520?13:15)+'px '+BODY;cx.fillText((TOUCH?'Tap':'Click')+' to start'+(best?'  \u00b7  best '+best:''),0,o.y1-o.fs*.9)
+        cx.font='800 '+o.fs+'px '+HEAD;var ssw=cx.measureText('ss').width;cx.fillStyle=BLUE;cx.font='500 '+(W<520?13:15)+'px '+BODY;cx.fillText((TOUCH?'Tap':'Click')+' to start'+(beat?'  \u00b7  score to beat: '+beat:best?'  \u00b7  best '+best:''),0,o.y1-o.fs*.9)
         if(!raf)loopStart()}
-      else{var n=res.reduce(function(a,c){return a+c},0),V=['The bagels win this round.','One for three. We don\u2019t talk about this.','Respectable. The bagel council approves.','Flawless. Legendary.'];cx.fillStyle=INK;cx.font='600 '+(W<520?18:22)+'px '+HEAD;cx.textAlign='center';cx.fillText(V[n],W/2,H/2+4);label(TOUCH?'Tap to go again':'Click to go again',H/2+28,'14px '+BODY)}}}
+      else{var V=score<1?'The bagels win this round.':beat&&score>beat?'You win. Bagel bragging rights.':record&&score>4?'New high score. Legendary.':score<5?'We don\u2019t talk about this.':score<15?'Respectable. The bagel council approves.':'Certified bagel legend.';
+        cx.textAlign='center';cx.fillStyle=BLUE;cx.font='800 '+(W<520?56:64)+'px '+HEAD;cx.fillText(score,W/2,72);cx.fillStyle=INK;cx.font='600 '+(W<520?17:20)+'px '+HEAD;cx.fillText(V,W/2,104);label((TOUCH?'Tap':'Click')+' to go again  \u00b7  best '+best,128,'14px '+BODY)}}}
   var STACK=[[-60,0],[-20,0],[20,0],[60,0],[-40,-32],[0,-32],[40,-32],[-20,-64],[20,-64]],fly=[],introT=0;
   // The "o" in "Toss" is measured from the font so the bagel sits exactly where the letter would.
   function oPos(){var fs=W<520?50:92,y2=gy-8,y1=Math.round(y2-fs*.96);cx.font='800 '+fs+'px '+HEAD;
@@ -3690,11 +3708,11 @@ linear-gradient(90deg,transparent 47%,#fff 47% 53%,transparent 53%),linear-gradi
     if(t<1){var p=Math.min(1,t/0.9);cap=(TOUCH?'Hold your finger down\u2026':'Hold the mouse button down\u2026');cx.fillStyle=LINE;cx.fillRect(28,gy-56,60,P*2);cx.fillStyle=BLUE;cx.fillRect(28,gy-56,60*p,P*2);
       cx.fillStyle=BLUE;for(var k=1;k<9;k++){var q=k/9;cx.globalAlpha=(1-q)*p;cx.fillRect(snap(hx+(tx-hx)*q*p),snap(hy-Math.sin(q*Math.PI)*110*p),P,P)}cx.globalAlpha=1}
     else if(t<1.8){var q=(t-1)/0.8;cap='\u2026then let go!';bx=hx+(tx-hx)*q;by=hy-Math.sin(q*Math.PI)*110+(gy-8-18-hy)*q}
-    else{cap='Land it to score.';bx=tx;by=gy-8-18;cx.fillStyle=BLUE;cx.font='600 14px '+HEAD;cx.textAlign='center';cx.fillText('+1',tx,gy-8-18-30-(t-1.8)*12)}
+    else{cap='Land it to score. Three misses and you\u2019re out.';bx=tx;by=gy-8-18;cx.fillStyle=BLUE;cx.font='600 14px '+HEAD;cx.textAlign='center';cx.fillText('+1',tx,gy-8-18-30-(t-1.8)*12)}
     bagel(bx,by);
     cx.fillStyle=SOFT;cx.font='15px '+BODY;cx.textAlign='center';cx.fillText(cap,W/2,56);
     requestAnimationFrame(demoLoop)}
-  function hold(){if(state==='intro')return;if(state==='idle'){if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)howto();else burst();return}if(state==='howto'||state==='over'){ready=0;start();return}if(b.fly||aim.charging)return;aim.charging=true;aim.t=0;aim.p=0;loopStart()}
+  function hold(){if(state==='intro')return;if(state==='idle'){if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)howto();else burst();return}if(state==='over'&&performance.now()-overAt<500)return;if(state==='howto'||state==='over'){ready=0;start();return}if(b.fly||aim.charging)return;aim.charging=true;aim.t=0;aim.p=0;loopStart()}
   function letGo(){if(!aim.charging)return;aim.charging=false;toss(vel());draw()}
   cv.addEventListener('pointerdown',function(e){e.preventDefault();cv.setPointerCapture(e.pointerId);hold()});
   cv.addEventListener('pointerup',letGo);cv.addEventListener('pointercancel',function(){aim.charging=false;draw()});
@@ -3705,6 +3723,23 @@ linear-gradient(90deg,transparent 47%,#fff 47% 53%,transparent 53%),linear-gradi
   window.addEventListener('resize',size);size();
   if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){size()});
   cv.addEventListener('contextmenu',function(e){e.preventDefault()});
+  // Sharing. Phones open the share sheet; computers copy the link or download the image.
+  function shareUrl(){return 'https://www.braydenw.com/bagels/?beat='+score}
+  function card(done){var c=document.createElement('canvas'),x=c.getContext('2d'),u=52;c.width=c.height=1080;x.fillStyle=BLUE;x.fillRect(0,0,1080,1080);
+    function px(cx0,cy0,z,a,h){for(var r=0;r<9;r++)for(var q=0;q<9;q++){var v=BAGEL[r][q];if(v==='0')continue;x.fillStyle=v==='2'?h:a;x.fillRect(cx0+(q-4.5)*z,cy0+(r-4.5)*z,z,z)}}
+    px(880,940,u,'#fff',SHINE);
+    x.fillStyle='#fff';x.textAlign='left';x.font='800 84px '+HEAD;x.fillText('Bagel Toss',80,160);
+    x.font='600 44px '+HEAD;x.fillText('I scored',84,330);
+    var n=String(score),f=420;x.font='800 '+f+'px '+HEAD;while(x.measureText(n).width>860&&f>120){f-=20;x.font='800 '+f+'px '+HEAD}x.fillText(n,72,340+f*.8);
+    x.font='600 44px '+HEAD;x.fillText('Can you beat me?',84,930);x.font='500 36px '+BODY;x.fillText('braydenw.com/bagels',84,990);
+    c.toBlob(done,'image/png')}
+  function said(btn,t){var was=btn.getAttribute('data-label')||btn.textContent;btn.setAttribute('data-label',was);btn.textContent=t;clearTimeout(btn._t);btn._t=setTimeout(function(){btn.textContent=was},2000)}
+  shareBtn.addEventListener('click',function(){var url=shareUrl(),text='I scored '+score+' in Bagel Toss. Can you beat me?';
+    function copy(){var full=text+' '+url;if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(full).then(function(){said(shareBtn,'Link copied')},function(){window.prompt('Copy your link',full)});else window.prompt('Copy your link',full)}
+    if(TOUCH&&navigator.share)navigator.share({title:'Bagel Toss',text:text,url:url}).catch(function(e){if(e&&e.name!=='AbortError')copy()});else copy()});
+  saveBtn.addEventListener('click',function(){card(function(blob){if(!blob)return;var file;try{file=new File([blob],'bagel-score.png',{type:'image/png'})}catch(e){}
+    function save(){var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='bagel-score.png';document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(a.href)},2000);said(saveBtn,'Image saved')}
+    if(TOUCH&&file&&navigator.canShare&&navigator.canShare({files:[file]}))navigator.share({files:[file]}).catch(function(e){if(e&&e.name!=='AbortError')save()});else save()})});
   cv.addEventListener('touchstart',function(e){e.preventDefault()},{passive:false});
 })();
 

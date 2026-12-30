@@ -13,10 +13,22 @@ Brayden
 Wisniewski
 
 ## tagline
-I watch people get stuck, then design the way out.
+I design and build community with unreasonable audacity.
 
 ## status
 UX at SCAD, graduating March 2027. Open to new-grad product design roles.
 
 ## footer credit
 Website designed in Figma, built with Claude, and hosted on GitHub. [Check out my Design System!](/design-system)
+
+## game unit
+points
+
+## game best
+best
+
+## share score
+Share your bagel score
+
+## save score
+Save image

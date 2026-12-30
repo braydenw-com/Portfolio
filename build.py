@@ -44,6 +44,7 @@ PAGES = {'page.html':  'index.html',
          'guide.html': 'case-studies/index.html',
          'dsguide.html': 'design-system-guide/index.html',
          '404.html': '404.html',
+         'bagels.html': 'bagels/index.html',
          'ibm.html':   'ibm/index.html',
          'nest.html':  'nest/index.html'}
 
@@ -51,7 +52,7 @@ PAGES = {'page.html':  'index.html',
 CONTENT = {'page.html': 'home', 'about.html': 'about', 'freckle.html': 'freckle',
            'zest.html': 'zest', 'slack.html': 'slack',
            'opal.html': 'opal', 'presents.html': 'presents', 'ibm.html': 'ibm',
-           'privacy.html': 'privacy', 'hire.html': 'hire', 'guide.html': 'guide', 'dsguide.html': 'dsguide', '404.html': '404', 'nest.html': 'nest'}
+           'privacy.html': 'privacy', 'hire.html': 'hire', 'guide.html': 'guide', 'dsguide.html': 'dsguide', '404.html': '404', 'bagels.html': 'bagels', 'nest.html': 'nest'}
 
 
 def partial(name):
